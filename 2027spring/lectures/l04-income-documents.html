@@ -30,7 +30,7 @@
           <li>Read a <b>Form W-2</b> box by box — including the new 2026 codes for tips and overtime.</li>
           <li>Enter interest and dividends from <b>1099-INT</b> and <b>1099-DIV</b>, and say what a <b>qualified dividend</b> is.</li>
           <li>Report unemployment from <b>Form 1099-G</b>.</li>
-          <li>Read a <b>Form 1099-R</b>: box 2a, the box 7 code, the <b>10% additional tax</b>, and disability pensions.</li>
+          <li>Read a <b>Form 1099-R</b>: box 2a, the box 7a code, the <b>10% additional tax</b>, and disability pensions.</li>
         </ol>
         <div class="box exam"><span class="lbl">On the Basic test</span>The scenarios hand you the documents. Four of last year's thirty questions were "what is on this form and where does it go" — unemployment, qualified dividends, a disability pension, an early IRA distribution.</div>
       </div>
@@ -61,7 +61,7 @@
           <tr><td>Pensions, IRA distributions, annuities</td><td>1099-R</td></tr>
           <tr><td>Social Security — the taxable part (Lecture 5)</td><td>SSA-1099</td></tr>
           <tr><td>Gambling winnings, prizes, jury duty (Lecture 5)</td><td>W-2G, 1099-MISC, or nothing</td></tr>
-          <tr><td>Self-employment, rentals, stock sales</td><td>1099-NEC, 1099-K, 1099-B — <b>Advanced</b></td></tr>
+          <tr><td>Self-employment, stock sales, rentals</td><td>1099-NEC, 1099-K, 1099-B — <b>Advanced</b> or out of scope</td></tr>
         </tbody>
       </table>
       <div>
@@ -180,7 +180,8 @@
         <caption>Box 12 codes a Basic preparer will see</caption>
         <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">Effect</th></tr></thead>
         <tbody>
-          <tr><td><b>D, E, G, AA</b></td><td>Employee retirement contributions (401(k), 403(b), 457, Roth 401(k))</td><td>Box 13 "retirement plan" checked; may limit an IRA deduction</td></tr>
+          <tr><td><b>D, E, AA</b></td><td>Employee retirement contributions (401(k), 403(b), Roth 401(k))</td><td>Box 13 "retirement plan" checked; may limit an IRA deduction</td></tr>
+          <tr><td><b>G</b></td><td>Contributions to a 457(b) government plan</td><td>Does <em>not</em> by itself check box 13</td></tr>
           <tr><td><b>DD</b></td><td>Cost of employer health coverage</td><td>Information only — not income</td></tr>
           <tr><td><b>W</b></td><td>Health savings account contributions</td><td>Form 8889 — <b>Advanced</b></td></tr>
           <tr><td><b>C</b></td><td>Group-term life insurance over &#36;50,000</td><td>Already in box 1</td></tr>
@@ -189,7 +190,7 @@
       <div>
         <div class="box new"><span class="lbl">New for 2026</span>
           <ul>
-            <li><b>TP</b> — total qualified tips reported to the employer</li>
+            <li><b>TP</b> — total cash tips reported to the employer (the starting point for the tips deduction; the box 14b occupation code decides whether they qualify)</li>
             <li><b>TT</b> — qualified overtime compensation (the premium half of time-and-a-half)</li>
             <li><b>TA</b> — employer contributions to a Trump account</li>
             <li>Box <b>14b</b> — the Treasury tipped-occupation code that goes with TP</li>
@@ -275,7 +276,7 @@
           <ul>
             <li>Qualified dividends (1b) are a <b>subset</b> of total ordinary dividends (1a) — never larger.</li>
             <li>They are taxed at <b>lower rates</b> than wages or interest.</li>
-            <li>They are reported on <b>Form 1099-DIV</b>, and entered exactly as printed — the payer applied the holding-period test.</li>
+            <li>They are reported on <b>Form 1099-DIV</b> and entered as printed. Box 1b assumes the taxpayer held the shares long enough (more than 60 days around the dividend date) — ask if shares were bought and sold within weeks.</li>
           </ul>
         </div>
         <div class="box warn"><span class="lbl">Common error</span>Adding 1a and 1b together as if they were two kinds of income. Enter both boxes; the software counts 1b once, at the lower rate.</div>
@@ -309,7 +310,7 @@
           <img src="images/L04/fig-4-5-benefits-letter.webp" alt="A person opens a letter at a mailbox; a plain civic building with columns stands in the background.">
         </figure>
         <div class="box warn"><span class="lbl">Common error</span>A 1099-G for benefits the taxpayer <b>never received</b> — identity theft. Do not report the income; the taxpayer contacts the state agency for a corrected form.</div>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Unemployment Compensation."</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Income Quick Reference Guide" and "How/Where to Enter Income."</div>
       </div>
     </div>
   </section>
@@ -346,7 +347,7 @@
 
   <section class="slide">
     <h2>Form 1099-R, box by box</h2>
-    <p class="sub">Start with box 2a. Then read box 7. Then check the IRA box</p>
+    <p class="sub">Start with box 2a. Then read the code in box 7a. Then check the IRA box (7b)</p>
     <div class="cols w46">
       <div class="doc" role="group" aria-label="Simplified picture of a Form 1099-R">
         <div class="dh">Form 1099-R <span>Distributions From Pensions, Annuities, Retirement Plans, IRAs</span></div>
@@ -356,8 +357,8 @@
           <div class="bx"><span class="bn">2b · Taxable amount not determined / Total distribution</span><span class="bv">☐ / ☐</span></div>
           <div class="bx hl"><span class="bn">4 · Federal income tax withheld</span><span class="bv">1,900</span></div>
           <div class="bx"><span class="bn">5 · Employee contributions</span><span class="bv">0</span></div>
-          <div class="bx hl"><span class="bn">7 · Distribution code</span><span class="bv">7</span></div>
-          <div class="bx"><span class="bn">IRA / SEP / SIMPLE</span><span class="bv">☐</span></div>
+          <div class="bx hl"><span class="bn">7a · Distribution code</span><span class="bv">7</span></div>
+          <div class="bx"><span class="bn">7b · IRA / SEP / SIMPLE</span><span class="bv">☐</span></div>
           <div class="bx"><span class="bn">9b · Total employee contributions</span><span class="bv">0</span></div>
         </div>
       </div>
@@ -365,10 +366,10 @@
         <ul class="tight">
           <li><b>Box 1</b> — the whole amount paid out.</li>
           <li><b>Box 2a</b> — the taxable part. If a number is printed and box 2b "not determined" is <em>unchecked</em>, use it.</li>
-          <li><b>Box 2a blank or 2b checked</b> — the payer did not compute it. The software computes it (Simplified Method) from box 9b, the start date and ages; check the Scope chart before proceeding.</li>
+          <li><b>Box 2a blank or 2b checked</b> — the payer did not compute it. For a pension or annuity the software's Simplified Method uses box 9b, the start date and ages — check the Scope chart first. An IRA with after-tax basis needs Form 8606 — out of Basic scope.</li>
           <li><b>Box 4</b> — withholding: a payment.</li>
-          <li><b>Box 7</b> — the code that says <em>why</em> the money came out. Next slide.</li>
-          <li><b>IRA/SEP/SIMPLE</b> checked — this is an IRA, not an employer plan; some rules differ.</li>
+          <li><b>Box 7a</b> — the code that says <em>why</em> the money came out. Next slide. (Older forms and the 2025 Pub 4012 call it box 7.)</li>
+          <li><b>Box 7b, IRA/SEP/SIMPLE</b> checked — this is an IRA, not an employer plan; some rules differ.</li>
         </ul>
         <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Form 1099-R" and "Form 1099-R Box 7 Distribution Codes."</div>
       </div>
@@ -376,22 +377,22 @@
   </section>
 
   <section class="slide">
-    <h2>Box 7 codes a Basic preparer must recognize</h2>
+    <h2>Box 7a codes a Basic preparer must recognize</h2>
     <p class="sub">The code decides whether the 10% additional tax applies — and sometimes whether anything is taxable</p>
     <table class="sm">
-      <caption>Common Form 1099-R box 7 distribution codes</caption>
+      <caption>Common Form 1099-R box 7a distribution codes (box 7 on older forms)</caption>
       <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">What it means for the return</th></tr></thead>
       <tbody>
         <tr class="no"><td><b>1</b></td><td>Early distribution, no known exception (under 59½)</td><td>Taxable, <b>plus 10% additional tax</b> unless the taxpayer proves an exception</td></tr>
         <tr><td><b>2</b></td><td>Early distribution, exception applies</td><td>Taxable; no additional tax</td></tr>
-        <tr><td><b>3</b></td><td>Disability</td><td>Taxable; no additional tax. <b>If under the plan's minimum retirement age → reported as wages</b> (slide 20)</td></tr>
+        <tr><td><b>3</b></td><td>Disability</td><td>Taxable; no additional tax. <b>If under the plan's minimum retirement age → reported as wages</b> (slide 19)</td></tr>
         <tr><td><b>4</b></td><td>Death (paid to a beneficiary)</td><td>Taxable to the recipient; no additional tax</td></tr>
         <tr class="ok"><td><b>7</b></td><td>Normal distribution</td><td>Taxable per box 2a; the usual retiree code</td></tr>
-        <tr class="ok"><td><b>G</b></td><td>Direct rollover to another plan or IRA</td><td><b>Not taxable</b> — box 2a is 0; reported, not taxed</td></tr>
-        <tr><td><b>B, Q, H</b></td><td>Roth account distributions</td><td>Q = qualified Roth, not taxable; others — check the scope chart</td></tr>
+        <tr class="ok"><td><b>G</b></td><td>Direct rollover to another plan or IRA</td><td><b>Not taxable</b> into another pre-tax account (box 2a = 0). An amount in box 2a — a rollover into a Roth IRA — is taxable</td></tr>
+        <tr><td><b>B, Q, H</b></td><td>Roth distributions</td><td>Q = qualified Roth, not taxable; others — scope chart</td></tr>
       </tbody>
     </table>
-    <div class="box warn"><span class="lbl">Common error</span>Treating a code G rollover of &#36;40,000 as &#36;40,000 of income. The taxpayer moved the money from an old job's 401(k) to an IRA; nothing was taxed, nothing is owed.</div>
+    <div class="box warn"><span class="lbl">Common error</span>Treating a code G rollover of &#36;40,000 with box 2a = 0 as &#36;40,000 of income. The taxpayer moved the money from an old job's 401(k) to a traditional IRA; nothing was taxed, nothing is owed.</div>
   </section>
 
   <section class="slide">
@@ -426,7 +427,7 @@
     <div class="cols">
       <div>
         <ul class="tree">
-          <li><span class="q">Form 1099-R, box 7 = 3 (disability). Has the taxpayer reached the plan's minimum retirement age?</span>
+          <li><span class="q">Form 1099-R, box 7a = 3 (disability). Has the taxpayer reached the plan's minimum retirement age?</span>
             <ul>
               <li><span class="no">No — still under it</span> → the taxable amount is reported as <b>wages</b> on Form 1040, and it is <b>earned income</b> for the earned income credit <span class="ans go">wages</span></li>
               <li><span class="yes">Yes — reached it</span> → it is an ordinary <b>pension</b>: taxable, not earned income <span class="ans next">pension</span></li>
@@ -459,10 +460,10 @@
         <h3>Quality review checklist — 1099-R</h3>
         <ul class="tight">
           <li>Box 2a entered as printed, or computed only when allowed</li>
-          <li>Box 7 code entered; IRA box matches the form</li>
+          <li>Box 7a code entered; box 7b IRA check matches the form</li>
           <li>Box 4 withholding on the payments line</li>
           <li>Code 3 under minimum retirement age → wages line</li>
-          <li>Code G → not in taxable income</li>
+          <li>Code G with box 2a = 0 → not in taxable income</li>
         </ul>
         <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "IRA/Pension and Social Security Distributions."</div>
       </div>
@@ -517,7 +518,7 @@
         <div class="sol"><p><b>B.</b> Box 1b is a subset of box 1a. Total ordinary dividends are &#36;1,900; &#36;1,500 of them qualify for the 0/15/20% rates. Enter both boxes as printed.</p></div>
       </div>
       <div class="qbox">
-        <p><span class="qn">Q4</span>Carlos, 41, withdrew &#36;6,000 from his traditional IRA to pay for a wedding. Form 1099-R shows box 2a &#36;6,000 and box 7 code 1. Besides income tax, what additional tax does he owe?</p>
+        <p><span class="qn">Q4</span>Carlos, 41, withdrew &#36;6,000 from his traditional IRA to pay for a wedding. Form 1099-R shows box 2a &#36;6,000 and box 7a code 1. Besides income tax, what additional tax does he owe?</p>
         <ul class="choices"><li><b>A.</b> None — weddings are an exception</li><li><b>B.</b> 5% — &#36;300</li><li class="correct"><b>C.</b> 10% — &#36;600</li><li><b>D.</b> 20% — &#36;1,200</li></ul>
         <button class="solbtn">Show solution</button>
         <div class="sol"><p><b>C.</b> Under 59½, code 1, no exception: 10% × &#36;6,000 = &#36;600 in addition to the regular tax on the &#36;6,000. (20% is the withholding rate many plans apply — not the tax.)</p></div>
@@ -530,13 +531,13 @@
     <p class="sub">Two more</p>
     <div class="cols">
       <div class="qbox">
-        <p><span class="qn">Q5</span>Renée, 52, receives a disability pension from her former employer, reported on Form 1099-R with code 3. Her plan's minimum retirement age is 60. Where is the taxable amount reported, and is it earned income for the earned income credit?</p>
+        <p><span class="qn">Q5</span>Renée, 52, receives a disability pension from her former employer, reported on Form 1099-R with code 3 in box 7a. Her plan's minimum retirement age is 60. Where is the taxable amount reported, and is it earned income for the earned income credit?</p>
         <ul class="choices"><li><b>A.</b> Pension line; not earned income</li><li class="correct"><b>B.</b> Wages line; earned income</li><li><b>C.</b> Other income; not earned income</li><li><b>D.</b> Not reported — disability is tax-free</li></ul>
         <button class="solbtn">Show solution</button>
         <div class="sol"><p><b>B.</b> Disability pay received before the plan's minimum retirement age is treated as wages and is earned income for the EITC. At 60 it becomes a pension.</p><p class="note">Pub 4012, Tab D — Disability Under Minimum Retirement Age.</p></div>
       </div>
       <div class="qbox">
-        <p><span class="qn">Q6</span>When Sam changed jobs, his old 401(k) balance of &#36;28,000 was sent directly to his new employer's plan. His Form 1099-R shows box 1 &#36;28,000, box 2a &#36;0, box 7 code G. True or False: the &#36;28,000 is taxable income on Sam's return.</p>
+        <p><span class="qn">Q6</span>When Sam changed jobs, his old 401(k) balance of &#36;28,000 was sent directly to his new employer's plan. His Form 1099-R shows box 1 &#36;28,000, box 2a &#36;0, box 7a code G. True or False: the &#36;28,000 is taxable income on Sam's return.</p>
         <ul class="choices"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
         <button class="solbtn">Show solution</button>
         <div class="sol"><p><b>False.</b> Code G is a direct rollover: the money never left the retirement system. It is reported on the return (gross distribution) with a taxable amount of zero, and no additional tax applies.</p></div>
@@ -549,7 +550,7 @@
     <p class="sub">Three things to take away · what to bring next time</p>
     <ol class="steps">
       <li><b>Enter what is printed.</b> Box 1 of a W-2 is the taxable wage even when box 3 is bigger; 1099-DIV box 1b is inside box 1a; a 1099-G is taxable with or without withholding.</li>
-      <li><b>On a 1099-R, box 2a and box 7 tell the story.</b> Code 1 under 59½ means 10% more; code G means nothing is taxed; code 3 under minimum retirement age means wages and earned income.</li>
+      <li><b>On a 1099-R, box 2a and the box 7a code tell the story.</b> Code 1 under 59½ means 10% more; code G with 2a = 0 means nothing is taxed; code 3 under minimum retirement age means wages and earned income.</li>
       <li><b>Every form has a withholding box.</b> Find it, enter it, and never confuse it with Social Security tax.</li>
     </ol>
     <div class="cols">
