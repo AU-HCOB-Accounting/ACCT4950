@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VITA Lecture 5 — From Income to Taxable Income</title>
+<meta name="description" content="ACCT 4950 VITA Lecture 5: taxable Social Security, other income, adjustments to income, the standard and new 2026 deductions, and computing tax.">
+<link rel="stylesheet" href="_assets/vita.css">
+</head>
+<body data-tag="ACCT 4950 · VITA · Lecture 5">
+<div id="stage">
+
+  <section class="slide title">
+    <p class="kicker">ACCT 4950 · Service Learning in Tax · Spring 2027</p>
+    <h1>From Income to Taxable Income</h1>
+    <p class="tagline">Lecture 5 — Social Security, other income, adjustments, the 2026 deductions, and the tax itself</p>
+    <div class="meta">
+      <b>Lecture 5 of 6</b> &nbsp;·&nbsp; Monday, February 1, 2027<br>
+      Dr. Sang Hyun Park &nbsp;·&nbsp; Monday &amp; Wednesday, 2:30 – 3:45 p.m.
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Today</h2>
+    <p class="sub">Four rungs of the ladder in one lecture — the middle of the return</p>
+    <div class="cols w64">
+      <div>
+        <ol class="steps">
+          <li>Compute the <b>taxable part of Social Security</b> from Form SSA-1099 and the provisional-income rule.</li>
+          <li>Catch <b>other income</b> that has no neat form: gambling, prizes, jury duty, 1099-K.</li>
+          <li>Take the <b>adjustments</b> a Basic return sees — student loan interest, educator expenses, IRA — to reach AGI.</li>
+          <li>Apply the standard deduction <b>and the new 2026 deductions</b>: seniors, tips, overtime, car-loan interest, charity.</li>
+          <li>Turn taxable income into <b>tax</b> — and understand why the rate on the last dollar is not the rate on every dollar.</li>
+        </ol>
+        <div class="box exam"><span class="lbl">On the Basic test</span>Taxable Social Security (a computation), gambling winnings, educator expenses, and student loan interest were four of thirty questions last year.</div>
+      </div>
+      <div>
+        <h3>Where we are on the map</h3>
+        <ol class="ladder">
+          <li class="dim"><span>Wages, interest, dividends, unemployment, retirement</span><span class="op">L4</span></li>
+          <li class="hi"><span>Social Security, other income → total income</span><span class="op">today</span></li>
+          <li class="hi"><span>minus Adjustments → AGI</span><span class="op">today</span></li>
+          <li class="hi"><span>minus Standard deduction and 2026 deductions → taxable income → tax</span><span class="op">today</span></li>
+          <li class="dim"><span>Credits → payments → refund</span><span class="op">L6</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide section">
+    <p class="kicker">Part 1</p>
+    <h2>Social Security benefits</h2>
+    <p class="sub">Some, none, or up to 85% — the other income decides</p>
+  </section>
+
+  <section class="slide">
+    <h2>Form SSA-1099, box by box</h2>
+    <p class="sub">One form, one number that matters: box 5</p>
+    <div class="cols w46">
+      <div class="doc" role="group" aria-label="Simplified picture of a Form SSA-1099">
+        <div class="dh">Form SSA-1099 <span>Social Security Benefit Statement</span></div>
+        <div class="grid">
+          <div class="bx"><span class="bn">3 · Benefits paid in 2026</span><span class="bv">15,500</span></div>
+          <div class="bx"><span class="bn">4 · Benefits repaid to SSA in 2026</span><span class="bv">0</span></div>
+          <div class="bx hl"><span class="bn">5 · Net benefits (box 3 minus box 4)</span><span class="bv">15,500</span></div>
+          <div class="bx hl"><span class="bn">6 · Voluntary federal income tax withheld</span><span class="bv">0</span></div>
+        </div>
+        <p class="note">The box 3 description lists Medicare premiums deducted from the checks — the benefit is still box 3 before those premiums.</p>
+      </div>
+      <div>
+        <ul class="tight">
+          <li><b>Box 5</b> — net benefits: the amount the worksheet starts from. Enter it; the software computes the taxable part.</li>
+          <li><b>Box 6</b> — withholding, only if the taxpayer filed Form W-4V asking for it. A payment.</li>
+          <li><b>Medicare premiums</b> withheld — shown in the description; deductible only as an itemized medical expense (rarely useful).</li>
+          <li><b>Form RRB-1099</b> (railroad retirement, Tier 1) is treated the same way.</li>
+          <li>A box 3 that includes a <b>lump-sum payment for an earlier year</b> has a special election — check the Scope chart.</li>
+        </ul>
+        <figure class="illus xs">
+          <img src="images/L05/fig-5-1-retired-couple-letter.webp" alt="An older couple at a kitchen table reads a letter together, with tea and reading glasses nearby.">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>How much of it is taxable? Provisional income</h2>
+    <p class="sub">The benefit alone is never the answer. Add up everything else first</p>
+    <div class="formula sm">Provisional income = all other income (including tax-exempt interest) + <span class="hl">&frac12;</span> × net Social Security benefits (box 5)</div>
+    <div class="cols">
+      <table class="sm">
+        <caption>Base amounts by filing status</caption>
+        <thead><tr><th scope="col">Filing status</th><th scope="col" class="n">Base</th><th scope="col" class="n">Upper</th></tr></thead>
+        <tbody>
+          <tr><td>Single, HOH, QSS, MFS living apart all year</td><td class="n">$25,000</td><td class="n">$34,000</td></tr>
+          <tr><td>Married filing jointly</td><td class="n">$32,000</td><td class="n">$44,000</td></tr>
+          <tr><td>MFS and lived with spouse at any time in the year</td><td class="n">$0</td><td class="n">$0</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <ol class="flow v">
+          <li class="go"><b>Provisional income at or below the base</b>None of the benefit is taxable</li>
+          <li class="hi"><b>Between base and upper</b>Up to 50% is taxable — usually less</li>
+          <li class="stop"><b>Above the upper amount</b>Up to 85% is taxable</li>
+        </ol>
+      </div>
+    </div>
+    <div class="box key"><span class="lbl">Rule</span>These base amounts are fixed by law and have never been adjusted for inflation. "Up to" means the worksheet decides; 50% and 85% are ceilings, not the answer.</div>
+  </section>
+
+  <section class="slide">
+    <h2>Worked example — a single retiree in the middle tier</h2>
+    <p class="sub">Numbers, not descriptions. Ruth is single, with a small pension and a modest benefit</p>
+    <div class="cols">
+      <div>
+        <table class="sm">
+          <caption>Ruth — single, net benefits &#36;12,000, pension &#36;20,000, no tax-exempt interest</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Other income</td><td class="n">&#36;20,000</td></tr>
+            <tr><td>plus &frac12; × &#36;12,000 of benefits</td><td class="n">&#36;6,000</td></tr>
+            <tr class="sub"><td>Provisional income</td><td class="n">&#36;26,000</td></tr>
+            <tr><td>Base amount, single</td><td class="n">$25,000</td></tr>
+            <tr><td>Excess over base × 50%</td><td class="n">$500</td></tr>
+            <tr><td>50% of benefits (the ceiling in this tier)</td><td class="n">&#36;6,000</td></tr>
+            <tr class="tot"><td>Taxable Social Security — the smaller</td><td class="n">$500</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">The point</span>Ruth is "in the 50% tier," yet only $500 of her &#36;12,000 is taxed. The tier sets a ceiling; the worksheet computes the actual amount. Never multiply the benefit by 50% and stop.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Form SSA-1099/RRB-1099 Tier 1 Distributions"; the worksheet itself is in the Form 1040 instructions and Pub 915.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Worked example — a working couple in the 85% tier</h2>
+    <p class="sub">The Knox pattern from the certification test: wages plus a pension push the benefit to its ceiling</p>
+    <div class="cols">
+      <div>
+        <table class="sm">
+          <caption>Married filing jointly — net benefits &#36;15,500; wages &#36;50,000, pension &#36;19,000, dividends &#36;2,600</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Other income (50,000 + 19,000 + 2,600)</td><td class="n">&#36;71,600</td></tr>
+            <tr><td>plus &frac12; × &#36;15,500</td><td class="n">&#36;7,750</td></tr>
+            <tr class="sub"><td>Provisional income</td><td class="n">&#36;79,350</td></tr>
+            <tr><td>Upper amount, MFJ</td><td class="n">$44,000</td></tr>
+            <tr><td>Worksheet amount (85% of the excess + the 50%-tier piece)</td><td class="n">&#36;36,048</td></tr>
+            <tr><td>85% of benefits (the ceiling)</td><td class="n">&#36;13,175</td></tr>
+            <tr class="tot"><td>Taxable Social Security — the smaller</td><td class="n">&#36;13,175</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Rule of thumb</span>Once provisional income is well past the upper amount, the taxable part is simply 85% of the benefit. That is what the test scenario with two working spouses and a pension is built to show.</div>
+        <div class="box warn"><span class="lbl">Common error</span>Forgetting to include <em>tax-exempt interest</em> (1099-INT box 8) in provisional income. It is not taxed, but it counts here.</div>
+        <div class="box exam"><span class="lbl">Test relevance</span>"Taxable Social Security is &#36;13,175 — True or False?" was last year's question. The scenario's numbers are the ones in this table.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Other income</h2>
+    <p class="sub">The income that arrives without a tidy form — or without any form</p>
+  </section>
+
+  <section class="slide">
+    <h2>Other income is an interview topic</h2>
+    <p class="sub">The intake sheet asks one line; the volunteer asks five questions</p>
+    <div class="cols w64">
+      <table class="xs">
+        <caption>Common "other income" items and how a Basic preparer handles them</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col">Document</th><th scope="col">Treatment</th></tr></thead>
+        <tbody>
+          <tr><td>Gambling and lottery winnings</td><td>W-2G, or none</td><td>Taxable in full (next slide)</td></tr>
+          <tr><td>Prizes, awards, raffle wins</td><td>1099-MISC box 3, or none</td><td>Taxable, Schedule 1 other income</td></tr>
+          <tr><td>Jury duty pay</td><td>None (a check stub)</td><td>Taxable; if handed over to an employer, an equal adjustment</td></tr>
+          <tr><td>Cash for odd jobs, rideshare, selling goods</td><td>1099-NEC, 1099-K, or none</td><td><b>Self-employment — Advanced.</b> Recognise and refer</td></tr>
+          <tr><td>Personal items sold at a loss (used furniture, a bike)</td><td>Possibly 1099-K</td><td>Not income; the 1099-K still must be addressed on the return — coordinator</td></tr>
+          <tr><td>Cancelled debt (credit card)</td><td>1099-C</td><td>Screening sheet in Tab D; often Advanced or out of scope</td></tr>
+          <tr><td>Hobby income</td><td>None</td><td>Taxable other income; no expenses</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box key"><span class="lbl">The five questions</span>
+          <ul>
+            <li>"Any gambling or lottery wins, even small ones?"</li>
+            <li>"Any prizes, contests, or awards?"</li>
+            <li>"Did you serve on a jury?"</li>
+            <li>"Did anyone pay you in cash or through an app for work or sales?"</li>
+            <li>"Did any lender cancel a debt you owed?"</li>
+          </ul>
+        </div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Less Common Income," "Form 1099-MISC," and the 1099-K guidance.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Gambling winnings — all in, losses (almost) never out</h2>
+    <p class="sub">The rule students want to argue with</p>
+    <div class="cols w64">
+      <div>
+        <ul>
+          <li><b>All winnings are income</b> — lottery, casino, raffle, sports betting, bingo — whether or not a Form W-2G was issued. Reported on Schedule 1 as gambling income.</li>
+          <li><b>Losses do not reduce winnings.</b> They can be deducted only by a taxpayer who <em>itemizes</em>, on Schedule A, and only up to the amount of winnings.</li>
+          <li>A VITA client who takes the standard deduction therefore reports the full winnings and gets no benefit from the losses.</li>
+          <li><b>Form W-2G box 4</b> may show withholding — a payment.</li>
+        </ul>
+        <div class="box exam"><span class="lbl">Test relevance</span>Last year: a Form W-2G for &#36;3,600 and the question "how much gambling income is reported?" — &#36;3,600, the full amount, no matter what the taxpayer lost.</div>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L05/fig-5-2-lottery-ticket.webp" alt="A person holds up a small plain ticket with a teal star as confetti falls around them.">
+        <figcaption>Winnings in full. Losses only on Schedule A, only up to the winnings.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Form 1099-K — payment apps and marketplaces</h2>
+    <p class="sub">The form tells you money moved. It does not tell you whether it is income</p>
+    <div class="cols">
+      <div>
+        <p>A <span class="term">Form 1099-K</span> is issued by a payment app or marketplace (card processors, online sellers, ride and delivery platforms) when payments to a person exceed <b>$20,000 and more than 200 transactions</b> in the year.</p>
+        <div class="box new"><span class="lbl">Changed by the 2025 law</span>The planned &#36;600 threshold was repealed. The $20,000 and more than 200 transactions test applies for 2025 and later — so far fewer casual sellers receive the form.</div>
+      </div>
+      <div>
+        <table class="xs">
+          <caption>What the money on a 1099-K usually is</caption>
+          <thead><tr><th scope="col">Source of the payments</th><th scope="col">Treatment</th></tr></thead>
+          <tbody>
+            <tr><td>Selling a business's goods or services; gig work</td><td>Self-employment — <b>Advanced</b></td></tr>
+            <tr><td>Selling personal items for less than they cost</td><td>No taxable income; the form is reconciled on the return — coordinator</td></tr>
+            <tr><td>Selling a personal item for more than it cost</td><td>Capital gain — Advanced</td></tr>
+            <tr><td>Reimbursements from friends (splitting dinner, rent)</td><td>Not income; should not have been reported — ask the app for a correction</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Adjustments to income</h2>
+    <p class="sub">Subtractions that come before AGI — and therefore before every AGI-based limit</p>
+  </section>
+
+  <section class="slide">
+    <h2>Adjustments — what a Basic return sees</h2>
+    <p class="sub">Schedule 1, Part II. Each one has a gate and a document</p>
+    <table class="xs">
+      <caption>Adjustments to income within Basic scope</caption>
+      <thead><tr><th scope="col">Adjustment</th><th scope="col">Document / gate</th><th scope="col">2026 limit</th></tr></thead>
+      <tbody>
+        <tr><td><b>Student loan interest</b></td><td>Form 1098-E; taxpayer legally liable; not MFS; not a dependent</td><td>$2,500, phased out by income</td></tr>
+        <tr><td><b>Educator expenses</b></td><td>K–12 teacher, aide, counselor or principal, 900+ hours; receipts</td><td>$350 per educator ($700 MFJ, both educators)</td></tr>
+        <tr><td><b>IRA deduction</b></td><td>Traditional IRA contribution by the filing deadline; earned income; W-2 box 13</td><td>$7,500 ($1,100 more at 50+), reduced if covered by a workplace plan</td></tr>
+        <tr><td>Penalty on early withdrawal of savings</td><td>1099-INT box 2</td><td>Amount shown</td></tr>
+        <tr><td>Jury duty pay given to an employer</td><td>Employer's requirement; amount reported as income first</td><td>Amount handed over</td></tr>
+        <tr><td>Health savings account deduction</td><td>Form 8889</td><td><b>Advanced</b></td></tr>
+      </tbody>
+    </table>
+    <div class="box term"><span class="lbl">Terminology</span>An <b>adjustment</b> ("above the line") is subtracted before AGI, so it also lowers every test that uses AGI — Social Security taxability, credit phase-outs, the senior deduction. A <b>deduction</b> after AGI does not.</div>
+  </section>
+
+  <section class="slide">
+    <h2>Student loan interest deduction</h2>
+    <p class="sub">The most common adjustment on a young taxpayer's return</p>
+    <div class="cols">
+      <div>
+        <ol class="steps">
+          <li>Interest actually <b>paid</b> in 2026 on a qualified education loan — Form 1098-E from the lender (issued at &#36;600 or more; smaller amounts still count, from the lender's statement).</li>
+          <li>The taxpayer is <b>legally obligated</b> on the loan and paid it — a parent paying a child's loan the parent did not sign gets nothing.</li>
+          <li>Not <b>married filing separately</b>; not claimable as anyone's dependent.</li>
+          <li>Up to <b>$2,500</b>, reduced when modified AGI is between $85,000 and $100,000 (single, HOH, QSS) or $175,000 and $205,000 (joint).</li>
+        </ol>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>The deduction is the interest paid, up to the cap — not the loan payment. A &#36;3,100 payment that included &#36;900 of interest gives a &#36;900 deduction.</div>
+        <div class="box exam"><span class="lbl">Test relevance</span>Last year: &#36;900 of interest on a 1098-E, income far below the phase-out — "the amount of the student loan interest deduction is &#36;900." Enter the box, let the software apply the cap.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab E — "Student Loan Interest Deduction at a Glance."</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Educator expenses</h2>
+    <p class="sub">Small, common, and the number changed for 2026</p>
+    <div class="cols w64">
+      <div>
+        <ul>
+          <li><b>Who:</b> a kindergarten-through-grade-12 teacher, instructor, counselor, principal, or aide who worked at least <b>900 hours</b> in a school year.</li>
+          <li><b>What:</b> unreimbursed books, supplies, computer equipment and software, other classroom materials, professional-development courses; for PE teachers, only athletic supplies.</li>
+          <li><b>How much:</b> up to <b>$350</b> per educator. On a joint return with two eligible educators, up to $700 — but never more than $350 for one spouse.</li>
+          <li>Spent more? The excess is an unreimbursed employee expense — not deductible.</li>
+        </ul>
+        <div class="box new"><span class="lbl">Changed for 2026</span>The limit is $350 for tax year 2026, up from $300 for 2025. A test question written for 2025 and one written for 2026 have different answers — read the year.</div>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L05/fig-5-3-teacher-supplies.webp" alt="A teacher stands in a bright classroom beside a desk stacked with notebooks, crayons, a globe and a small plant, with a blank chalkboard behind.">
+        <figcaption>Receipts for the classroom, up to the cap.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>IRA deduction — the box 13 link</h2>
+    <p class="sub">A traditional IRA contribution can be deducted — unless a workplace plan and a high income say otherwise</p>
+    <div class="cols">
+      <div>
+        <ol class="steps">
+          <li>Contribution to a <b>traditional</b> IRA (a Roth contribution is never deductible), made by the April filing deadline, up to <b>$7,500</b> ($1,100 more at age 50+) and not more than earned income.</li>
+          <li>Look at W-2 <b>box 13, "retirement plan."</b> Unchecked → fully deductible. Checked → the deduction phases out at modified AGI of $81,000 to $91,000 (single) or $129,000 to $149,000 (joint, contributing spouse covered).</li>
+          <li>The software computes the allowed amount from the box 13 answer and AGI. Enter the contribution; answer the box 13 question honestly.</li>
+        </ol>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">Also worth asking</span>A low-income taxpayer who contributed to an IRA or a 401(k) may qualify for the <b>saver's credit</b> (Form 8880) — AGI up to $40,250 single, $60,375 HOH, $80,500 joint. Lecture 6 lists it with the other credits.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab E — "IRA Deduction"; the phase-out table is there.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>From AGI to taxable income — and the new 2026 deductions</h2>
+    <p class="sub">The standard deduction, plus five deductions anyone can take without itemizing</p>
+  </section>
+
+  <section class="slide">
+    <h2>Deductions everyone can take in 2026 — without itemizing</h2>
+    <p class="sub">The standard deduction from Lecture 2, plus the deductions created by the 2025 tax law</p>
+    <table class="xs">
+      <caption>Deductions available to a taxpayer who takes the standard deduction, tax year 2026</caption>
+      <thead><tr><th scope="col">Deduction</th><th scope="col">Who</th><th scope="col">Maximum</th><th scope="col">Phases out above (MAGI)</th><th scope="col">Years</th></tr></thead>
+      <tbody>
+        <tr><td><b>Standard deduction</b></td><td>Everyone (by filing status; more at 65+ or blind)</td><td>$16,100 / $32,200 / $24,150</td><td>—</td><td>permanent</td></tr>
+        <tr><td><b>Senior deduction</b></td><td>Age 65+ at year end, with an SSN</td><td>$6,000 per person ($12,000 if both spouses)</td><td>$75,000 / $150,000 joint</td><td>2025 through 2028</td></tr>
+        <tr><td><b>Qualified tips</b></td><td>Workers in listed tipped occupations; tips shown in W-2 box 12 code TP</td><td>$25,000</td><td>$150,000 / $300,000 joint</td><td>2025 through 2028</td></tr>
+        <tr><td><b>Qualified overtime</b></td><td>The premium portion of overtime pay; W-2 box 12 code TT</td><td>$12,500 ($25,000 joint)</td><td>$150,000 / $300,000 joint</td><td>2025 through 2028</td></tr>
+        <tr><td><b>Car loan interest</b></td><td>Interest on a loan taken after 2024 for a new, U.S.-assembled personal vehicle</td><td>$10,000</td><td>$100,000 / $200,000 joint</td><td>2025 through 2028</td></tr>
+        <tr><td><b>Charitable gifts (non-itemizers)</b></td><td>Cash gifts to public charities, with receipts</td><td>$1,000 ($2,000 joint)</td><td>—</td><td>2026 onward</td></tr>
+      </tbody>
+    </table>
+    <div class="box new"><span class="lbl">New for 2026</span>The senior, tips, overtime and car-loan deductions are claimed on <b>Schedule 1-A</b>. The charitable deduction for non-itemizers begins with tax year 2026. Every one of them requires a valid SSN, and a married couple must file jointly to claim the tips, overtime or car-loan deduction.</div>
+  </section>
+
+  <section class="slide">
+    <h2>The senior deduction — worked example</h2>
+    <p class="sub">A retired couple's taxable income under the 2026 rules</p>
+    <div class="cols">
+      <div>
+        <table class="sm">
+          <caption>Married filing jointly, both 67, modified AGI &#36;60,000</caption>
+          <thead><tr><th scope="col">Line</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Adjusted gross income</td><td class="n">&#36;60,000</td></tr>
+            <tr><td>Standard deduction, MFJ</td><td class="n neg">($32,200)</td></tr>
+            <tr><td>Age 65+ additions, 2 × $1,650</td><td class="n neg">($3,300)</td></tr>
+            <tr><td>Senior deduction, 2 × $6,000</td><td class="n neg">($12,000)</td></tr>
+            <tr class="tot"><td>Taxable income</td><td class="n">$12,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>The senior deduction is <em>in addition to</em> the age-65 standard-deduction addition — two different rules, both for the same birthday. It shrinks by 6% of MAGI above $75,000 ($150,000 joint) and is available whether or not the taxpayer itemizes.</div>
+        <div class="box emph"><span class="lbl">Interview</span>Every taxpayer 65 or older: "Do you have a Social Security number?" (required) and check MAGI against the phase-out. The software asks; the volunteer confirms the age from the intake sheet.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Tips and overtime — what "qualified" means</h2>
+    <p class="sub">The W-2 codes from Lecture 4 become deductions here</p>
+    <div class="cols w64">
+      <div>
+        <table class="xs">
+          <caption>Qualified tips and qualified overtime compensation</caption>
+          <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Qualified tips</th><th scope="col">Qualified overtime</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">What counts</th><td>Voluntary cash or charged tips in an occupation on the Treasury list, reported to the employer</td><td>Only the <em>premium</em> half of time-and-a-half required by federal law — not the whole overtime paycheck</td></tr>
+            <tr><th scope="row">Where it shows</th><td>W-2 box 12 code <b>TP</b> (and box 14b occupation code); also Form 1099 or Form 4137</td><td>W-2 box 12 code <b>TT</b></td></tr>
+            <tr><th scope="row">Maximum</th><td>$25,000</td><td>$12,500; $25,000 joint</td></tr>
+            <tr><th scope="row">Phase-out</th><td colspan="2">Reduced above MAGI of $150,000 ($300,000 joint)</td></tr>
+            <tr><th scope="row">Requirements</th><td colspan="2">Valid SSN; married taxpayers must file jointly; the income stays in wages — the deduction comes off below AGI</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L05/fig-5-4-server-tip-jar.webp" alt="A restaurant server in an apron carries a tray with two cups; a glass tip jar with a few coins sits on the counter.">
+        <figcaption>The tips are still income. The deduction takes them back out — up to the cap.</figcaption>
+      </figure>
+    </div>
+    <div class="box warn"><span class="lbl">Common error</span>Deducting the whole overtime amount. Only the premium portion qualifies, and the employer reports exactly that in code TT. Enter the code; do not compute it yourself.</div>
+  </section>
+
+  <section class="slide">
+    <h2>Car-loan interest and the charitable deduction</h2>
+    <p class="sub">Two smaller ones, both easy to miss at intake</p>
+    <div class="cols">
+      <div>
+        <h3>Car loan interest — up to $10,000</h3>
+        <ul class="tight">
+          <li>Loan taken out <b>after December 31, 2024</b> to buy a <b>new</b> car, SUV, pickup, van or motorcycle for personal use (no leases, no used vehicles)</li>
+          <li>Vehicle's <b>final assembly in the United States</b> — the VIN tells; the lender reports the interest</li>
+          <li>Reduced above MAGI of $100,000 ($200,000 joint); 2025 through 2028</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Charitable gifts without itemizing — up to $1,000</h3>
+        <ul class="tight">
+          <li>Starts with tax year <b>2026</b>; $2,000 on a joint return</li>
+          <li><b>Cash</b> gifts (including check or card) to public charities — not to donor-advised funds, not goods</li>
+          <li>Receipts or bank records for every gift; the site cannot accept an estimate</li>
+        </ul>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab F — deductions; Schedule 1-A instructions. Confirm the Basic/Advanced scope of each new deduction in the Scope of Service chart.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Taxable income → tax</h2>
+    <p class="sub">The last step before credits. The software reads the table; you should understand what it is doing</p>
+    <div class="cols w64">
+      <div>
+        <table class="xs">
+          <caption>Tax year 2026 rates on taxable income — first three brackets</caption>
+          <thead><tr><th scope="col">Rate</th><th scope="col" class="n">Single, up to</th><th scope="col" class="n">Married filing jointly, up to</th><th scope="col" class="n">Head of household, up to</th></tr></thead>
+          <tbody>
+            <tr><td>10%</td><td class="n">$12,400</td><td class="n">$24,800</td><td class="n">$17,700</td></tr>
+            <tr><td>12%</td><td class="n">$50,400</td><td class="n">$100,800</td><td class="n">$67,450</td></tr>
+            <tr><td>22%</td><td class="n">$105,700</td><td class="n">$211,400</td><td class="n">$105,700</td></tr>
+          </tbody>
+        </table>
+        <div class="formula sm">Single, taxable income &#36;30,000: 10% × $12,400 + 12% × (&#36;30,000 − $12,400) = <span class="hl">$3,352</span></div>
+        <p>Each rate applies only to the dollars <em>inside</em> its bracket. Moving into the 12% bracket does not make the first $12,400 taxed at 12%.</p>
+      </div>
+      <div>
+        <figure class="illus xs">
+          <img src="images/L05/fig-5-5-rising-steps.webp" alt="Three solid blocks of increasing height arranged like stairs, in sand, teal and navy, with a small figure on the first step.">
+        </figure>
+        <div class="box term"><span class="lbl">Terminology</span><b>Marginal rate</b> — the rate on the next dollar. <b>Tax table</b> — the IRS table the software uses for taxable income under &#36;100,000; it gives the same result rounded to &#36;50 steps.</div>
+        <div class="box key"><span class="lbl">Rule</span>Qualified dividends (Lecture 4) are taxed at 0%, 15% or 20% instead — the software's worksheet handles it.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>The whole ladder — one taxpayer, top to bottom</h2>
+    <p class="sub">The Lecture 4 W-2, 1099-INT and 1099-G, plus a student loan — all the way to tax</p>
+    <div class="cols">
+      <div>
+        <table class="sm">
+          <caption>Jordan — single, 30, no dependents, tax year 2026</caption>
+          <thead><tr><th scope="col">Line</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Wages (W-2 box 1)</td><td class="n">&#36;38,400</td></tr>
+            <tr><td>Interest (1099-INT box 1)</td><td class="n">&#36;312</td></tr>
+            <tr><td>Unemployment (1099-G box 1)</td><td class="n">&#36;8,000</td></tr>
+            <tr class="sub"><td>Total income</td><td class="n">&#36;46,712</td></tr>
+            <tr><td>Student loan interest (1098-E)</td><td class="n neg">(&#36;900)</td></tr>
+            <tr class="sub"><td>Adjusted gross income</td><td class="n">$45,812</td></tr>
+            <tr><td>Standard deduction, single</td><td class="n neg">($16,100)</td></tr>
+            <tr class="sub"><td>Taxable income</td><td class="n">$29,712</td></tr>
+            <tr class="tot"><td>Tax (10% and 12% brackets)</td><td class="n">about $3,317.44</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">Next lecture picks up here</span>Jordan's withholding was &#36;2,610 (W-2) + &#36;800 (1099-G) = &#36;3,410. Tax about $3,317.44. No credits yet. Refund or balance due? Lecture 6 finishes the return.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B — Form 1040 Job Aid, to see each of these lines on the real form.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — Social Security and other income</h2>
+    <p class="sub">New fact patterns. Tab D</p>
+    <div class="cols">
+      <div class="qbox">
+        <p><span class="qn">Q1</span>Elaine is single. Her SSA-1099 shows &#36;10,000 in box 5. Her only other income is &#36;15,000 of pension. How much of her Social Security is taxable?</p>
+        <ul class="choices"><li class="correct"><b>A.</b> &#36;0</li><li><b>B.</b> &#36;5,000</li><li><b>C.</b> &#36;8,500</li><li><b>D.</b> &#36;10,000</li></ul>
+        <button class="solbtn">Show solution</button>
+        <div class="sol"><p><b>A.</b> Provisional income = &#36;15,000 + &frac12; × &#36;10,000 = &#36;20,000, which is below the $25,000 base amount for a single filer. None of the benefit is taxable.</p></div>
+      </div>
+      <div class="qbox">
+        <p><span class="qn">Q2</span>Marcus won &#36;2,500 at a casino (Form W-2G) and lost &#36;3,000 over the rest of the year. He takes the standard deduction. What gambling income is reported on his return?</p>
+        <ul class="choices"><li><b>A.</b> &#36;0 — losses exceed winnings</li><li class="correct"><b>B.</b> &#36;2,500</li><li><b>C.</b> &#36;2,500 income and a &#36;2,500 deduction</li><li><b>D.</b> &#36;500 loss</li></ul>
+        <button class="solbtn">Show solution</button>
+        <div class="sol"><p><b>B.</b> Winnings are reported in full. Losses are deductible only on Schedule A by an itemizer, and only up to winnings; with the standard deduction, they give no benefit.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — adjustments</h2>
+    <p class="sub">Tab E</p>
+    <div class="cols">
+      <div class="qbox">
+        <p><span class="qn">Q3</span>Nadia teaches fourth grade full time and spent &#36;420 of her own money on classroom supplies in 2026. Her educator expense adjustment is:</p>
+        <ul class="choices"><li><b>A.</b> &#36;420</li><li class="correct"><b>B.</b> $350</li><li><b>C.</b> $300</li><li><b>D.</b> &#36;0 — supplies are not deductible</li></ul>
+        <button class="solbtn">Show solution</button>
+        <div class="sol"><p><b>B.</b> The 2026 limit is $350 per eligible educator ($300 was the 2025 limit). The &#36;70 above the cap is not deductible anywhere.</p></div>
+      </div>
+      <div class="qbox">
+        <p><span class="qn">Q4</span>Theo, single, modified AGI &#36;52,000, paid &#36;2,900 of interest on his own student loans (Form 1098-E). His student loan interest deduction is:</p>
+        <ul class="choices"><li><b>A.</b> &#36;2,900</li><li class="correct"><b>B.</b> $2,500</li><li><b>C.</b> &#36;0 — his income is too high</li><li><b>D.</b> &#36;1,450</li></ul>
+        <button class="solbtn">Show solution</button>
+        <div class="sol"><p><b>B.</b> Capped at $2,500. His MAGI is below the $85,000 start of the single phase-out, so the full cap applies.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — the 2026 deductions and the tax</h2>
+    <p class="sub">Tab F, and the rate table</p>
+    <div class="cols">
+      <div class="qbox">
+        <p><span class="qn">Q5</span>Walter, 70, single, has an SSN and modified AGI of &#36;40,000. He does not itemize. Besides his standard deduction of $16,100, which additional deductions may he take for 2026?</p>
+        <ul class="choices"><li><b>A.</b> $2,050 for age only</li><li><b>B.</b> $6,000 senior deduction only</li><li class="correct"><b>C.</b> Both: $2,050 for age and the $6,000 senior deduction</li><li><b>D.</b> Neither — his income is too high</li></ul>
+        <button class="solbtn">Show solution</button>
+        <div class="sol"><p><b>C.</b> The age-65 addition to the standard deduction ($2,050, unmarried) and the new $6,000 senior deduction are separate rules; both apply. His MAGI is below the $75,000 phase-out. Total deductions: $24,150.</p></div>
+      </div>
+      <div class="qbox">
+        <p><span class="qn">Q6</span>A married couple filing jointly has taxable income of &#36;50,000 and no qualified dividends. Using the 2026 rates, their tax before credits is about:</p>
+        <ul class="choices"><li><b>A.</b> &#36;6,000 (12% of everything)</li><li class="correct"><b>B.</b> $5,504</li><li><b>C.</b> &#36;5,000 (10% of everything)</li><li><b>D.</b> &#36;11,000 (22% of everything)</li></ul>
+        <button class="solbtn">Show solution</button>
+        <div class="sol"><p><b>B.</b> 10% × $24,800 = $2,480, plus 12% × (&#36;50,000 − $24,800) = $3,024. Each rate applies only inside its bracket.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Three things to take away · what to bring next time</p>
+    <ol class="steps">
+      <li><b>Social Security is taxed by the company it keeps.</b> Provisional income against $25,000 / $32,000 decides; the worksheet computes; 85% is the ceiling.</li>
+      <li><b>Adjustments come before AGI:</b> student loan interest to $2,500, educator expenses to $350, IRA contributions with the box 13 check.</li>
+      <li><b>2026 has new deductions for non-itemizers</b> — seniors $6,000, tips, overtime, car-loan interest, charity $1,000 — and every rate applies only inside its bracket.</li>
+    </ol>
+    <div class="cols">
+      <div class="box exam"><span class="lbl">Certification — two days</span>VSC, Intake/Interview &amp; QR, and Basic attempt 1 are all due <b>February 3</b>. Lecture 6 covers the credits and the refund; take the Basic test after it.</div>
+      <div class="box ref"><span class="lbl">Next lecture — bring Tabs G, H, I, J, K</span>Education credits, the earned income credit, withholding, and finishing the return.</div>
+    </div>
+  </section>
+
+</div>
+<script src="_assets/vita.js"></script>
+</body>
+</html>

@@ -1,0 +1,325 @@
+/* ACCT 4950 · VITA Basic — student lecture deck
+   Two views, one file:
+     slide view  — fixed 1280x720 canvas scaled to the window (projector / self-study)
+     document view — every slide stacked in a scrollable, reflowing page (screen readers,
+                     phones, printing). Toggle with the "Document view" button or the D key.
+   Accessibility contract (AU Web Accessibility checklist / WCAG 2.2 AA):
+     every colour pair below is >= 4.5:1 (verified by shared/vita_lectures/check_a11y.py),
+     real text everywhere (no images of text), sequential headings, table headers,
+     visible focus, no motion, no autoplay. */
+
+:root{
+  --navy:#1f3a5f; --navy-d:#14293f; --navy-l:#2f5b8c;
+  --teal:#0b6e66; --teal-l:#e3f2f0;
+  --gold:#7a5200; --gold-l:#fff4dc;
+  --red:#9b2c26;  --red-l:#fbeceb;
+  --grn:#2b6a3a;  --grn-l:#e8f4ea;
+  --pur:#55407f;  --pur-l:#f0ecf8;
+  --ink:#1b2430; --ink-2:#3f4c5a; --ink-3:#586878;
+  --line:#c9d3dc; --line-2:#e3e9ee; --bg:#ffffff; --bg-2:#f4f7fa;
+  --focus:#c8102e;
+  --serif:"Georgia","Times New Roman",serif;
+  --sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;
+  --mono:"Consolas","SF Mono",Menlo,monospace;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:#20272e; font-family:var(--sans); color:var(--ink);
+  overflow:hidden; -webkit-font-smoothing:antialiased; font-size:22px; line-height:1.4;
+}
+:focus-visible{outline:3px solid var(--focus); outline-offset:2px}
+.slide:focus,.slide:focus-visible{outline:none}
+.sr-only{position:absolute!important; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+
+/* ---------- stage / scaling (slide view) ---------- */
+#stage{
+  position:absolute; top:0; left:0; width:1280px; height:720px;
+  transform-origin:0 0; background:var(--bg);
+  box-shadow:0 0 60px rgba(0,0,0,.55);
+}
+.slide{
+  position:absolute; inset:0; display:none;
+  padding:50px 64px 66px; flex-direction:column; background:var(--bg);
+}
+.slide.on{display:flex}
+.slide > .fit{transform-origin:top left}
+
+/* ---------- headings ---------- */
+.slide h2{
+  font-family:var(--serif); font-size:36px; line-height:1.15;
+  color:var(--navy); margin:0 0 4px; letter-spacing:-.2px;
+}
+.slide h2 + .sub{
+  font-size:17px; color:var(--ink-3); margin:0 0 16px;
+  padding-bottom:10px; border-bottom:2px solid var(--line);
+}
+.slide h2:not(:has(+ .sub)){margin-bottom:16px; padding-bottom:10px; border-bottom:2px solid var(--line)}
+.slide h3{font-size:23px; color:var(--navy-l); margin:14px 0 7px; font-weight:700}
+.slide h3:first-child{margin-top:0}
+.slide h4{font-size:19px; margin:10px 0 5px; color:var(--ink-2); font-weight:700}
+
+/* ---------- title & section slides ---------- */
+.slide.title,.slide.section{
+  justify-content:center; background:linear-gradient(135deg,var(--navy) 0%,var(--navy-d) 100%);
+  color:#fff; padding:70px 84px;
+}
+.slide.title h1{font-family:var(--serif); font-size:54px; line-height:1.1; margin:0 0 14px; letter-spacing:-.6px; color:#fff}
+.slide.title .kicker,.slide.section .kicker{
+  font-size:16px; letter-spacing:2.4px; text-transform:uppercase;
+  color:#a9d4f5; margin:0 0 22px; font-weight:600;
+}
+.slide.title .tagline{font-size:24px; color:#a9d4f5; margin:0}
+.slide.title .meta{
+  font-size:19px; color:#d6e4f0; margin-top:26px; line-height:1.75;
+  border-top:1px solid rgba(255,255,255,.28); padding-top:20px;
+}
+.slide.title .meta b{color:#fff; font-weight:600}
+.slide.section h2{font-size:44px; color:#fff; border:0; margin:0; padding:0}
+.slide.section .sub{color:#a9d4f5; border:0; font-size:21px; margin-top:12px}
+.slide.title p,.slide.section p{max-width:1000px}
+
+/* ---------- text ---------- */
+.slide p{margin:0 0 10px}
+.slide .lead{font-size:25px; line-height:1.4; color:var(--ink-2); margin-bottom:14px}
+.slide ul,.slide ol{margin:0 0 10px; padding-left:30px}
+.slide li{margin:0 0 7px}
+.slide li li{margin:4px 0 0; font-size:.94em}
+.slide ul.tight li{margin:0 0 3px}
+.slide .note{font-size:16px; color:var(--ink-3); margin-top:auto; padding-top:8px}
+.slide b,.slide strong{color:var(--navy-d)}
+.slide em{font-style:italic}
+.slide code{font-family:var(--mono); font-size:.9em; background:var(--bg-2); padding:1px 5px; border-radius:3px}
+.slide .term{font-weight:700; color:var(--teal)}
+.slide .big{font-family:var(--serif); font-size:64px; line-height:1; color:var(--navy); margin:6px 0 4px}
+.slide .muted{color:var(--ink-3)}
+
+/* ---------- callout boxes (colour carries meaning) ---------- */
+.box{
+  border-left:6px solid var(--navy); background:var(--bg-2);
+  padding:12px 18px; margin:12px 0; border-radius:0 6px 6px 0; font-size:20px; line-height:1.4;
+}
+.box .lbl{
+  display:block; font-size:13.5px; font-weight:800; letter-spacing:1.6px;
+  text-transform:uppercase; color:var(--navy); margin-bottom:4px;
+}
+.box.key{border-color:var(--navy)}
+.box.warn{border-color:var(--red); background:var(--red-l)} .box.warn .lbl{color:var(--red)}
+.box.exam{border-color:var(--pur); background:var(--pur-l)} .box.exam .lbl{color:var(--pur)}
+.box.emph{border-color:var(--gold); background:var(--gold-l)} .box.emph .lbl{color:var(--gold)}
+.box.term{border-color:var(--teal); background:var(--teal-l)} .box.term .lbl{color:var(--teal)}
+.box.new{border-color:var(--grn); background:var(--grn-l)} .box.new .lbl{color:var(--grn)}
+.box.ref{border-color:var(--navy-l); background:var(--bg-2)} .box.ref .lbl{color:var(--navy-l)}
+.box p{margin:0 0 6px} .box p:last-child{margin:0}
+.box ul{margin:4px 0 0; padding-left:24px} .box li{margin:0 0 3px}
+
+/* ---------- layout ---------- */
+.cols{display:grid; grid-template-columns:1fr 1fr; gap:28px; align-items:start}
+.cols.w64{grid-template-columns:1.6fr 1fr}
+.cols.w46{grid-template-columns:1fr 1.6fr}
+.cols.w73{grid-template-columns:2.4fr 1fr}
+.cols.w37{grid-template-columns:1fr 2.4fr}
+.cols > div > :first-child{margin-top:0}
+
+/* ---------- figures (illustrations) ---------- */
+figure{margin:0}
+figure.illus{display:flex; flex-direction:column; align-items:center; justify-content:flex-start}
+figure.illus img{max-width:100%; max-height:400px; height:auto; border-radius:8px}
+figure.illus figcaption{font-size:16px; color:var(--ink-3); margin-top:6px; text-align:center; max-width:520px}
+figure.illus.sm img{max-height:260px}
+figure.illus.xs img{max-height:190px}
+figure.hero{display:flex; justify-content:center; align-items:center; margin:8px 0}
+figure.hero img{max-height:330px; max-width:100%; border-radius:8px}
+
+/* ---------- tables ---------- */
+table{border-collapse:collapse; width:100%; margin:6px 0 12px; font-size:20px}
+table.sm{font-size:18.5px} table.xs{font-size:16.5px}
+caption{caption-side:top; text-align:left; font-weight:700; color:var(--navy-l); font-size:.92em; padding:0 0 6px}
+th{background:var(--navy); color:#fff; text-align:left; padding:8px 12px; font-weight:700; font-size:.92em}
+th.n{text-align:right}
+td{padding:7px 12px; border-bottom:1px solid var(--line-2); vertical-align:top}
+td.n{text-align:right; font-variant-numeric:tabular-nums}
+td.neg{color:var(--red)}
+tr.hd td{background:var(--bg-2); font-weight:700; color:var(--navy)}
+tr.sub td{font-weight:600; border-top:1px solid var(--line)}
+tr.tot td{font-weight:800; border-top:2px solid var(--navy); border-bottom:3px double var(--navy); color:var(--navy-d)}
+tr.ok td{background:var(--grn-l)} tr.no td{background:var(--red-l)}
+td .ok{color:var(--grn); font-weight:700} td .no{color:var(--red); font-weight:700}
+table th[scope=row]{background:var(--bg-2); color:var(--navy); font-weight:700; text-align:left}
+
+/* ---------- document mock (a tax form, drawn with real text) ---------- */
+.doc{border:2px solid var(--ink-2); border-radius:6px; padding:12px 16px; background:#fff; font-size:18px}
+.doc .dh{font-weight:800; color:var(--ink); border-bottom:2px solid var(--ink-2); padding-bottom:6px; margin-bottom:8px; display:flex; justify-content:space-between}
+.doc .dh span{font-weight:400; color:var(--ink-3)}
+.doc .grid{display:grid; grid-template-columns:repeat(2,1fr); gap:6px 14px}
+.doc .grid.c3{grid-template-columns:repeat(3,1fr)}
+.doc .bx{border:1px solid var(--line); padding:5px 8px; border-radius:3px; background:#fff}
+.doc .bx .bn{display:block; font-size:12.5px; color:var(--ink-3); text-transform:uppercase; letter-spacing:.6px}
+.doc .bx .bv{font-family:var(--mono); font-size:19px; color:var(--ink)}
+.doc .bx.hl{border-color:var(--gold); background:var(--gold-l)}
+.doc .bx.hl .bn{color:var(--gold)}
+
+/* ---------- flow diagrams (an ordered list drawn as boxes and arrows) ---------- */
+ol.flow{list-style:none; padding:0; margin:12px 0; display:flex; align-items:stretch; gap:0; counter-reset:f}
+ol.flow > li{
+  flex:1; position:relative; background:var(--bg-2); border:2px solid var(--navy-l);
+  border-radius:8px; padding:12px 14px 12px 16px; font-size:19px; line-height:1.3; margin:0 26px 0 0;
+}
+ol.flow > li:last-child{margin-right:0}
+ol.flow > li::after{
+  content:"\2192"; position:absolute; right:-24px; top:50%; transform:translateY(-50%);
+  color:var(--navy-l); font-size:26px; font-weight:700;
+}
+ol.flow > li:last-child::after{content:none}
+ol.flow > li b{display:block; color:var(--navy); margin-bottom:3px; font-size:20px}
+ol.flow > li.hi{background:var(--gold-l); border-color:var(--gold)}
+ol.flow > li.go{background:var(--grn-l); border-color:var(--grn)}
+ol.flow > li.stop{background:var(--red-l); border-color:var(--red)}
+ol.flow.v{flex-direction:column; max-width:640px}
+ol.flow.v > li{margin:0 0 30px}
+ol.flow.v > li::after{content:"\2193"; right:auto; left:50%; top:auto; bottom:-31px; transform:translateX(-50%)}
+ol.flow.v > li:last-child{margin-bottom:0}
+
+/* ---------- the 1040 "map" (vertical ladder, reused in every lecture) ---------- */
+ol.ladder{list-style:none; padding:0; margin:6px 0; counter-reset:l}
+ol.ladder > li{
+  display:grid; grid-template-columns:44px 1fr auto; align-items:center; gap:12px;
+  padding:7px 12px; margin:0 0 5px; border-radius:6px; background:var(--bg-2); border-left:6px solid var(--line);
+  font-size:20px;
+}
+ol.ladder > li::before{
+  counter-increment:l; content:counter(l);
+  width:34px; height:34px; border-radius:50%; background:var(--navy); color:#fff;
+  display:flex; align-items:center; justify-content:center; font-weight:800; font-size:17px;
+}
+ol.ladder > li .op{font-family:var(--mono); color:var(--ink-3); font-size:17px; white-space:nowrap}
+ol.ladder > li.hi{background:var(--gold-l); border-left-color:var(--gold)}
+ol.ladder > li.hi::before{background:var(--gold)}
+ol.ladder > li.dim{opacity:.55}
+
+/* ---------- decision tree (nested list) ---------- */
+.tree{list-style:none; padding:0; margin:6px 0; font-size:19.5px}
+.tree > li{padding:8px 14px; border-left:4px solid var(--navy-l); background:var(--bg-2); border-radius:0 6px 6px 0; margin:0 0 8px}
+.tree .q{font-weight:700; color:var(--navy)}
+.tree ul{list-style:none; padding-left:0; margin:6px 0 0}
+.tree ul li{padding:4px 0 4px 14px; border-left:3px solid var(--line)}
+.tree .yes{color:var(--grn); font-weight:700} .tree .no{color:var(--red); font-weight:700}
+.tree .ans{display:inline-block; padding:1px 9px; border-radius:12px; font-weight:700; font-size:.9em}
+.tree .ans.go{background:var(--grn-l); color:var(--grn)} .tree .ans.stop{background:var(--red-l); color:var(--red)}
+.tree .ans.next{background:var(--gold-l); color:var(--gold)}
+
+/* ---------- steps / chips / mnemonics / formulas ---------- */
+ol.steps{list-style:none; padding:0; margin:6px 0; counter-reset:s}
+ol.steps li{position:relative; padding:0 0 0 46px; margin:0 0 10px; font-size:21px}
+ol.steps li::before{
+  counter-increment:s; content:counter(s); position:absolute; left:0; top:1px;
+  width:32px; height:32px; border-radius:50%; background:var(--navy); color:#fff;
+  display:flex; align-items:center; justify-content:center; font-weight:800; font-size:16px;
+}
+.chips{display:flex; flex-wrap:wrap; gap:8px; margin:8px 0}
+.chip{padding:4px 14px; border-radius:16px; border:2px solid var(--line); font-size:17px; color:var(--ink-2); background:#fff}
+.chip.on{background:var(--navy); color:#fff; border-color:var(--navy)}
+.chip.ok{background:var(--grn-l); color:var(--grn); border-color:var(--grn)}
+.chip.no{background:var(--red-l); color:var(--red); border-color:var(--red)}
+.mnem{display:flex; align-items:center; gap:14px; margin:6px 0}
+.mnem .ltr{width:46px; height:46px; border-radius:8px; background:var(--navy); color:#fff; font-family:var(--serif); font-size:26px; font-weight:700; display:flex; align-items:center; justify-content:center; flex:none}
+.mnem .txt{font-size:20px}
+.formula{
+  font-family:var(--serif); font-size:26px; text-align:center; padding:14px 18px; margin:12px 0;
+  border:2px solid var(--line); border-radius:8px; background:var(--bg-2); color:var(--navy-d);
+}
+.formula .hl{color:var(--gold); font-weight:700}
+.formula.sm{font-size:22px}
+.kv{display:grid; grid-template-columns:auto 1fr; gap:6px 18px; font-size:20px; margin:6px 0}
+.kv dt{font-weight:700; color:var(--navy)} .kv dd{margin:0}
+
+/* ---------- practice question box ---------- */
+.qbox{border:2px solid var(--pur); border-radius:8px; padding:14px 18px; margin:8px 0; background:#fff}
+.qbox p{margin:0 0 8px; font-size:20px}
+.qbox .qn{display:inline-block; background:var(--pur); color:#fff; font-weight:800; font-size:15px; padding:2px 10px; border-radius:12px; margin-right:10px; vertical-align:middle}
+.qbox ul.choices{list-style:none; padding:0; margin:6px 0 10px}
+.qbox ul.choices li{padding:4px 12px; margin:0 0 4px; border-radius:6px; font-size:19.5px}
+.qbox .solbtn{
+  font:inherit; font-size:17px; font-weight:700; color:#fff; background:var(--pur);
+  border:0; border-radius:6px; padding:7px 16px; cursor:pointer;
+}
+.qbox .sol{display:none; margin-top:10px; padding-top:10px; border-top:1px dashed var(--pur); font-size:19px}
+.qbox.revealed .sol{display:block}
+.qbox.revealed .solbtn{display:none}
+.qbox.revealed ul.choices li.correct{background:var(--grn-l); font-weight:700}
+.qbox .sol p{margin:0 0 6px}
+
+/* ---------- chrome (progress bar, counter, nav) ---------- */
+#bar{position:absolute; left:0; bottom:0; height:6px; background:var(--teal)}
+#num{position:absolute; right:64px; bottom:18px; font-size:15px; color:var(--ink-3)}
+#tag{position:absolute; left:64px; bottom:18px; font-size:15px; color:var(--ink-3)}
+.slide.title #tag,.slide.title #num,.slide.section #tag,.slide.section #num{color:#a9d4f5}
+#nav{
+  position:fixed; left:50%; bottom:10px; transform:translateX(-50%); z-index:20;
+  display:flex; gap:6px; align-items:center; background:rgba(20,41,63,.92); padding:6px 8px; border-radius:8px;
+  opacity:.25; transition:opacity .2s;
+}
+#nav:hover,#nav:focus-within{opacity:1}
+#nav button{
+  font:inherit; font-size:14px; color:#fff; background:transparent; border:1px solid rgba(255,255,255,.4);
+  border-radius:5px; padding:4px 10px; cursor:pointer;
+}
+#nav button:hover{background:rgba(255,255,255,.15)}
+#nav button:focus-visible{outline:3px solid #ffd166; outline-offset:1px}
+#nav .cnt{color:#fff; font-size:14px; padding:0 8px; min-width:72px; text-align:center}
+#nav .hint{color:#d6e4f0; font-size:12.5px; padding:0 6px; display:none}
+#nav:hover .hint,#nav:focus-within .hint{display:inline}
+
+/* ---------- overview (O key) ---------- */
+body.ov{overflow:auto; background:#e6ebf0}
+body.ov #stage{position:static; transform:none!important; width:auto; height:auto; box-shadow:none; background:transparent; display:grid; grid-template-columns:repeat(3,1fr); gap:20px; padding:20px}
+body.ov .slide{display:flex!important; position:relative; inset:auto; width:100%; aspect-ratio:16/9; height:auto; transform:none; overflow:hidden; cursor:pointer; border:2px solid var(--line); border-radius:6px; padding:20px 26px; font-size:9px}
+body.ov .slide > .fit{transform:scale(.36)!important; width:278%!important}
+body.ov #bar,body.ov #num,body.ov #tag,body.ov #nav{display:none}
+
+/* ---------- document view (D key / button) ---------- */
+body.doc{overflow:auto; background:#e9edf1; font-size:19px}
+body.doc #stage{position:static; transform:none!important; width:auto; height:auto; box-shadow:none; background:transparent; padding:18px 12px 60px; left:auto!important; top:auto!important}
+body.doc .slide{
+  display:flex!important; position:relative; inset:auto; width:100%; max-width:1080px; height:auto; min-height:0;
+  margin:0 auto 22px; padding:34px 44px 30px; border-radius:8px; box-shadow:0 1px 4px rgba(0,0,0,.12);
+}
+body.doc .slide > .fit{transform:none!important; width:100%!important}
+body.doc .slide.title,body.doc .slide.section{padding:50px 54px}
+body.doc .slide .note{margin-top:14px}
+body.doc #bar{display:none}
+body.doc #num{position:static; text-align:right; font-size:13px; margin-top:12px}
+body.doc #tag{display:none}
+body.doc .slide h2{font-size:30px} body.doc .slide.title h1{font-size:42px}
+body.doc .big{font-size:48px}
+body.doc figure.illus img{max-height:360px}
+@media (max-width:820px){
+  body.doc{font-size:17px}
+  body.doc .slide{padding:22px 18px 20px; overflow-x:auto}
+  body.doc .cols,body.doc .cols.w64,body.doc .cols.w46,body.doc .cols.w73,body.doc .cols.w37{grid-template-columns:1fr; gap:14px}
+  body.doc ol.flow{flex-direction:column}
+  body.doc ol.flow > li{margin:0 0 30px}
+  body.doc ol.flow > li::after{content:"\2193"; right:auto; left:50%; top:auto; bottom:-31px; transform:translateX(-50%)}
+  body.doc ol.flow > li:last-child{margin-bottom:0}
+  body.doc .slide h2{font-size:25px} body.doc .slide.title h1{font-size:32px}
+  body.doc .slide.title,body.doc .slide.section{padding:30px 22px}
+  body.doc table{font-size:15px} body.doc .box{font-size:16.5px}
+  body.doc .doc .grid,body.doc .doc .grid.c3{grid-template-columns:1fr 1fr}
+}
+
+/* ---------- print (every slide, one per page) ---------- */
+@media print{
+  @page{size:landscape; margin:.4in}
+  body{overflow:visible; background:#fff; font-size:16px}
+  #stage{position:static; transform:none!important; width:auto; height:auto; box-shadow:none; left:auto!important; top:auto!important}
+  .slide{display:flex!important; position:relative; inset:auto; width:100%; height:auto; min-height:6.6in; page-break-after:always; break-after:page; border:1px solid var(--line); margin:0 0 .2in; padding:.35in .45in}
+  .slide > .fit{transform:none!important; width:100%!important}
+  .slide.title,.slide.section{background:var(--navy)!important; -webkit-print-color-adjust:exact; print-color-adjust:exact}
+  .qbox .sol{display:block!important} .qbox .solbtn{display:none}
+  #bar,#nav{display:none}
+  #num{position:static; text-align:right; font-size:11px}
+  .slide h2{font-size:24px} .slide.title h1{font-size:34px}
+  figure.illus img{max-height:3in}
+}
+@media (prefers-reduced-motion:reduce){ #nav{transition:none} }
