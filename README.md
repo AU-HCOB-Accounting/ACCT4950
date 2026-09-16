@@ -12,10 +12,13 @@ Published (later) with GitHub Pages; the same layout as the ACCT 2101 site:
       lectures/                  six VITA Basic lecture decks (HTML, accessible)
         _assets/vita.css, vita.js
         images/L0N/              illustrations (WebP) + IMAGE_PROMPTS.md
+      instructor/                instructor notes, English + Korean (git-ignored, never published)
 
 The decks are generated — do not edit them here. Sources, the tax-facts file, the build
 script and the checks live in the private HCOB_Lecture_Materials repository under
-`shared/vita_lectures/`. Instructor notes are private and are not in this repository.
+`shared/vita_lectures/`. The instructor notes are built into `2027spring/instructor/` on the
+professor's machine only: that folder is listed in `.gitignore`, so it is never committed or
+published with the site.
 
 ## Accessibility
 

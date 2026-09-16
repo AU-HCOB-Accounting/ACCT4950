@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Instructor notes (English + Korean) are built here by shared/vita_lectures/build.py.
+# Private: this repo becomes a public GitHub Pages site, so the folder is never committed.
+2027spring/instructor/
