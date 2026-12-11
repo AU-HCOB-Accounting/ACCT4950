@@ -581,7 +581,7 @@
       <li><b>Cash, checks, and app payments with no form at all.</b> These must be reported too.</li>
       <li><b>Tips</b> that customers gave a self-employed worker.</li>
     </ul>
-    <div class="box key"><span class="lbl">In TaxSlayer</span>Enter each 1099-NEC first and link it to the Schedule C. Then enter the rest (1099-K, cash) on the Schedule C income screen. Do not type the 1099-NEC amount in again.</div>
+    <div class="box key"><span class="lbl">In TaxSlayer</span>Enter each self-employment 1099-NEC first and link it to the Schedule C. Then enter the rest (1099-K, cash) on the Schedule C income screen. Do not type the 1099-NEC amount in again.</div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, D-28–D-29, D-39 (Schedule C income).</div>
   </section>
 
@@ -691,7 +691,7 @@
         <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> The line at the top of Schedule 1; it nets to zero.</p><p class="look">Pub 4012, D-35.</p></div>
       </div>
       <div class="qbox">
-        <p><span class="qn">Practice 13</span>A 1099-K's box 1a shows &#36;12,400; the app kept &#36;1,650 in fees. Gross receipts are &#36;10,750.</p>
+        <p><span class="qn">Practice 13</span>A 1099-K's box 1a shows &#36;12,400, with no sales tax in it; the app kept &#36;1,650 in fees. Gross receipts are &#36;10,750.</p>
         <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
         <button class="solbtn">Show answer</button>
         <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> &#36;12,400; the &#36;1,650 is an expense.</p><p class="look">Pub 4012, D-33.</p></div>
@@ -742,7 +742,7 @@
         <tr><th scope="row">Advertising; taxes and licenses</th><td>Flyers and online ads; a business license or a required permit</td></tr>
         <tr><th scope="row">Business meals</th><td>Generally 50% of a meal with a customer, with the owner present</td></tr>
         <tr><th scope="row">Education</th><td>A course that keeps up skills the business needs</td></tr>
-        <tr><th scope="row">Tools and equipment</th><td>Each item or invoice up to $2,500, with the de minimis election: Other Expenses, and a statement attached to the return</td></tr>
+        <tr><th scope="row">Tools and equipment</th><td>Each item or invoice up to $2,500, if the business already expenses such items as a policy. De minimis election: Other Expenses, and a statement with the return filed on time (extensions count)</td></tr>
       </tbody>
     </table>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, D-36, D-41; Pub 4491, lesson on business income.</div>
@@ -756,7 +756,7 @@
       <caption>Costs that do not go on Schedule C, and why</caption>
       <thead><tr><th scope="col">Cost</th><th scope="col">Why not</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Commuting: home to the first stop, last stop to home</th><td>Personal travel</td></tr>
+        <tr><th scope="row">Commuting: usually home to the first stop, last stop to home</th><td>Personal travel (D-44 has exceptions)</td></tr>
         <tr><th scope="row">Parking tickets and traffic fines</th><td>Never deductible</td></tr>
         <tr><th scope="row">The owner's own lunches</th><td>Personal</td></tr>
         <tr><th scope="row">Gas, oil, repairs, car insurance, lease payments</th><td>Already built into the standard mileage rate</td></tr>
@@ -824,7 +824,7 @@
     <p class="sub">The first and last trips of the day are usually commuting</p>
     <div class="cols">
       <ul class="tight">
-        <li><b>Commuting</b>: home to the first business stop, and the last stop back home. Not deductible.</li>
+        <li><b>Commuting</b>: usually home to the first business stop, and the last stop back home. Not deductible.</li>
         <li><b>Business</b>: between customers or job sites. Rideshare and delivery drivers count the miles between pick-ups.</li>
         <li>With a regular workplace, a trip between home and a temporary work location is business (D-44 chart).</li>
         <li>Keep a written record: date, start and end, miles, purpose. A map app or a calendar can help rebuild it.</li>
@@ -1223,9 +1223,9 @@
     <h2>Health insurance for the self-employed</h2>
     <p class="sub">A preview: an adjustment to income, not a Schedule C expense</p>
     <ul>
-      <li>Premiums the self-employed person paid for health insurance for themselves, a spouse, dependents, or a child under 27 can be an <b>adjustment</b> on Schedule 1 (with Form 7206 when it is required).</li>
+      <li>Premiums the self-employed person paid for health insurance for themselves, a spouse, dependents, or a child under 27 at year-end can be an <b>adjustment</b> on Schedule 1 (with Form 7206 when it is required).</li>
       <li>The adjustment cannot be more than the net profit minus the deductible half of SE tax.</li>
-      <li>No adjustment for a month when the person could join a health plan subsidized by an employer (their own, a spouse's, a dependent's, or a child's under 27).</li>
+      <li>No adjustment for a month when the person could join a health plan subsidized by an employer (their own, a spouse's, a dependent's, or a child's under 27 at year-end).</li>
       <li>Enter the premiums on the Schedule C expenses screen under health insurance; TaxSlayer moves them to Schedule 1.</li>
       <li>Combined with the premium tax credit → out of scope (Extra 2 covers the credit).</li>
     </ul>
@@ -1238,7 +1238,7 @@
     <p class="sub">What a second volunteer checks before the client signs</p>
     <div class="cols">
       <ul class="tight">
-        <li>Every business 1099 is entered and linked, and the cash income is included</li>
+        <li>Every business 1099-NEC is entered and linked; the 1099-K and cash income are included</li>
         <li>No 1099 amount is counted twice</li>
         <li>Expenses are ordinary, necessary, and supported</li>
         <li>Business miles are split by date (January–June, July–December)</li>
@@ -1354,7 +1354,7 @@
       <dl class="kv">
         <dt>Ordinary</dt><dd>Common and accepted in that business</dd>
         <dt>Necessary</dt><dd>Helpful and appropriate for it</dd>
-        <dt>Commuting</dt><dd>Home to the first stop; last stop home</dd>
+        <dt>Commuting</dt><dd>Usually home to the first stop; last stop home (D-44 exceptions)</dd>
         <dt>SE tax</dt><dd>Social Security and Medicare for the self-employed</dd>
         <dt>QBI</dt><dd>Net profit minus half of SE tax (and a few others)</dd>
         <dt>Due diligence</dt><dd>Doing your part to make the return correct</dd>
