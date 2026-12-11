@@ -108,12 +108,12 @@
         <caption>Common nontaxable income</caption>
         <thead><tr><th scope="col">Not taxable</th><th scope="col">Note</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Gifts and inheritances</th><td>A distribution from an <em>inherited</em> IRA or pension is taxable</td></tr>
+          <tr><th scope="row">Gifts and inheritances</th><td>A distribution from an <em>inherited</em> IRA or pension is taxed as it would have been for the original owner</td></tr>
           <tr><th scope="row">Child support received</th><td>Never income</td></tr>
           <tr><th scope="row">Supplemental Security Income (SSI), TANF, SNAP</th><td>Welfare payments</td></tr>
           <tr><th scope="row">Workers' compensation; veterans' benefits</th><td>Including veterans' disability benefits</td></tr>
           <tr><th scope="row">Life insurance proceeds paid on death</th><td>Insurance proceeds</td></tr>
-          <tr><th scope="row">Scholarships used for tuition and required fees</th><td>Room and board money is taxable</td></tr>
+          <tr><th scope="row">Scholarships a degree candidate uses for tuition, required fees, books and supplies</th><td>Money for room and board, or pay for teaching or research, is taxable</td></tr>
           <tr><th scope="row">Interest on state and local bonds</th><td>Tax-exempt: <b>reported</b>, but not taxed</td></tr>
         </tbody>
       </table>
@@ -180,7 +180,7 @@
         <tr><th scope="row">1099-G unemployment; last year's state income tax refund</th><td>All levels</td></tr>
         <tr><th scope="row">1099-R with the taxable amount in box 2a</th><td>Basic</td></tr>
         <tr><th scope="row">1099-R with box 2a blank and "not determined" checked</th><td><b>Advanced</b></td></tr>
-        <tr><th scope="row">The 10% additional tax on an early distribution</th><td>Basic; an <b>exception</b> needs Advanced</td></tr>
+        <tr><th scope="row">The 10% additional tax on an early distribution</th><td>Basic; claiming an <b>exception</b> on Form 5329 needs Advanced (code 2 needs nothing more)</td></tr>
         <tr><th scope="row">Stock sales (1099-B), 1099-NEC, 1099-K for a business, rental income</th><td><b>Advanced</b> or out of scope</td></tr>
       </tbody>
     </table>
@@ -275,7 +275,7 @@
           <tr><th scope="row">1</th><td>Taxable wages: Form 1040 line 1a</td></tr>
           <tr><th scope="row">2</th><td>Federal income tax withheld: a <b>payment</b>; adds to the refund</td></tr>
           <tr><th scope="row">3, 5</th><td>Pay subject to Social Security / Medicare tax; often larger than box 1</td></tr>
-          <tr><th scope="row">4, 6</th><td>Payroll taxes paid: <em>not</em> income tax withheld, never a payment on Form 1040</td></tr>
+          <tr><th scope="row">4, 6</th><td>Payroll taxes paid: <em>not</em> income tax withheld. Only an excess from two or more employers comes back, as a credit</td></tr>
           <tr><th scope="row">7, 8</th><td>Reported tips (already in box 1); box 8 allocated tips are <b>Advanced</b></td></tr>
         </tbody>
       </table>
@@ -472,7 +472,7 @@
     <p class="sub">What the software does for you, and what it does not</p>
     <div class="cols">
       <div>
-        <div class="box emph"><span class="lbl">In the software</span>TaxSlayer fills boxes 3, 4, 5, 6 and 16 from box 1. If the paper W-2 shows different figures, change them to match. More than four box 12 codes: enter a second W-2 for the extra codes.</div>
+        <div class="box emph"><span class="lbl">In the software</span>TaxSlayer fills boxes 3, 4, 5, 6 and 16 from box 1. If the paper W-2 shows different figures, change them to match. More than four box 12 codes: enter a second W-2 with the extra codes and &#36;1 in box 1, and take &#36;1 off box 1 of the first.</div>
         <div class="box key"><span class="lbl">ITIN holders</span>For a taxpayer with an ITIN, TaxSlayer asks for the ITIN or SSN exactly as shown on the original W-2: key what you see.</div>
       </div>
       <div>
@@ -672,7 +672,7 @@
         </div>
         <ul class="tight">
           <li><b>Box 1</b> goes on Schedule 1 as unemployment compensation: taxable in full.</li>
-          <li><b>Box 4</b>: withholding, if the taxpayer chose 10% withholding (Form W-4V). Many do not; expect a balance due.</li>
+          <li><b>Box 4</b>: withholding, if the taxpayer chose 10% withholding (Form W-4V). Many do not, which can leave a balance due.</li>
           <li>Benefits repaid in the same year: enter the repayment; TaxSlayer subtracts it from box 1.</li>
         </ul>
       </div>
@@ -723,7 +723,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>False.</b> Unemployment is fully taxable whether or not tax was withheld. With none withheld, expect a balance due.</p>
+        <p><b>False.</b> Unemployment is fully taxable whether or not tax was withheld. Whether a balance is due depends on the total tax, the payments and any refundable credits.</p>
         <p class="look">Look it up: Pub 4012, Tab D, Income Quick Reference Guide and How/Where to Enter Income.</p>
       </div>
     </div>
@@ -763,8 +763,8 @@
           <tbody>
             <tr><th scope="row">Employer pension</th><td>Usually not (employer paid)</td><td>Fully taxable, unless the employee put in after-tax dollars (box 5, box 9b)</td></tr>
             <tr><th scope="row">401(k), 403(b), traditional IRA</th><td>No: pre-tax contributions</td><td>Fully taxable</td></tr>
-            <tr><th scope="row">Roth IRA, Roth 401(k)</th><td>Yes: after-tax contributions</td><td>Not taxable if "qualified" (age 59½ and 5 years)</td></tr>
-            <tr><th scope="row">Rollover to another retirement account</th><td>—</td><td>Not taxable: the money stayed in the system</td></tr>
+            <tr><th scope="row">Roth IRA, Roth 401(k)</th><td>Yes: after-tax contributions</td><td>Not taxable if "qualified": after the 5-year period, and at age 59½, on disability or at death (a Roth IRA also: a first home)</td></tr>
+            <tr><th scope="row">Rollover to another retirement account</th><td>—</td><td>Not taxable if the rollover rules are met; pre-tax money moved into a Roth is generally taxable</td></tr>
           </tbody>
         </table>
         <div class="box term"><span class="lbl">Term</span><b>Distribution</b>: any money paid out of a retirement account. <b>Basis</b>: the part the taxpayer already paid tax on; it comes back tax-free.</div>
@@ -814,7 +814,7 @@
       <div>
         <ul class="tight">
           <li><b>Box 2a shown</b>: use it. Basic.</li>
-          <li><b>Box 2a blank and 2b "not determined" checked</b>: the taxable part needs the Simplified Method (box 9b, start date, ages). <b>Advanced.</b></li>
+          <li><b>Box 2a blank and 2b "not determined" checked</b>: the taxable part has to be figured, usually (not always) with the Simplified Method (box 9b, start date, ages). <b>Advanced.</b></li>
           <li><b>Box 5 equals box 1</b>: the taxpayer's own after-tax money came back; none is taxable.</li>
           <li><b>IRA box checked</b>: ask "Were your IRA contributions deducted?" Nondeductible contributions need Form 8606: out of scope.</li>
           <li><b>Payer's TIN and name</b> entered exactly: a mismatch is a common e-file reject.</li>
@@ -907,7 +907,7 @@
         <figure class="illus xs">
           <img src="images/L04/fig-4-4-birthday-candles.webp" alt="A birthday cake with many lit candles and a small hourglass beside it: the age milestone that ends the early distribution tax.">
         </figure>
-        <div class="box key"><span class="lbl">Rule</span>"I needed the money" is not an exception. A car, a wedding, a vacation, credit-card bills: code 1, income tax plus 10%.</div>
+        <div class="box key"><span class="lbl">Rule</span>"I needed the money" is not an exception by itself. A wedding or a vacation: code 1, income tax plus 10%. A true emergency may fit an exception on the next slide; claiming it needs Advanced.</div>
       </div>
     </div>
   </section>
@@ -1157,7 +1157,7 @@
         <p><span class="qn">Practice 19</span>A Basic volunteer may figure the taxable part of a pension when box 2a is blank and "not determined" is checked.</p>
         <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
         <button class="solbtn">Show answer</button>
-        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> That needs the Simplified Method: Advanced.</p><p class="look">Look it up: Pub 4012, Scope of Service chart, Form 1099-R.</p></div>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Basic covers a pension only when the taxable amount is shown. Figuring it (usually with the Simplified Method) needs Advanced.</p><p class="look">Look it up: Pub 4012, Scope of Service chart, Form 1099-R.</p></div>
       </div>
     </div>
   </section>
@@ -1186,9 +1186,9 @@
     <h2>Wrap-up</h2>
     <p class="sub">Four things to take away</p>
     <ol class="steps">
-      <li><b>Enter what is printed.</b> Box 1 of a W-2 is the taxable wage even when box 3 is bigger; 1099-DIV box 1b is inside box 1a; a 1099-G is taxable with or without withholding.</li>
+      <li><b>Enter what is printed.</b> Box 1 of a W-2 is the taxable wage even when box 3 is bigger; 1099-DIV box 1b is inside box 1a; unemployment on a 1099-G is taxable with or without withholding.</li>
       <li><b>Taxable and earned are two questions.</b> Interest and unemployment are taxable but not earned; a code 3 disability pension before minimum retirement age is earned income.</li>
-      <li><b>On a 1099-R, box 2a and the box 7a code tell the story.</b> Code 1 under 59½ means 10% more; code G with 2a = 0 means nothing is taxed; an exception or a blank box 2a means Advanced.</li>
+      <li><b>On a 1099-R, box 2a and the box 7a code tell the story.</b> Code 1 under 59½ means 10% more; code G with 2a = 0 means nothing is taxed; code 2 needs nothing more. Claiming an exception on Form 5329, or figuring a taxable amount the payer did not determine, needs Advanced.</li>
       <li><b>Every form has a withholding box.</b> Find it, enter it, and never confuse it with Social Security tax.</li>
     </ol>
     <div class="box ref"><span class="lbl">Coming next</span>Social Security benefits, other income, adjustments, and the new 2026 deductions: from income all the way down to tax. Keep Pub 4012 Tabs D, E and F at hand.</div>
