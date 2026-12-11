@@ -4,6 +4,13 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Instructor notes (English + Korean) are built here by shared/vita_lectures/build.py.
+# Instructor notes (English + Korean) are built here by acct4950/vita_lectures/build.py.
 # Private: this repo becomes a public GitHub Pages site, so the folder is never committed.
 2027spring/instructor/
+
+# TaxSlayer Practice Lab deck and its screenshots (acct4950/vita_lectures/build.py lab). Course-only (D2L),
+# never on the public site: it shows TaxSlayer screens (professor 2026-12-11; Codex review finding 1).
+2027spring/lab/
+
+# Component demo for the deck writers (acct4950/vita_lectures/build.py demo). Never published.
+2027spring/lectures/_demo-components.html

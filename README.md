@@ -16,7 +16,7 @@ Published (later) with GitHub Pages; the same layout as the ACCT 2101 site:
 
 The decks are generated — do not edit them here. Sources, the tax-facts file, the build
 script and the checks live in the private HCOB_Lecture_Materials repository under
-`shared/vita_lectures/`. The instructor notes are built into `2027spring/instructor/` on the
+`acct4950/vita_lectures/`. The instructor notes are built into `2027spring/instructor/` on the
 professor's machine only: that folder is listed in `.gitignore`, so it is never committed or
 published with the site.
 

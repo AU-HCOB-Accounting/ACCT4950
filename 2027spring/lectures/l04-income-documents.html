@@ -4,403 +4,921 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VITA Lecture 4 — Reading Income Documents</title>
-<meta name="description" content="ACCT 4950 VITA Lecture 4: Form W-2 box by box, 1099-INT, 1099-DIV and qualified dividends, 1099-G unemployment, and 1099-R retirement income.">
+<meta name="description" content="ACCT 4950 VITA Lecture 4: Form W-2 box by box, the new tips and overtime codes, 1099-INT, 1099-DIV, 1099-G, and 1099-R with the early distribution tax.">
 <link rel="stylesheet" href="_assets/vita.css">
 </head>
 <body data-tag="ACCT 4950 · VITA · Lecture 4">
 <div id="stage">
 
-  <section class="slide title">
-    <p class="kicker">ACCT 4950 · Service Learning in Tax · Spring 2027</p>
-    <h1>Reading Income Documents</h1>
-    <p class="tagline">Lecture 4 — W-2, 1099-INT, 1099-DIV, 1099-G, and 1099-R: every box that matters, and where it goes</p>
-    <div class="meta">
-      <b>Lecture 4 of 6</b><br>
-      Dr. Sang Hyun Park &nbsp;·&nbsp; Monday &amp; Wednesday, 2:30 – 3:45 p.m.
+  <!-- ============ Opening ============ -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 4950 · Service Learning in Tax (VITA)</p>
+      <h1>Reading Income <span class="soft">Documents</span></h1>
+      <p class="c-sub">Lecture 4 — every box that matters on the W-2 and the 1099s, and where it goes on the return</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
     </div>
   </section>
 
   <section class="slide">
+    <p class="kicker">Lecture 4 · Reading income documents</p>
     <h2>Today</h2>
     <p class="sub">The first rung of the ladder: total income. Each document is a box-by-box exercise</p>
     <div class="cols w64">
+      <ol class="steps">
+        <li>Tell <b>taxable</b> from <b>nontaxable</b> income, and <b>earned</b> from <b>unearned</b>, with Tab D.</li>
+        <li>Read a <b>Form W-2</b> box by box, including the new 2026 codes for tips and overtime.</li>
+        <li>Enter interest and dividends from <b>1099-INT</b> and <b>1099-DIV</b>, and say what a <b>qualified dividend</b> is.</li>
+        <li>Report unemployment and state refunds from <b>Form 1099-G</b>.</li>
+        <li>Read a <b>Form 1099-R</b>: box 2a, the box 7a code, the <b>10% additional tax</b>, and disability pensions.</li>
+        <li>Add up the <b>withholding</b> from every form.</li>
+      </ol>
       <div>
-        <ol class="steps">
-          <li>Tell <b>taxable</b> from <b>nontaxable</b> income with the Tab D quick reference.</li>
-          <li>Read a <b>Form W-2</b> box by box — including the new 2026 codes for tips and overtime.</li>
-          <li>Enter interest and dividends from <b>1099-INT</b> and <b>1099-DIV</b>, and say what a <b>qualified dividend</b> is.</li>
-          <li>Report unemployment from <b>Form 1099-G</b>.</li>
-          <li>Read a <b>Form 1099-R</b>: box 2a, the box 7a code, the <b>10% additional tax</b>, and disability pensions.</li>
-        </ol>
-      </div>
-      <div>
-        <h3>Where we are on the map</h3>
-        <ol class="ladder">
-          <li class="hi"><span>Total income — wages, interest, dividends, unemployment, retirement</span><span class="op">today</span></li>
-          <li class="dim"><span>Social Security, other income, adjustments → AGI</span><span class="op">L5</span></li>
-          <li class="dim"><span>Standard deduction → taxable income → tax</span><span class="op">L5</span></li>
-          <li class="dim"><span>Credits → payments → refund</span><span class="op">L6</span></li>
-        </ol>
+        <h3>You will use</h3>
+        <div class="chips"><span class="chip on">Pub 4012 Tab D</span><span class="chip on">Tab H</span><span class="chip">Tab I</span><span class="chip">Form 13614-C</span><span class="chip">Form 1040</span></div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D (Income); Tab H (Other Taxes) for the additional tax on early distributions.</div>
       </div>
     </div>
   </section>
 
   <section class="slide">
-    <h2>Taxable or not? The Tab D quick reference</h2>
-    <p class="sub">Everything is income unless the law says otherwise. Learn the "otherwise" list</p>
-    <div class="cols">
-      <table class="xs">
-        <caption>Common taxable income and the form that reports it</caption>
-        <thead><tr><th scope="col">Income</th><th scope="col">Document</th></tr></thead>
-        <tbody>
-          <tr><td>Wages, salaries, tips</td><td>W-2</td></tr>
-          <tr><td>Interest</td><td>1099-INT (or none, if under &#36;10)</td></tr>
-          <tr><td>Dividends, capital gain distributions</td><td>1099-DIV</td></tr>
-          <tr><td>Unemployment compensation</td><td>1099-G</td></tr>
-          <tr><td>Pensions, IRA distributions, annuities</td><td>1099-R</td></tr>
-          <tr><td>Social Security — the taxable part (Lecture 5)</td><td>SSA-1099</td></tr>
-          <tr><td>Gambling winnings, prizes, jury duty (Lecture 5)</td><td>W-2G, 1099-MISC, or nothing</td></tr>
-          <tr><td>Self-employment, stock sales, rentals</td><td>1099-NEC, 1099-K, 1099-B — <b>Advanced</b> or out of scope</td></tr>
-        </tbody>
-      </table>
-      <div>
-        <table class="xs">
-          <caption>Common nontaxable income — not reported as income</caption>
-          <thead><tr><th scope="col">Not taxable</th></tr></thead>
-          <tbody>
-            <tr><td>Gifts and inheritances</td></tr>
-            <tr><td>Child support received</td></tr>
-            <tr><td>Supplemental Security Income (SSI), TANF, SNAP</td></tr>
-            <tr><td>Workers' compensation; veterans' disability benefits</td></tr>
-            <tr><td>Life insurance proceeds paid on death</td></tr>
-            <tr><td>Scholarships used for tuition and required fees</td></tr>
-            <tr><td>Interest on state and local bonds (tax-exempt — reported but not taxed)</td></tr>
-          </tbody>
-        </table>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Income Quick Reference Guide" (taxable) and "Nontaxable Income."</div>
-      </div>
-    </div>
-  </section>
-
-  <section class="slide">
-    <h2>The document habit</h2>
-    <p class="sub">Every document becomes a line on the return. Every document is also searched for withholding</p>
+    <p class="kicker">Lecture 4 · Reading income documents</p>
+    <h2>Where today sits on the map of a return</h2>
+    <p class="sub">Every income document feeds the top rung: total income</p>
     <div class="cols w64">
       <div>
-        <ol class="steps">
-          <li><b>Collect</b> every form in the envelope, then ask: "Is this everything? Did you change jobs? Any bank accounts? Any benefits?"</li>
-          <li><b>Match</b> each form to a line on the intake sheet — a "Yes" with no form, or a form with no "Yes," is a question to ask.</li>
-          <li><b>Enter</b> the form box by box in TaxSlayer, exactly as printed.</li>
-          <li><b>Find the withholding box</b> on every form (W-2 box 2, 1099 box 4) — Lecture 6 adds them all up.</li>
-          <li><b>Stop</b> at anything on the Advanced list: 1099-NEC, 1099-B, 1099-K for a business, rental income.</li>
+        <ol class="ladder">
+          <li class="hi">Total income — wages, interest, dividends, unemployment, retirement <span class="op">today</span></li>
+          <li class="dim">Social Security, other income, adjustments → AGI <span class="op">Lecture 5</span></li>
+          <li class="dim">Standard deduction → taxable income → tax <span class="op">Lecture 5</span></li>
+          <li class="dim">Credits → payments → refund <span class="op">Lecture 6</span></li>
         </ol>
-        <div class="box warn"><span class="lbl">Common error</span>Income that never had a form: a second job that paid cash, a bank account that earned &#36;7 of interest, a raffle prize. Ask; the answer is still income.</div>
+        <div class="box key"><span class="lbl">Key point</span>Today's forms also carry the first <b>payments</b>: the federal income tax withheld in W-2 box 2 and 1099 box 4. Lecture 6 adds them up.</div>
       </div>
       <figure class="illus sm">
-        <img src="images/L04/fig-4-1-document-pile.webp" alt="A person at a kitchen table sorts a small stack of envelopes and papers into three neat piles.">
-        <figcaption>Sort, match to the intake sheet, enter, and check the withholding box.</figcaption>
+        <img src="images/L04/fig-4-1-document-pile.webp" alt="A person at a kitchen table sorts a small stack of envelopes and papers into three neat piles: every form gets a place on the return.">
+        <figcaption>Each document becomes a line on the return.</figcaption>
       </figure>
     </div>
   </section>
 
+  <!-- ============ Part 1 — What counts as income ============ -->
   <section class="slide section">
     <p class="kicker">Part 1</p>
-    <h2>Form W-2 — Wage and Tax Statement</h2>
-    <p class="sub">The document on almost every VITA return</p>
+    <h2>What counts as income</h2>
+    <p class="sub">Everything is income unless the law says otherwise. Learn the "otherwise" list, then the habit.</p>
+    <ul><li>Taxable and nontaxable income</li><li>Earned income, and what is not</li><li>The document habit, and what a Basic volunteer may enter</li><li>Practice 1–2</li></ul>
   </section>
 
   <section class="slide">
-    <h2>Form W-2, box by box</h2>
-    <p class="sub">Read the boxes in this order, every time</p>
-    <div class="cols w46">
-      <div class="doc" role="group" aria-label="Simplified picture of a Form W-2">
-        <div class="dh">Form W-2 <span>Wage and Tax Statement</span></div>
-        <div class="grid">
-          <div class="bx hl"><span class="bn">1 · Wages, tips, other comp.</span><span class="bv">38,400</span></div>
-          <div class="bx hl"><span class="bn">2 · Federal income tax withheld</span><span class="bv">2,610</span></div>
-          <div class="bx"><span class="bn">3 · Social Security wages</span><span class="bv">40,000</span></div>
-          <div class="bx"><span class="bn">4 · Social Security tax withheld</span><span class="bv">2,480</span></div>
-          <div class="bx"><span class="bn">5 · Medicare wages and tips</span><span class="bv">40,000</span></div>
-          <div class="bx"><span class="bn">6 · Medicare tax withheld</span><span class="bv">580</span></div>
-          <div class="bx"><span class="bn">7 · Social Security tips</span><span class="bv">0</span></div>
-          <div class="bx"><span class="bn">8 · Allocated tips</span><span class="bv">0</span></div>
-          <div class="bx"><span class="bn">12 · Codes</span><span class="bv">D 1,600</span></div>
-          <div class="bx"><span class="bn">13 · Retirement plan</span><span class="bv">☒</span></div>
-        </div>
-      </div>
+    <p class="kicker">Part 1 · What counts as income</p>
+    <h2>Taxable or not? <span class="part">1 of 2</span></h2>
+    <p class="sub">Common taxable income, and the document that reports it</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Common taxable income and the form that reports it</caption>
+        <thead><tr><th scope="col">Income</th><th scope="col">Document</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Wages, salaries, tips</th><td>W-2</td></tr>
+          <tr><th scope="row">Interest</th><td>1099-INT (or none, if under $10)</td></tr>
+          <tr><th scope="row">Dividends, capital gain distributions</th><td>1099-DIV</td></tr>
+          <tr><th scope="row">Unemployment compensation</th><td>1099-G</td></tr>
+          <tr><th scope="row">Pensions, IRA distributions, annuities</th><td>1099-R</td></tr>
+          <tr><th scope="row">Social Security, the taxable part (Lecture 5)</th><td>SSA-1099</td></tr>
+          <tr><th scope="row">Gambling winnings, prizes, jury duty (Lecture 5)</th><td>W-2G, 1099-MISC, or nothing</td></tr>
+          <tr><th scope="row">Self-employment, stock sales, rentals</th><td>1099-NEC, 1099-K, 1099-B: <b>Advanced</b> or out of scope</td></tr>
+        </tbody>
+      </table>
       <div>
-        <table class="xs">
-          <caption>What each W-2 box means for the return</caption>
-          <thead><tr><th scope="col">Box</th><th scope="col">Use</th></tr></thead>
-          <tbody>
-            <tr><td><b>1</b></td><td>Taxable wages — goes on the wages line of Form 1040</td></tr>
-            <tr><td><b>2</b></td><td>Federal withholding — a <b>payment</b>; adds to the refund</td></tr>
-            <tr><td>3, 5</td><td>Wages subject to Social Security / Medicare tax — often larger than box 1</td></tr>
-            <tr><td>4, 6</td><td>Payroll taxes already paid — <em>not</em> income-tax withholding, never on the payments line</td></tr>
-            <tr><td>7, 8</td><td>Tips reported to the employer (already in box 1); allocated tips (box 8) — <b>Advanced</b></td></tr>
-            <tr><td>12</td><td>Coded amounts — next slides</td></tr>
-            <tr><td>13</td><td>Retirement plan box checked → limits an IRA deduction (Lecture 5)</td></tr>
-            <tr><td>15–20</td><td>State wages and state withholding — the state return</td></tr>
-          </tbody>
-        </table>
+        <div class="box term"><span class="lbl">Term</span><b>Gross income</b>: all income received as money, goods, property or services that the law does not exempt from tax.</div>
+        <div class="box key"><span class="lbl">Key point</span>No form does not mean no income. Cash pay, a few dollars of interest, a raffle prize: ask, then report.</div>
       </div>
     </div>
   </section>
 
   <section class="slide">
+    <p class="kicker">Part 1 · What counts as income</p>
+    <h2>Taxable or not? <span class="part">2 of 2</span></h2>
+    <p class="sub">Common nontaxable income: not reported as income</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Common nontaxable income</caption>
+        <thead><tr><th scope="col">Not taxable</th><th scope="col">Note</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Gifts and inheritances</th><td>A distribution from an <em>inherited</em> IRA or pension is taxable</td></tr>
+          <tr><th scope="row">Child support received</th><td>Never income</td></tr>
+          <tr><th scope="row">Supplemental Security Income (SSI), TANF, SNAP</th><td>Welfare payments</td></tr>
+          <tr><th scope="row">Workers' compensation; veterans' benefits</th><td>Including veterans' disability benefits</td></tr>
+          <tr><th scope="row">Life insurance proceeds paid on death</th><td>Insurance proceeds</td></tr>
+          <tr><th scope="row">Scholarships used for tuition and required fees</th><td>Room and board money is taxable</td></tr>
+          <tr><th scope="row">Interest on state and local bonds</th><td>Tax-exempt: <b>reported</b>, but not taxed</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box warn"><span class="lbl">Watch out</span>"Not taxable" and "not reported" are different. Tax-exempt interest goes on the return; it counts in the Social Security computation (Lecture 5).</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Income Quick Reference Guide" (p. D-3) and "Nontaxable Income" (p. D-4).</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 1 · What counts as income</p>
+    <h2>Earned income, and what is not</h2>
+    <p class="sub">"Taxable?" is one question. "Earned?" is another, and the earned income credit asks it (Lecture 6)</p>
+    <div class="cols">
+      <div>
+        <h3>Earned income: pay for work</h3>
+        <ul class="tight">
+          <li>Taxable wages, salaries and tips (Form W-2)</li>
+          <li>Union strike benefits</li>
+          <li>Taxable long-term disability benefits received <b>before minimum retirement age</b> (Part 4)</li>
+          <li>Net earnings from self-employment (Advanced)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Not earned income</h3>
+        <ul class="tight">
+          <li>Interest and dividends</li>
+          <li>Unemployment compensation</li>
+          <li>Pensions and annuities, except a disability pension before minimum retirement age</li>
+          <li>Social Security, workers' compensation, alimony, child support</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box key"><span class="lbl">Key point</span>Unemployment and interest are <b>taxable</b> but <b>not earned</b>. Ask both questions about every dollar.</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab I: "Earned Income Table" (p. I-2).</div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 1 · What counts as income</p>
+    <h2>The document habit</h2>
+    <p class="sub">Every document becomes a line on the return. Every document is also searched for withholding</p>
+    <ol class="steps">
+      <li><b>Collect</b> every form in the envelope, then ask: "Is this everything? Did you change jobs? Any bank accounts? Any benefits?"</li>
+      <li><b>Match</b> each form to a line on the intake sheet. A "Yes" with no form, or a form with no "Yes," is a question to ask.</li>
+      <li><b>Enter</b> the form box by box in TaxSlayer, exactly as printed: "key what you see."</li>
+      <li><b>Find the withholding box</b> on every form (W-2 box 2, 1099 box 4). Lecture 6 adds them all up.</li>
+      <li><b>Stop</b> at anything on the Advanced list: 1099-NEC, 1099-B, 1099-K for a business, rental income.</li>
+    </ol>
+    <div class="box warn"><span class="lbl">Common error</span>Income that never had a form: a second job that paid cash, a bank account that earned &#36;7 of interest, a raffle prize. Ask; the answer is still income.</div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 1 · What counts as income</p>
+    <h2>What a Basic volunteer may enter</h2>
+    <p class="sub">The Scope of Service chart decides, line by line. Today's documents, by certification level</p>
+    <table class="sm">
+      <caption>Income documents and the certification level they need</caption>
+      <thead><tr><th scope="col">Document or item</th><th scope="col">Level</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">W-2 wages, including tips reported on the W-2</th><td>All levels</td></tr>
+        <tr><th scope="row">Unreported tips; W-2 box 8 allocated tips (Form 4137)</th><td><b>Advanced</b></td></tr>
+        <tr><th scope="row">1099-INT interest; 1099-DIV dividends and capital gain distributions</th><td>All levels</td></tr>
+        <tr><th scope="row">1099-G unemployment; last year's state income tax refund</th><td>All levels</td></tr>
+        <tr><th scope="row">1099-R with the taxable amount in box 2a</th><td>Basic</td></tr>
+        <tr><th scope="row">1099-R with box 2a blank and "not determined" checked</th><td><b>Advanced</b></td></tr>
+        <tr><th scope="row">The 10% additional tax on an early distribution</th><td>Basic; an <b>exception</b> needs Advanced</td></tr>
+        <tr><th scope="row">Stock sales (1099-B), 1099-NEC, 1099-K for a business, rental income</th><td><b>Advanced</b> or out of scope</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Scope of Service chart (front of the guide): each form has its own row.</div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — taxable or not</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 1</span>Kendra received W-2 wages of &#36;24,000, a &#36;5,000 gift from her grandmother, &#36;3,600 of child support for her son, and &#36;180 of bank interest. How much of this is taxable income?</p>
+      <ul class="choices">
+        <li><b>A.</b> &#36;24,000</li>
+        <li class="correct"><b>B.</b> &#36;24,180</li>
+        <li><b>C.</b> &#36;29,180</li>
+        <li><b>D.</b> &#36;32,780</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Wages and interest are taxable; a gift and child support are on the nontaxable list.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Income Quick Reference Guide and Nontaxable Income.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — earned or not</h2>
+    <p class="sub">True or false</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 2</span>Hector received &#36;7,200 of unemployment compensation in 2026. Because unemployment is taxable, it counts as earned income for the earned income credit.</p>
+      <ul class="choices two">
+        <li><b>A.</b> True</li>
+        <li class="correct"><b>B.</b> False</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>False.</b> Unemployment is taxable, but it is not pay for work: the Earned Income Table lists it under "doesn't include."</p>
+        <p class="look">Look it up: Pub 4012, Tab I, Earned Income Table.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Part 2 — Form W-2 ============ -->
+  <section class="slide section">
+    <p class="kicker">Part 2</p>
+    <h2>Form W-2 — Wage and Tax Statement</h2>
+    <p class="sub">The document on almost every VITA return.</p>
+    <ul><li>Box by box, and why box 1 is not box 3</li><li>Box 12 codes, and the new tips and overtime codes</li><li>Tips: reported, allocated, unreported</li><li>Quality checks · Practice 3–6</li></ul>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 2 · Form W-2</p>
+    <h2>Form W-2, box by box <span class="part">1 of 2</span></h2>
+    <p class="sub">Read the boxes in this order, every time; each step lights the next box</p>
+    <div class="cols w46">
+      <div class="doc" role="group" aria-label="Simplified example of a Form W-2">
+        <div class="dh">Form W-2 · Wage and Tax Statement <span>example, not a real form</span></div>
+        <div class="grid">
+          <div class="bx glow" data-on="1"><span class="bn">1 · Wages, tips, other comp.</span><span class="bv">&#36;38,400.00</span></div>
+          <div class="bx glow" data-on="2"><span class="bn">2 · Federal income tax withheld</span><span class="bv">&#36;2,610.00</span></div>
+          <div class="bx glow" data-on="3"><span class="bn">3 · Social security wages</span><span class="bv">&#36;40,000.00</span></div>
+          <div class="bx"><span class="bn">4 · Social security tax withheld</span><span class="bv">&#36;2,480.00</span></div>
+          <div class="bx glow" data-on="3"><span class="bn">5 · Medicare wages and tips</span><span class="bv">&#36;40,000.00</span></div>
+          <div class="bx"><span class="bn">6 · Medicare tax withheld</span><span class="bv">&#36;580.00</span></div>
+          <div class="bx"><span class="bn">7 · Social security tips</span><span class="bv">&#36;0.00</span></div>
+          <div class="bx"><span class="bn">8 · Allocated tips</span><span class="bv">&#36;0.00</span></div>
+          <div class="bx glow" data-on="4"><span class="bn">12a · Code D</span><span class="bv">&#36;1,600.00</span></div>
+          <div class="bx glow" data-on="4"><span class="bn">13 · Retirement plan</span><span class="bv">☒</span></div>
+        </div>
+      </div>
+      <ol class="steps">
+        <li class="glow" data-on="1"><b>Box 1</b>: taxable wages. They go to Form 1040 line 1a.</li>
+        <li class="glow" data-on="2"><b>Box 2</b>: federal income tax withheld. A <b>payment</b> (line 25a) that adds to the refund.</li>
+        <li class="glow" data-on="3"><b>Boxes 3 and 5</b>: pay subject to Social Security and Medicare tax. Often larger than box 1.</li>
+        <li class="glow" data-on="4"><b>Box 12 and box 13</b>: a 401(k) deferral (code D) and the "retirement plan" check box.</li>
+      </ol>
+    </div>
+    
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 2 · Form W-2</p>
+    <h2>Form W-2, box by box <span class="part">2 of 2</span></h2>
+    <p class="sub">What each box means for the return</p>
+    <div class="cols">
+      <table class="sm">
+        <caption>Boxes 1 to 8</caption>
+        <thead><tr><th scope="col">Box</th><th scope="col">Use</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">1</th><td>Taxable wages: Form 1040 line 1a</td></tr>
+          <tr><th scope="row">2</th><td>Federal income tax withheld: a <b>payment</b>; adds to the refund</td></tr>
+          <tr><th scope="row">3, 5</th><td>Pay subject to Social Security / Medicare tax; often larger than box 1</td></tr>
+          <tr><th scope="row">4, 6</th><td>Payroll taxes paid: <em>not</em> income tax withheld, never a payment on Form 1040</td></tr>
+          <tr><th scope="row">7, 8</th><td>Reported tips (already in box 1); box 8 allocated tips are <b>Advanced</b></td></tr>
+        </tbody>
+      </table>
+      <table class="sm">
+        <caption>Boxes 10 to 17</caption>
+        <thead><tr><th scope="col">Box</th><th scope="col">Use</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">10</th><td>Dependent care benefits: Form 2441 must be completed (Lecture 3)</td></tr>
+          <tr><th scope="row">12</th><td>Coded amounts: next slides</td></tr>
+          <tr><th scope="row">13</th><td>"Retirement plan" checked: may limit an IRA deduction (Lecture 5)</td></tr>
+          <tr><th scope="row">14a, 14b</th><td>Other information; <b>14b</b> is new: the Treasury tipped occupation code</td></tr>
+          <tr><th scope="row">15–17</th><td>State wages and state withholding: the state return</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Forms W-2 and W-2c Instructions" (pp. D-9 to D-12).</div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 2 · Form W-2</p>
     <h2>Why box 1 is not box 3 or box 5</h2>
-    <p class="sub">The gap is pre-tax money — and it tells you something the return needs</p>
+    <p class="sub">The gap is pre-tax money, and it tells you something the return needs</p>
     <div class="cols w64">
       <div>
-        <p class="lead">Money the employee put into a <b>401(k)</b> or similar plan (box 12, code D, E, G…) is left out of box 1 but still counted in boxes 3 and 5. Payroll taxes apply; income tax waits until retirement.</p>
+        <p class="lead">Money the employee put into a <b>401(k)</b> or similar plan (box 12, code D, E, G…) is left out of box 1 but still counted in boxes 3 and 5. Payroll taxes apply now; income tax waits until retirement.</p>
         <table class="sm">
-          <caption>Reconciling the sample W-2</caption>
+          <caption>Reconciling the example W-2</caption>
           <thead><tr><th scope="col">Item</th><th scope="col" class="n">Amount</th></tr></thead>
           <tbody>
-            <tr><td>Box 3 / box 5 — total pay subject to payroll tax</td><td class="n">40,000</td></tr>
-            <tr><td>Less 401(k) contribution (box 12, code D)</td><td class="n neg">(1,600)</td></tr>
-            <tr class="tot"><td>Box 1 — taxable wages</td><td class="n">38,400</td></tr>
+            <tr class="frag"><td>Box 3 / box 5: total pay subject to payroll tax</td><td class="n">&#36;40,000</td></tr>
+            <tr class="frag"><td>Less the 401(k) deferral (box 12, code D)</td><td class="n neg">(&#36;1,600)</td></tr>
+            <tr class="tot frag"><td>Box 1: taxable wages</td><td class="n">&#36;38,400</td></tr>
           </tbody>
         </table>
-        <div class="box key"><span class="lbl">Rule</span>Enter what is printed. Never "correct" box 1 to match box 3 — the difference is real and intended.</div>
+        <div class="box key"><span class="lbl">Rule</span>Enter what is printed. Never "correct" box 1 to match box 3: the difference is real and intended.</div>
       </div>
       <figure class="illus sm">
-        <img src="images/L04/fig-4-2-paycheck-slices.webp" alt="A paycheck drawn as a rectangle with a pie chart of one large teal slice, a medium navy slice and a small sand slice, a coin beside each.">
+        <img src="images/L04/fig-4-2-paycheck-slices.webp" alt="A paycheck drawn as a rectangle with a pie chart of one large teal slice, a medium navy slice and a small sand slice: take-home pay, taxes and retirement savings come from the same gross pay.">
         <figcaption>Take-home pay, taxes withheld, and retirement savings all start from the same gross pay.</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="slide">
-    <h2>Box 12 codes worth knowing — and three new ones for 2026</h2>
-    <p class="sub">Most codes are information. A few change the return</p>
-    <div class="cols">
-      <table class="xs">
-        <caption>Box 12 codes a Basic preparer will see</caption>
-        <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">Effect</th></tr></thead>
-        <tbody>
-          <tr><td><b>D, E, AA</b></td><td>Employee retirement contributions (401(k), 403(b), Roth 401(k))</td><td>Box 13 "retirement plan" checked; may limit an IRA deduction</td></tr>
-          <tr><td><b>G</b></td><td>Contributions to a 457(b) government plan</td><td>Does <em>not</em> by itself check box 13</td></tr>
-          <tr><td><b>DD</b></td><td>Cost of employer health coverage</td><td>Information only — not income</td></tr>
-          <tr><td><b>W</b></td><td>Health savings account contributions</td><td>Form 8889 — <b>Advanced</b></td></tr>
-          <tr><td><b>C</b></td><td>Group-term life insurance over &#36;50,000</td><td>Already in box 1</td></tr>
-        </tbody>
-      </table>
-      <div>
-        <div class="box new"><span class="lbl">New for 2026</span>
-          <ul>
-            <li><b>TP</b> — total cash tips reported to the employer (the starting point for the tips deduction; the box 14b occupation code decides whether they qualify)</li>
-            <li><b>TT</b> — qualified overtime compensation (the premium half of time-and-a-half)</li>
-            <li><b>TA</b> — employer contributions to a Trump account</li>
-            <li>Box <b>14b</b> — the Treasury tipped-occupation code that goes with TP</li>
-          </ul>
-          <p>TP and TT are the inputs for the new tips and overtime deductions (Lecture 5). They are <em>already in box 1</em>; the code does not add income, it enables a deduction.</p>
-        </div>
-      </div>
-    </div>
-    <p class="note">Source: 2026 General Instructions for Forms W-2 and W-3.</p>
-  </section>
-
-  <section class="slide">
-    <h2>W-2 quality checks — use every time</h2>
-    <p class="sub">A W-2 entered wrong is the single most common reason a VITA return needs correcting</p>
-    <div class="cols">
-      <div>
-        <ol class="steps">
-          <li>Name and SSN on the W-2 match the Social Security card — if not, the employer must fix it, not the volunteer.</li>
-          <li>Employer name, address and EIN entered exactly.</li>
-          <li><b>All</b> W-2s — ask about job changes, second jobs, a spouse's jobs.</li>
-          <li>Box 2 withholding entered (the most expensive omission).</li>
-          <li>Boxes 15–17 entered for the state return.</li>
-          <li>Box 8 allocated tips, box 12 code W, or a W-2 from a household employer → check the Scope chart.</li>
-        </ol>
-      </div>
-      <div>
-        <div class="box term"><span class="lbl">Terminology</span><b>Tips</b> reported to the employer are already in box 1 and box 7. Cash tips the employee never reported are still income — but reporting them (Form 4137) is <b>Advanced</b>. Ask, then refer.</div>
-        <div class="box warn"><span class="lbl">Common error</span>A handwritten or altered W-2, or a "final pay stub" instead of a W-2. The site needs the real form; a pay stub is not a substitute except through the coordinator's substitute-W-2 procedure.</div>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Forms W-2 and W-2c Instructions."</div>
+    <h2>Practice — W-2 box 1</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 3</span>Priya's W-2 shows box 1 wages of &#36;41,200 and box 3 Social Security wages of &#36;44,000; box 12 shows code D &#36;2,800. What amount goes on the wages line of her Form 1040?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> &#36;41,200</li>
+        <li><b>B.</b> &#36;44,000</li>
+        <li><b>C.</b> &#36;46,800</li>
+        <li><b>D.</b> &#36;38,400</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> Box 1 is taxable wages. Her &#36;2,800 401(k) deferral is left out of box 1 but counted in box 3; that is the whole gap. Enter the form as printed.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Forms W-2 and W-2c Instructions.</p>
       </div>
     </div>
   </section>
 
-  <section class="slide section">
-    <p class="kicker">Part 2</p>
-    <h2>Interest, dividends, unemployment</h2>
-    <p class="sub">Three short forms. Two boxes each.</p>
+  <section class="slide">
+    <p class="kicker">Part 2 · Form W-2</p>
+    <h2>Box 12 codes worth knowing</h2>
+    <p class="sub">Most codes are information. A few change the return, and a few take it out of Basic scope</p>
+    <table class="sm">
+      <caption>Box 12 codes a Basic preparer will see</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">Effect</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">D, E, AA</th><td>Employee retirement deferrals: 401(k), 403(b), Roth 401(k)</td><td>Box 13 "retirement plan" checked; may limit an IRA deduction</td></tr>
+        <tr><th scope="row">G</th><td>Deferrals to a 457(b) government plan</td><td>Does <em>not</em> by itself check box 13</td></tr>
+        <tr><th scope="row">DD</th><td>Cost of employer health coverage</td><td>Information only: not income</td></tr>
+        <tr><th scope="row">C</th><td>Group-term life insurance over $50,000</td><td>Already in boxes 1, 3 and 5</td></tr>
+        <tr><th scope="row">W</th><td>Employer contributions to a health savings account</td><td>Form 8889: <b>Advanced</b></td></tr>
+        <tr class="no"><th scope="row">Q, R, T, Z; FF</th><td>Combat pay; MSA; adoption benefits; failed deferred-pay plan; small-employer health plan</td><td>Not Basic: Q needs Military certification; R, T, Z out of scope; FF out of scope with a premium tax credit</td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Form W-2 Reference Guide for Common Box 12 Codes" (p. D-13); Scope of Service chart, Form W-2.</div>
   </section>
 
   <section class="slide">
-    <h2>Form 1099-INT — interest income</h2>
-    <p class="sub">Banks, credit unions, and the Treasury. Small amounts still count</p>
+    <p class="kicker">Part 2 · Form W-2</p>
+    <h2>New for 2026: codes for tips and overtime</h2>
+    <p class="sub">The codes add no income. They mark amounts already in box 1 that a new deduction may use</p>
     <div class="cols w46">
-      <div class="doc" role="group" aria-label="Simplified picture of a Form 1099-INT">
-        <div class="dh">Form 1099-INT <span>Interest Income</span></div>
+      <div class="doc" role="group" aria-label="Simplified example of the new W-2 entries for tips and overtime">
+        <div class="dh">Form W-2 · 2026 entries <span>example, not a real form</span></div>
         <div class="grid">
-          <div class="bx hl"><span class="bn">1 · Interest income</span><span class="bv">312</span></div>
-          <div class="bx"><span class="bn">2 · Early withdrawal penalty</span><span class="bv">0</span></div>
-          <div class="bx"><span class="bn">3 · Interest on U.S. savings bonds and Treasury obligations</span><span class="bv">0</span></div>
-          <div class="bx hl"><span class="bn">4 · Federal income tax withheld</span><span class="bv">0</span></div>
-          <div class="bx"><span class="bn">8 · Tax-exempt interest</span><span class="bv">0</span></div>
+          <div class="bx"><span class="bn">1 · Wages, tips, other comp.</span><span class="bv">&#36;31,500.00</span></div>
+          <div class="bx"><span class="bn">7 · Social security tips</span><span class="bv">&#36;6,200.00</span></div>
+          <div class="bx glow" data-on="1"><span class="bn">12a · Code TP</span><span class="bv">&#36;6,200.00</span></div>
+          <div class="bx glow" data-on="3"><span class="bn">12b · Code TT</span><span class="bv">&#36;900.00</span></div>
+          <div class="bx glow" data-on="2"><span class="bn">14b · Treasury tipped occupation code</span><span class="bv">(code)</span></div>
+          <div class="bx"><span class="bn">12c · Code D</span><span class="bv">&#36;1,200.00</span></div>
         </div>
       </div>
-      <div>
+      <div class="box new"><span class="lbl">New for 2026</span>
         <ul class="tight">
-          <li><b>Box 1</b> — taxable interest, on the interest line of Form 1040.</li>
-          <li><b>Box 2</b> — a penalty for cashing a CD early; it is an <em>adjustment</em> that reduces income (Lecture 5).</li>
-          <li><b>Box 3</b> — Treasury and savings-bond interest: taxable federally, exempt from state tax.</li>
-          <li><b>Box 4</b> — withholding, rare, but a payment when present.</li>
-          <li><b>Box 8</b> — tax-exempt interest (municipal bonds): not taxed, but <b>reported</b> — it counts toward the Social Security taxable-benefits computation (Lecture 5) and the EITC investment-income limit (Lecture 6).</li>
+          <li class="glow" data-on="1"><b>TP</b>: cash tips reported to an employer that is <em>not</em> a specified service trade or business. Used for the tips deduction.</li>
+          <li class="glow" data-on="2"><b>Box 14b</b>: the Treasury tipped occupation code. Only tips earned in a qualified tipped occupation count.</li>
+          <li><b>TS</b>: cash tips reported to an employer that <em>is</em> a specified service trade or business. Not used for the deduction.</li>
+          <li class="glow" data-on="3"><b>TT</b>: qualified overtime compensation. Used for the overtime deduction.</li>
         </ul>
-        <div class="box key"><span class="lbl">Rule</span>A bank sends a 1099-INT only for &#36;10 or more. Interest below that is still taxable — ask, and enter it from the year-end statement.</div>
       </div>
     </div>
+    <p class="note">Tips and overtime are already in box 1. The deductions are Lecture 5 (Schedule 1-A). Forms 1099-NEC, 1099-MISC and 1099-K carry similar new boxes. Pub 4012, Tab D, p. D-13.</p>
+    
+    
   </section>
 
   <section class="slide">
-    <h2>Form 1099-DIV — dividends, and what "qualified" means</h2>
-    <p class="sub">Box 1b is the part taxed at the lower rates</p>
-    <div class="cols w46">
-      <div class="doc" role="group" aria-label="Simplified picture of a Form 1099-DIV">
-        <div class="dh">Form 1099-DIV <span>Dividends and Distributions</span></div>
-        <div class="grid">
-          <div class="bx hl"><span class="bn">1a · Total ordinary dividends</span><span class="bv">2,600</span></div>
-          <div class="bx hl"><span class="bn">1b · Qualified dividends</span><span class="bv">2,100</span></div>
-          <div class="bx"><span class="bn">2a · Total capital gain distributions</span><span class="bv">0</span></div>
-          <div class="bx"><span class="bn">4 · Federal income tax withheld</span><span class="bv">260</span></div>
-        </div>
-      </div>
-      <div>
-        <p><span class="term">Qualified dividends</span> are the part of ordinary dividends that meet a holding-period rule and are taxed at the lower long-term capital gain rates (0%, 15%, 20%) instead of ordinary rates.</p>
-        <div class="box key"><span class="lbl">Three true statements</span>
-          <ul>
-            <li>Qualified dividends (1b) are a <b>subset</b> of total ordinary dividends (1a) — never larger.</li>
-            <li>They are taxed at <b>lower rates</b> than wages or interest.</li>
-            <li>They are reported on <b>Form 1099-DIV</b> and entered as printed. Box 1b assumes the taxpayer held the shares long enough (more than 60 days around the dividend date) — ask if shares were bought and sold within weeks.</li>
-          </ul>
-        </div>
-        <div class="box warn"><span class="lbl">Common error</span>Adding 1a and 1b together as if they were two kinds of income. Enter both boxes; the software counts 1b once, at the lower rate.</div>
-      </div>
-    </div>
-    <p class="note">Box 2a capital gain distributions are entered from the form when the scope chart allows; a Form 1099-B (stock sales) is Advanced.</p>
-  </section>
-
-  <section class="slide">
-    <h2>Form 1099-G — unemployment compensation</h2>
-    <p class="sub">Fully taxable for federal purposes. Often no withholding — a balance-due warning sign</p>
+    <p class="kicker">Part 2 · Form W-2</p>
+    <h2>Tips: reported, allocated, unreported</h2>
+    <p class="sub">All tips are income. Where they show up decides who may prepare the return</p>
     <div class="cols w64">
       <div>
-        <div class="doc" role="group" aria-label="Simplified picture of a Form 1099-G">
-          <div class="dh">Form 1099-G <span>Certain Government Payments</span></div>
+        <table class="sm">
+          <caption>Three kinds of tips and the certification level each needs</caption>
+          <thead><tr><th scope="col">Tips</th><th scope="col">Where they appear</th><th scope="col">Level</th></tr></thead>
+          <tbody>
+            <tr class="ok"><th scope="row">Reported to the employer</th><td>Already in W-2 box 1 (and box 7)</td><td>Basic</td></tr>
+            <tr class="no"><th scope="row">Allocated by the employer</th><td>W-2 box 8: <em>not</em> in box 1; flows to Form 4137</td><td>Advanced</td></tr>
+            <tr class="no"><th scope="row">Never reported to anyone</th><td>No form: the taxpayer's own tip records; Form 4137</td><td>Advanced</td></tr>
+          </tbody>
+        </table>
+        <div class="box term"><span class="lbl">Term</span><b>Form 4137</b> figures Social Security and Medicare tax on tips the employer did not report. Unreported tips are still taxable: ask, then refer.</div>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L04/fig-4-6-tip-jar.webp" alt="A server at a café counter drops coins into a small tip jar beside a cash register.">
+        <figcaption>Tips are income, whether or not the employer hears about them.</figcaption>
+      </figure>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D, Form W-2 Instructions items 6 and 9 (pp. D-10, D-11); Scope of Service chart, Form 4137.</div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — unreported tips</h2>
+    <p class="sub">What does the volunteer do next?</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 4</span>During the interview, Bianca, a server, says she received about &#36;2,400 in cash tips that she never reported to her employer. Her W-2 box 8 is blank. You hold Basic certification. What do you do next?</p>
+      <ul class="choices">
+        <li><b>A.</b> Leave the tips off: no form reports them.</li>
+        <li><b>B.</b> Add &#36;2,400 to box 1 when you enter her W-2.</li>
+        <li class="correct"><b>C.</b> Tell her the tips are taxable and route the return to an Advanced volunteer (Form 4137).</li>
+        <li><b>D.</b> Enter the tips as interest income.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Unreported tips are income and need Form 4137, which is Advanced. Never change a W-2 box to fit.</p>
+        <p class="look">Look it up: Pub 4012, Scope of Service chart (Form 4137); Tab D, Form W-2 Instructions item 9.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — the new codes</h2>
+    <p class="sub">True or false</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 5</span>Jalen's W-2 box 12 shows code TS &#36;3,100. That amount is used in figuring his deduction for qualified tips.</p>
+      <ul class="choices two">
+        <li><b>A.</b> True</li>
+        <li class="correct"><b>B.</b> False</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>False.</b> TS marks tips from a specified service trade or business, which are not used for the deduction. TP tips are.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Common Box 12 Codes (p. D-13).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 2 · Form W-2</p>
+    <h2>W-2 quality checks <span class="part">1 of 2</span></h2>
+    <p class="sub">A W-2 entered wrong is the most common reason a VITA return needs correcting</p>
+    <ol class="steps">
+      <li>Name and SSN on the W-2 match the Social Security card. If not, the employer must fix it, not the volunteer.</li>
+      <li>Employer name, address and EIN entered exactly as printed.</li>
+      <li><b>All</b> W-2s: ask about job changes, second jobs, a spouse's jobs. Each W-2 is entered separately.</li>
+      <li>Box 2 withholding entered (the most expensive omission), and state boxes 15–17.</li>
+      <li>Box 8 allocated tips, box 12 code W, or a W-2 from a household employer: check the Scope of Service chart.</li>
+      <li>Box 10 dependent care benefits: Form 2441 must be completed, or the amount stays in income.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Forms W-2 and W-2c Instructions" (pp. D-9 to D-12).</div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 2 · Form W-2</p>
+    <h2>W-2 quality checks <span class="part">2 of 2</span></h2>
+    <p class="sub">What the software does for you, and what it does not</p>
+    <div class="cols">
+      <div>
+        <div class="box emph"><span class="lbl">In the software</span>TaxSlayer fills boxes 3, 4, 5, 6 and 16 from box 1. If the paper W-2 shows different figures, change them to match. More than four box 12 codes: enter a second W-2 for the extra codes.</div>
+        <div class="box key"><span class="lbl">ITIN holders</span>For a taxpayer with an ITIN, TaxSlayer asks for the ITIN or SSN exactly as shown on the original W-2: key what you see.</div>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Common error</span>A handwritten or altered W-2, or a "final pay stub" instead of a W-2. The site needs the real form; a pay stub is not a substitute except through the coordinator's substitute-W-2 procedure: TaxSlayer makes Form 4852 from the year-end pay stub, and the return can be e-filed only if it shows the employer's EIN.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D, Form W-2 Instructions items 1, 5 and 10 (pp. D-9 to D-11).</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — box 10</h2>
+    <p class="sub">What does the return need?</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 6</span>Andre's W-2 shows &#36;2,500 in box 10, dependent care benefits his employer paid for his daughter's daycare. What must his return include?</p>
+      <ul class="choices">
+        <li><b>A.</b> Nothing: box 10 is information only.</li>
+        <li class="correct"><b>B.</b> Form 2441, Child and Dependent Care Expenses.</li>
+        <li><b>C.</b> Form 4137.</li>
+        <li><b>D.</b> Form 8889.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> An entry in box 10 means Form 2441 must be completed; until it is, the amount is included in AGI.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Form W-2 Instructions item 7 (p. D-10).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Part 3 — Interest, dividends, unemployment ============ -->
+  <section class="slide section">
+    <p class="kicker">Part 3</p>
+    <h2>Interest, dividends, unemployment</h2>
+    <p class="sub">Three short forms. A few boxes each.</p>
+    <ul><li>Form 1099-INT: interest</li><li>Form 1099-DIV: dividends, and what "qualified" means</li><li>Form 1099-G: unemployment and state refunds</li><li>Practice 7–11</li></ul>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 3 · Interest</p>
+    <h2>Form 1099-INT — interest income <span class="part">1 of 2</span></h2>
+    <p class="sub">Banks, credit unions and the Treasury. Each step lights the next box</p>
+    <div class="cols w46">
+      <div class="doc" role="group" aria-label="Simplified example of a Form 1099-INT">
+        <div class="dh">Form 1099-INT · Interest Income <span>example, not a real form</span></div>
+        <div class="grid">
+          <div class="bx glow" data-on="1"><span class="bn">1 · Interest income</span><span class="bv">&#36;312.40</span></div>
+          <div class="bx glow" data-on="2"><span class="bn">2 · Early withdrawal penalty</span><span class="bv">&#36;0.00</span></div>
+          <div class="bx glow" data-on="3"><span class="bn">3 · Interest on U.S. savings bonds and Treasury obligations</span><span class="bv">&#36;85.00</span></div>
+          <div class="bx glow" data-on="4"><span class="bn">4 · Federal income tax withheld</span><span class="bv">&#36;0.00</span></div>
+          <div class="bx glow" data-on="5"><span class="bn">8 · Tax-exempt interest</span><span class="bv">&#36;120.00</span></div>
+        </div>
+      </div>
+      <ul class="tight">
+        <li class="glow" data-on="1"><b>Box 1</b>: taxable interest, on the interest line of Form 1040 (line 2b).</li>
+        <li class="glow" data-on="2"><b>Box 2</b>: a penalty for cashing a CD early. An <em>adjustment</em> that reduces income (Lecture 5).</li>
+        <li class="glow" data-on="3"><b>Box 3</b>: Treasury and savings-bond interest. Taxable federally, not taxed by the state.</li>
+        <li class="glow" data-on="4"><b>Box 4</b>: withholding. Rare, but a payment when present.</li>
+        <li class="glow" data-on="5"><b>Box 8</b>: tax-exempt interest (municipal bonds). Not taxed, but <b>reported</b> (line 2a): it counts in the Social Security computation (Lecture 5) and the earned income credit's investment income limit (Lecture 6).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 3 · Interest</p>
+    <h2>Form 1099-INT — interest income <span class="part">2 of 2</span></h2>
+    <p class="sub">Interest with no form, interest that is not "interest," and where Basic stops</p>
+    <div class="cols">
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>A payer may skip the 1099-INT when it paid less than $10. That interest is still taxable: enter it from the year-end statement on the same screen as a 1099-INT.</div>
+        <ul class="tight">
+          <li>Enter each 1099-INT separately; TaxSlayer adds them and files Schedule B when needed.</li>
+          <li>Some credit unions call their payments "dividends." They are interest, reported on a 1099-INT.</li>
+          <li>Interest earned <em>inside</em> a traditional IRA is not reported until the money comes out (Form 1099-R).</li>
+        </ul>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Out of scope</span>Foreign accounts that require FinCEN Report 114; savings-bond interest used for education (Form 8815); the FATCA box checked; nominee interest; accrued interest on a bond bought between interest dates.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Interest Income" (pp. D-16 to D-20).</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — interest</h2>
+    <p class="sub">Fill in the amount</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 7</span>Ana's bank Form 1099-INT shows &#36;140 in box 1 and &#36;35 in box 3 (savings bond interest). Her online savings account paid &#36;7 of interest and sent no form. How much taxable interest goes on her federal return?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>&#36;182</b> (&#36;140 + &#36;35 + &#36;7). Box 3 interest is taxable on the federal return, and interest with no form is still income.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Interest Income (pp. D-17, D-18).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 3 · Dividends</p>
+    <h2>Form 1099-DIV — dividends <span class="part">1 of 2</span></h2>
+    <p class="sub">Box 1b is the part taxed at the lower rates. Watch where it sits</p>
+    <div class="cols w46">
+      <div class="doc" role="group" aria-label="Simplified example of a Form 1099-DIV">
+        <div class="dh">Form 1099-DIV · Dividends and Distributions <span>example, not a real form</span></div>
+        <div class="grid">
+          <div class="bx glow" data-on="1"><span class="bn">1a · Total ordinary dividends</span><span class="bv">&#36;2,600.00</span></div>
+          <div class="bx glow" data-on="2"><span class="bn">1b · Qualified dividends</span><span class="bv">&#36;2,100.00</span></div>
+          <div class="bx glow" data-on="3"><span class="bn">2a · Total capital gain distributions</span><span class="bv">&#36;340.00</span></div>
+          <div class="bx glow" data-on="4"><span class="bn">4 · Federal income tax withheld</span><span class="bv">&#36;0.00</span></div>
+        </div>
+      </div>
+      <ul class="tight">
+        <li class="glow" data-on="1"><b>Box 1a</b>: all ordinary dividends. Form 1040 line 3b.</li>
+        <li class="glow" data-on="2"><b>Box 1b</b>: the <span class="term">qualified dividends</span>, the part of box 1a that meets a holding-period rule and is taxed at the lower long-term capital gain rates (0%, 15%, 20%). Line 3a. It is <em>inside</em> box 1a, never added to it.</li>
+        <li class="glow" data-on="3"><b>Box 2a</b>: <span class="term">capital gain distributions</span>, gains a mutual fund passed to its owners. Taxed at the lower rates; Basic.</li>
+        <li class="glow" data-on="4"><b>Box 4</b>: withholding, rare (backup withholding).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 3 · Dividends</p>
+    <h2>Form 1099-DIV — dividends <span class="part">2 of 2</span></h2>
+    <p class="sub">Three true statements, one common error, and where Basic stops</p>
+    <div class="cols">
+      <div>
+        <div class="box key"><span class="lbl">Three true statements</span>
+          <ul>
+            <li>Qualified dividends (1b) are a <b>subset</b> of total ordinary dividends (1a), never larger.</li>
+            <li>They are taxed at <b>lower rates</b> than wages or interest.</li>
+            <li>They are reported on <b>Form 1099-DIV</b> and entered as printed. Box 1b assumes the shares were held long enough (more than 60 days around the dividend date); ask if shares were bought and sold within weeks.</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Common error</span>Adding 1a and 1b together as if they were two kinds of income. Enter both boxes; the software counts 1b once, at the lower rate.</div>
+        <ul class="tight">
+          <li>Reinvested dividends are still dividends: taxable even though no cash arrived.</li>
+          <li>A <b>sale</b> of fund shares (Form 1099-B) is Advanced; capital gain distributions alone are Basic.</li>
+          <li>Out of scope: nominee dividends, the FATCA box, and the boxes for §1250, §1202, collectibles and liquidation amounts.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Dividend Income (Form 1099-DIV)" (pp. D-22 to D-25); Scope of Service chart, Form 1099-DIV.</div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — qualified dividends</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 8</span>Lena's Form 1099-DIV shows &#36;1,900 in box 1a and &#36;1,500 in box 1b. Which statement is correct?</p>
+      <ul class="choices">
+        <li><b>A.</b> Her total dividend income is &#36;3,400.</li>
+        <li class="correct"><b>B.</b> &#36;1,500 of her &#36;1,900 of dividends are qualified and taxed at the lower capital gain rates.</li>
+        <li><b>C.</b> Qualified dividends are not taxable.</li>
+        <li><b>D.</b> Box 1b must be added to wages.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Box 1b is a subset of box 1a: total ordinary dividends are &#36;1,900, and &#36;1,500 of them get the 0/15/20% rates.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Dividend Income (Form 1099-DIV).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — reinvested dividends</h2>
+    <p class="sub">True or false</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 9</span>Jun's mutual fund paid &#36;450 of dividends and reinvested all of it in more shares, so Jun never received any cash. The &#36;450 is not taxable this year.</p>
+      <ul class="choices two">
+        <li><b>A.</b> True</li>
+        <li class="correct"><b>B.</b> False</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>False.</b> A reinvested dividend is income and appears on Form 1099-DIV; the broker tracks the new shares' cost.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Dividend Income (p. D-23).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 3 · Unemployment</p>
+    <h2>Form 1099-G — unemployment compensation <span class="part">1 of 2</span></h2>
+    <p class="sub">Fully taxable for federal purposes. Often no withholding: a balance-due warning sign</p>
+    <div class="cols w64">
+      <div>
+        <div class="doc" role="group" aria-label="Simplified example of a Form 1099-G">
+          <div class="dh">Form 1099-G · Certain Government Payments <span>example, not a real form</span></div>
           <div class="grid c3">
-            <div class="bx hl"><span class="bn">1 · Unemployment compensation</span><span class="bv">8,000</span></div>
-            <div class="bx"><span class="bn">2 · State or local income tax refund</span><span class="bv">0</span></div>
-            <div class="bx hl"><span class="bn">4 · Federal income tax withheld</span><span class="bv">800</span></div>
+            <div class="bx hl"><span class="bn">1 · Unemployment compensation</span><span class="bv">&#36;8,000.00</span></div>
+            <div class="bx"><span class="bn">2 · State or local income tax refund</span><span class="bv">&#36;0.00</span></div>
+            <div class="bx hl"><span class="bn">4 · Federal income tax withheld</span><span class="bv">&#36;800.00</span></div>
           </div>
         </div>
         <ul class="tight">
-          <li><b>Box 1</b> goes on Schedule 1 as unemployment compensation — taxable in full.</li>
-          <li><b>Box 4</b> — withholding, if the taxpayer chose 10% withholding when applying. Many do not; expect a balance due.</li>
-          <li><b>Box 2</b> — a state refund is taxable only if the taxpayer itemized last year and deducted the state tax. A VITA client who took the standard deduction: not taxable.</li>
-          <li>Repaid benefits in the same year reduce box 1; repayments of a prior year's benefits are a different rule — ask the coordinator.</li>
+          <li><b>Box 1</b> goes on Schedule 1 as unemployment compensation: taxable in full.</li>
+          <li><b>Box 4</b>: withholding, if the taxpayer chose 10% withholding (Form W-4V). Many do not; expect a balance due.</li>
+          <li>Benefits repaid in the same year: enter the repayment; TaxSlayer subtracts it from box 1.</li>
         </ul>
       </div>
       <div>
         <figure class="illus xs">
-          <img src="images/L04/fig-4-5-benefits-letter.webp" alt="A person opens a letter at a mailbox; a plain civic building with columns stands in the background.">
+          <img src="images/L04/fig-4-5-benefits-letter.webp" alt="A person opens a letter at a mailbox while a plain civic building stands in the background: the year-end statement from the state agency.">
         </figure>
-        <div class="box warn"><span class="lbl">Common error</span>A 1099-G for benefits the taxpayer <b>never received</b> — identity theft. Do not report the income; the taxpayer contacts the state agency for a corrected form.</div>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Income Quick Reference Guide" and "How/Where to Enter Income."</div>
+        <div class="box warn"><span class="lbl">Common error</span>A 1099-G for benefits the taxpayer <b>never received</b> is identity theft. The taxpayer asks the state agency for a corrected form and reports only what was received.</div>
       </div>
     </div>
   </section>
 
-  <section class="slide section">
-    <p class="kicker">Part 3</p>
-    <h2>Retirement income — Form 1099-R</h2>
-    <p class="sub">Box 2a, box 7, and the age 59½ rule</p>
+  <section class="slide">
+    <p class="kicker">Part 3 · Unemployment</p>
+    <h2>Form 1099-G — the other boxes <span class="part">2 of 2</span></h2>
+    <p class="sub">State refunds, repayments, and what Basic may enter</p>
+    <div class="cols">
+      <div>
+        <h3>Box 2: a state or local income tax refund</h3>
+        <ul class="tight">
+          <li>Taxable <b>only</b> if the taxpayer itemized last year and deducted state income tax.</li>
+          <li>Took the standard deduction last year: <b>not taxable</b>, no worksheet.</li>
+          <li>Itemized: TaxSlayer's State and Local Refund Worksheet finds the taxable part.</li>
+          <li>Box 3 shows a year other than last year: out of scope.</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Repayments and other boxes</h3>
+        <ul class="tight">
+          <li>Repaid this year benefits that were income in a <b>prior</b> year: $3,000 or less, no deduction or credit; more, out of scope.</li>
+          <li>Box 5 (RTAA payments) and box 6 (taxable grants): other income, in scope.</li>
+          <li>Boxes 7–9: out of scope.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "How/Where to Enter Income" (pp. D-7, D-8) and "State and Local Refund Worksheet" (p. D-26); Scope of Service chart, Form 1099-G.</div>
   </section>
 
   <section class="slide">
+    <h2>Practice — unemployment</h2>
+    <p class="sub">True or false</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 10</span>Owen received &#36;6,400 of unemployment compensation in 2026, shown in box 1 of Form 1099-G, with &#36;0 in box 4. Because no tax was withheld, the unemployment is not taxable.</p>
+      <ul class="choices two">
+        <li><b>A.</b> True</li>
+        <li class="correct"><b>B.</b> False</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>False.</b> Unemployment is fully taxable whether or not tax was withheld. With none withheld, expect a balance due.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Income Quick Reference Guide and How/Where to Enter Income.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — a state refund</h2>
+    <p class="sub">Fill in the amount</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 11</span>Dana took the standard deduction on her 2025 return. Her 2026 Form 1099-G shows a &#36;310 state income tax refund in box 2, for tax year 2025. How much of the refund is taxable on her 2026 federal return?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>&#36;0.</b> She did not itemize last year, so the state tax never reduced her federal tax; the refund is not income.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, State and Local Refund Worksheet (p. D-26).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Part 4 — Retirement income ============ -->
+  <section class="slide section">
+    <p class="kicker">Part 4</p>
+    <h2>Retirement income — Form 1099-R</h2>
+    <p class="sub">Box 2a, box 7a, the age 59½ rule, and disability pensions.</p>
+    <ul><li>Box by box, and the 7a codes</li><li>The 10% additional tax and its exceptions</li><li>Disability pension before minimum retirement age</li><li>The 1099-R interview · Practice 12–16</li></ul>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
     <h2>Retirement income in one picture</h2>
-    <p class="sub">The logic: money that was never taxed is taxed when it comes out; money already taxed is not</p>
+    <p class="sub">Money that was never taxed is taxed when it comes out; money already taxed is not</p>
     <div class="cols w64">
       <div>
         <table class="sm">
           <caption>Where retirement money comes from and how a withdrawal is taxed</caption>
-          <thead><tr><th scope="col">Source</th><th scope="col">Was the money taxed going in?</th><th scope="col">Coming out</th></tr></thead>
+          <thead><tr><th scope="col">Source</th><th scope="col">Taxed going in?</th><th scope="col">Coming out</th></tr></thead>
           <tbody>
-            <tr><td>Employer pension</td><td>Usually not (employer paid)</td><td>Fully taxable — unless the employee contributed after-tax dollars (box 5, box 9b)</td></tr>
-            <tr><td>401(k), 403(b), traditional IRA</td><td>No — pre-tax contributions</td><td>Fully taxable</td></tr>
-            <tr><td>Roth IRA, Roth 401(k)</td><td>Yes — after-tax contributions</td><td>Not taxable if "qualified" (age 59½ and 5 years)</td></tr>
-            <tr><td>Rollover to another retirement account</td><td>—</td><td>Not taxable — the money stayed in the system</td></tr>
+            <tr><th scope="row">Employer pension</th><td>Usually not (employer paid)</td><td>Fully taxable, unless the employee put in after-tax dollars (box 5, box 9b)</td></tr>
+            <tr><th scope="row">401(k), 403(b), traditional IRA</th><td>No: pre-tax contributions</td><td>Fully taxable</td></tr>
+            <tr><th scope="row">Roth IRA, Roth 401(k)</th><td>Yes: after-tax contributions</td><td>Not taxable if "qualified" (age 59½ and 5 years)</td></tr>
+            <tr><th scope="row">Rollover to another retirement account</th><td>—</td><td>Not taxable: the money stayed in the system</td></tr>
           </tbody>
         </table>
-        <div class="box term"><span class="lbl">Terminology</span><b>Distribution</b> — any money paid out of a retirement account. <b>Basis</b> — the part the taxpayer already paid tax on; it comes back tax-free.</div>
+        <div class="box term"><span class="lbl">Term</span><b>Distribution</b>: any money paid out of a retirement account. <b>Basis</b>: the part the taxpayer already paid tax on; it comes back tax-free.</div>
       </div>
       <figure class="illus sm">
-        <img src="images/L04/fig-4-3-piggy-bank-clock.webp" alt="A piggy bank beside a wall clock and a small plant in a pot, suggesting savings growing over many years.">
+        <img src="images/L04/fig-4-3-piggy-bank-clock.webp" alt="A piggy bank beside a wall clock and a small potted plant: retirement savings grow for years before they are taken out and taxed.">
         <figcaption>Pre-tax in, taxable out. After-tax in, tax-free out.</figcaption>
       </figure>
     </div>
   </section>
 
   <section class="slide">
-    <h2>Form 1099-R, box by box</h2>
-    <p class="sub">Start with box 2a. Then read the code in box 7a. Then check the IRA box (7b)</p>
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>Form 1099-R, box by box <span class="part">1 of 2</span></h2>
+    <p class="sub">Start with box 2a. Then the code in box 7a. Then the IRA box, 7b</p>
     <div class="cols w46">
-      <div class="doc" role="group" aria-label="Simplified picture of a Form 1099-R">
-        <div class="dh">Form 1099-R <span>Distributions From Pensions, Annuities, Retirement Plans, IRAs</span></div>
+      <div class="doc" role="group" aria-label="Simplified example of a Form 1099-R">
+        <div class="dh">Form 1099-R · Retirement distributions <span>example, not a real form</span></div>
         <div class="grid">
-          <div class="bx"><span class="bn">1 · Gross distribution</span><span class="bv">19,000</span></div>
-          <div class="bx hl"><span class="bn">2a · Taxable amount</span><span class="bv">19,000</span></div>
-          <div class="bx"><span class="bn">2b · Taxable amount not determined / Total distribution</span><span class="bv">☐ / ☐</span></div>
-          <div class="bx hl"><span class="bn">4 · Federal income tax withheld</span><span class="bv">1,900</span></div>
-          <div class="bx"><span class="bn">5 · Employee contributions</span><span class="bv">0</span></div>
-          <div class="bx hl"><span class="bn">7a · Distribution code</span><span class="bv">7</span></div>
-          <div class="bx"><span class="bn">7b · IRA / SEP / SIMPLE</span><span class="bv">☐</span></div>
-          <div class="bx"><span class="bn">9b · Total employee contributions</span><span class="bv">0</span></div>
+          <div class="bx glow" data-on="1"><span class="bn">1 · Gross distribution</span><span class="bv">&#36;19,000.00</span></div>
+          <div class="bx glow" data-on="1"><span class="bn">2a · Taxable amount</span><span class="bv">&#36;19,000.00</span></div>
+          <div class="bx glow" data-on="2"><span class="bn">2b · Taxable amount not determined / Total distribution</span><span class="bv">☐ / ☐</span></div>
+          <div class="bx glow" data-on="3"><span class="bn">4 · Federal income tax withheld</span><span class="bv">&#36;1,900.00</span></div>
+          <div class="bx"><span class="bn">5 · Employee contributions</span><span class="bv">&#36;0.00</span></div>
+          <div class="bx glow" data-on="4"><span class="bn">7a · Distribution code(s)</span><span class="bv">7</span></div>
+          <div class="bx glow" data-on="5"><span class="bn">7b · IRA / SEP / SIMPLE</span><span class="bv">☐</span></div>
+          <div class="bx"><span class="bn">7c · Trump account</span><span class="bv">☐</span></div>
+          <div class="bx"><span class="bn">9b · Total employee contributions</span><span class="bv">&#36;0.00</span></div>
         </div>
       </div>
+      <ol class="steps">
+        <li class="glow" data-on="1"><b>Box 1</b>: the whole amount paid out. <b>Box 2a</b>: the taxable part (Form 1040 line 4b or 5b).</li>
+        <li class="glow" data-on="2"><b>Box 2b</b>: if "not determined" is checked, the payer did not figure the taxable part.</li>
+        <li class="glow" data-on="3"><b>Box 4</b>: withholding, a payment (line 25b).</li>
+        <li class="glow" data-on="4"><b>Box 7a</b>: the code that says <em>why</em> the money came out.</li>
+        <li class="glow" data-on="5"><b>Box 7b</b> checked: an IRA, not an employer plan; some rules differ.</li>
+      </ol>
+    </div>
+    
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>Form 1099-R, box by box <span class="part">2 of 2</span></h2>
+    <p class="sub">When Basic may use box 2a, and what TaxSlayer will not catch</p>
+    <div class="cols">
       <div>
         <ul class="tight">
-          <li><b>Box 1</b> — the whole amount paid out.</li>
-          <li><b>Box 2a</b> — the taxable part. If a number is printed and box 2b "not determined" is <em>unchecked</em>, use it.</li>
-          <li><b>Box 2a blank or 2b checked</b> — the payer did not compute it. For a pension or annuity the software's Simplified Method uses box 9b, the start date and ages — check the Scope chart first. An IRA with after-tax basis needs Form 8606 — out of Basic scope.</li>
-          <li><b>Box 4</b> — withholding: a payment.</li>
-          <li><b>Box 7a</b> — the code that says <em>why</em> the money came out. Next slide. (Older forms and the 2025 Pub 4012 call it box 7.)</li>
-          <li><b>Box 7b, IRA/SEP/SIMPLE</b> checked — this is an IRA, not an employer plan; some rules differ.</li>
+          <li><b>Box 2a shown</b>: use it. Basic.</li>
+          <li><b>Box 2a blank and 2b "not determined" checked</b>: the taxable part needs the Simplified Method (box 9b, start date, ages). <b>Advanced.</b></li>
+          <li><b>Box 5 equals box 1</b>: the taxpayer's own after-tax money came back; none is taxable.</li>
+          <li><b>IRA box checked</b>: ask "Were your IRA contributions deducted?" Nondeductible contributions need Form 8606: out of scope.</li>
+          <li><b>Payer's TIN and name</b> entered exactly: a mismatch is a common e-file reject.</li>
         </ul>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Form 1099-R" and "Form 1099-R Box 7 Distribution Codes."</div>
+      </div>
+      <div>
+        <div class="box new"><span class="lbl">New for 2026</span>The 2026 form splits old box 7 into <b>7a</b> distribution code(s), <b>7b</b> IRA/SEP/SIMPLE, <b>7c</b> Trump account and <b>7d</b> earnings on excess contributions. Older forms and guides say "box 7."</div>
+        <div class="box emph"><span class="lbl">In the software</span>TaxSlayer copies box 1 into box 2a. If the form shows a different taxable amount, type it in.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Form 1099-R" (pp. D-61 to D-63); Scope of Service chart, Form 1099-R.</div>
+      </div>
+    </div>
+    
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>Box 7a codes a Basic preparer must recognize <span class="part">1 of 2</span></h2>
+    <p class="sub">The code decides whether the 10% additional tax applies, and sometimes whether anything is taxable</p>
+    <table class="sm">
+      <caption>Common Form 1099-R box 7a distribution codes</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">What it means for the return</th></tr></thead>
+      <tbody>
+        <tr class="no"><th scope="row">1</th><td>Early distribution, no known exception (under 59½)</td><td>Taxable, <b>plus the 10% additional tax</b> unless an exception applies</td></tr>
+        <tr><th scope="row">2</th><td>Early distribution, exception applies</td><td>Taxable; no additional tax</td></tr>
+        <tr><th scope="row">3</th><td>Disability</td><td>Taxable; no additional tax. Under the plan's minimum retirement age: <b>other earned income</b>, Form 1040 line 1h</td></tr>
+        <tr><th scope="row">4</th><td>Death (paid to a beneficiary)</td><td>Taxable to the recipient; no additional tax</td></tr>
+        <tr class="ok"><th scope="row">7</th><td>Normal distribution</td><td>Taxable per box 2a; the usual retiree code</td></tr>
+        <tr class="ok"><th scope="row">G</th><td>Direct rollover to another plan or IRA</td><td><b>Not taxable</b> when box 2a is 0; an amount in box 2a (a rollover into a Roth) is taxable</td></tr>
+      </tbody>
+    </table>
+    <div class="box warn"><span class="lbl">Common error</span>Treating a code G rollover of &#36;40,000 with box 2a = 0 as &#36;40,000 of income. The taxpayer moved an old 401(k) into a traditional IRA; nothing is taxed, nothing is owed.</div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>Box 7a codes a Basic preparer must recognize <span class="part">2 of 2</span></h2>
+    <p class="sub">Roth codes, the SIMPLE IRA code, and the codes that end Basic scope</p>
+    <table class="sm">
+      <caption>Less common box 7a codes</caption>
+      <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">What it means for the return</th></tr></thead>
+      <tbody>
+        <tr class="ok"><th scope="row">Q</th><td>Qualified distribution from a Roth IRA</td><td>Not taxable; box 2a blank</td></tr>
+        <tr class="ok"><th scope="row">H</th><td>Direct rollover, Roth 401(k) to Roth IRA</td><td>Not taxable; still reported</td></tr>
+        <tr><th scope="row">B</th><td>Distribution from a Roth 401(k)</td><td>In scope only if the taxable amount is shown</td></tr>
+        <tr><th scope="row">S</th><td>SIMPLE IRA, early, in its first 2 years</td><td>25% additional tax (not 10%) unless an exception applies</td></tr>
+        <tr class="no"><th scope="row">5, 9, A, E, J, K, N, P, R, T, U</th><td>Less common situations</td><td><b>Out of scope</b>: refer</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Also out of scope</span>A traditional IRA converted to a Roth (code 1, 2 or 7); an IRA with nondeductible contributions; two IRA-to-IRA rollovers in 12 months.</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Form 1099-R Box 7 Distribution Codes" (pp. D-69, D-70); "Form 1099-R Roth IRA" (p. D-68).</div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — a direct rollover</h2>
+    <p class="sub">True or false</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 12</span>When Sam changed jobs, his old 401(k) balance of &#36;28,000 was sent directly to his new employer's plan. His Form 1099-R shows box 1 &#36;28,000, box 2a &#36;0, box 7a code G. The &#36;28,000 is taxable income on Sam's return.</p>
+      <ul class="choices two">
+        <li><b>A.</b> True</li>
+        <li class="correct"><b>B.</b> False</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>False.</b> Code G is a direct rollover: the money never left the retirement system. It is reported with a taxable amount of zero, and no additional tax applies.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Box 7 Distribution Codes, code G (p. D-70).</p>
       </div>
     </div>
   </section>
 
   <section class="slide">
-    <h2>Box 7a codes a Basic preparer must recognize</h2>
-    <p class="sub">The code decides whether the 10% additional tax applies — and sometimes whether anything is taxable</p>
-    <table class="sm">
-      <caption>Common Form 1099-R box 7a distribution codes (box 7 on older forms)</caption>
-      <thead><tr><th scope="col">Code</th><th scope="col">Meaning</th><th scope="col">What it means for the return</th></tr></thead>
-      <tbody>
-        <tr class="no"><td><b>1</b></td><td>Early distribution, no known exception (under 59½)</td><td>Taxable, <b>plus 10% additional tax</b> unless the taxpayer proves an exception</td></tr>
-        <tr><td><b>2</b></td><td>Early distribution, exception applies</td><td>Taxable; no additional tax</td></tr>
-        <tr><td><b>3</b></td><td>Disability</td><td>Taxable; no additional tax. <b>If under the plan's minimum retirement age → reported as wages</b> (slide 19)</td></tr>
-        <tr><td><b>4</b></td><td>Death (paid to a beneficiary)</td><td>Taxable to the recipient; no additional tax</td></tr>
-        <tr class="ok"><td><b>7</b></td><td>Normal distribution</td><td>Taxable per box 2a; the usual retiree code</td></tr>
-        <tr class="ok"><td><b>G</b></td><td>Direct rollover to another plan or IRA</td><td><b>Not taxable</b> into another pre-tax account (box 2a = 0). An amount in box 2a — a rollover into a Roth IRA — is taxable</td></tr>
-        <tr><td><b>B, Q, H</b></td><td>Roth distributions</td><td>Q = qualified Roth, not taxable; others — scope chart</td></tr>
-      </tbody>
-    </table>
-    <div class="box warn"><span class="lbl">Common error</span>Treating a code G rollover of &#36;40,000 with box 2a = 0 as &#36;40,000 of income. The taxpayer moved the money from an old job's 401(k) to a traditional IRA; nothing was taxed, nothing is owed.</div>
-  </section>
-
-  <section class="slide">
-    <h2>The 10% additional tax on early distributions</h2>
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>The 10% additional tax on early distributions <span class="part">1 of 2</span></h2>
     <p class="sub">Money taken out before age 59½ usually costs the income tax plus 10% more</p>
     <div class="cols w64">
       <div>
         <div class="formula sm">Additional tax = <span class="hl">10%</span> × taxable amount of the early distribution &nbsp;(on top of regular income tax)</div>
-        <h3>Exceptions that remove the 10% — not the income tax</h3>
+        <table class="sm">
+          <caption>Example: Dev, 38, cashes out &#36;8,000 from a traditional IRA (code 1, no exception)</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag"><td>Box 2a taxable amount: the IRA line, Form 1040 line 4b</td><td class="n">&#36;8,000</td></tr>
+            <tr class="frag"><td>Taxed as ordinary income, at Dev's own tax rate</td><td class="n">regular tax</td></tr>
+            <tr class="tot frag"><td>Plus the additional tax: 10% × &#36;8,000 (Schedule 2)</td><td class="n">$800</td></tr>
+          </tbody>
+        </table>
+        <p class="note frag">With codes 2, 3 and 4 there is no additional tax. Code 1 means the payer knows of no exception.</p>
+      </div>
+      <div>
+        <figure class="illus xs">
+          <img src="images/L04/fig-4-4-birthday-candles.webp" alt="A birthday cake with many lit candles and a small hourglass beside it: the age milestone that ends the early distribution tax.">
+        </figure>
+        <div class="box key"><span class="lbl">Rule</span>"I needed the money" is not an exception. A car, a wedding, a vacation, credit-card bills: code 1, income tax plus 10%.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>The 10% additional tax on early distributions <span class="part">2 of 2</span></h2>
+    <p class="sub">Exceptions remove the 10%, never the income tax</p>
+    <div class="cols">
+      <div>
+        <h3>Common exceptions</h3>
         <ul class="tight">
           <li>Death of the account owner, or total and permanent disability</li>
           <li>Unreimbursed medical expenses above 7.5% of AGI</li>
@@ -408,150 +926,272 @@
           <li>IRAs only: qualified higher-education expenses; first-time home purchase (up to $10,000); health insurance premiums while unemployed</li>
           <li>Birth or adoption (up to $5,000); one emergency personal expense per year (up to $1,000); an IRS levy</li>
         </ul>
-        <p class="note">Full list: Pub 4012, Tab H "Other Taxes," and the Form 5329 instructions. How an exception is claimed (Form 5329) is a scope-chart question — ask the coordinator.</p>
       </div>
       <div>
-        <figure class="illus xs">
-          <img src="images/L04/fig-4-4-birthday-candles.webp" alt="A birthday cake with many lit candles on a table, with a small hourglass standing beside it.">
-        </figure>
-        <div class="box key"><span class="lbl">Rule</span>"I needed the money" is not an exception. A car, a wedding, a vacation, credit-card bills — code 1, income tax plus 10%.</div>
+        <div class="box key"><span class="lbl">Scope</span>The additional tax itself is <b>Basic</b>. Claiming an exception on Form 5329, Part I, needs <b>Advanced</b> certification.</div>
+        <div class="box new"><span class="lbl">New for 2026</span>Qualified long-term care distributions from a defined contribution plan, reported on Form 1099-R: taxable, but no 10% additional tax.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab H: Additional Tax on IRAs and Other Qualified Plans (p. H-6) and the full exception list (p. H-7); the Form 5329 instructions.</div>
       </div>
     </div>
   </section>
 
   <section class="slide">
-    <h2>Disability pension before minimum retirement age</h2>
-    <p class="sub">A 1099-R with code 3 that is really wages — and it counts as earned income</p>
-    <div class="cols">
-      <div>
-        <ul class="tree">
-          <li><span class="q">Form 1099-R, box 7a = 3 (disability). Has the taxpayer reached the plan's minimum retirement age?</span>
-            <ul>
-              <li><span class="no">No — still under it</span> → the taxable amount is reported as <b>wages</b> on Form 1040, and it is <b>earned income</b> for the earned income credit <span class="ans go">wages</span></li>
-              <li><span class="yes">Yes — reached it</span> → it is an ordinary <b>pension</b>: taxable, not earned income <span class="ans next">pension</span></li>
-            </ul>
-          </li>
-        </ul>
-        <div class="box term"><span class="lbl">Terminology</span><b>Minimum retirement age</b> — the earliest age at which the taxpayer could have retired and received a pension had they not been disabled. The taxpayer or the plan knows it; ask.</div>
-      </div>
-      <div>
-        <div class="box key"><span class="lbl">Why it matters</span>Earned income unlocks the earned income credit and the refundable child tax credit (Lecture 6). Entering a disability pension as a pension can cost a disabled worker thousands.</div>
-        <div class="box emph"><span class="lbl">In the software</span>The 1099-R screen has a check box or entry for "disability under minimum retirement age"; the software moves the amount to the wages line. Pub 4012 Tab D shows exactly where.</div>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "Form 1099-R Rollovers and Disability Under Minimum Retirement Age."</div>
+    <h2>Practice — an early withdrawal</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 13</span>Carlos, 41, withdrew &#36;6,000 from his traditional IRA to pay for his wedding. His Form 1099-R shows box 2a &#36;6,000 and box 7a code 1. Besides income tax, what additional tax does he owe?</p>
+      <ul class="choices">
+        <li><b>A.</b> None: a wedding is an exception</li>
+        <li><b>B.</b> 5%, or &#36;300</li>
+        <li class="correct"><b>C.</b> 10%, or $600</li>
+        <li><b>D.</b> 20%, or &#36;1,200</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Under 59½, code 1, no exception: 10% × &#36;6,000. (20% is a withholding rate many plans use, not the tax.)</p>
+        <p class="look">Look it up: Pub 4012, Tab H, Additional Tax on IRAs and Other Qualified Plans.</p>
       </div>
     </div>
   </section>
 
   <section class="slide">
-    <h2>The interview for a 1099-R</h2>
-    <p class="sub">Four questions cover almost every Basic retirement return</p>
-    <div class="cols">
-      <div>
-        <ol class="steps">
-          <li>"Is this from a job you retired from, or from an IRA?" — pension vs IRA; the IRA/SEP/SIMPLE box confirms.</li>
-          <li>"How old were you when you took the money?" — under 59½ with code 1 means the additional tax.</li>
-          <li>"Did any of it go straight into another retirement account?" — rollover; code G, or a 60-day rollover the taxpayer did themselves.</li>
-          <li>"Was tax withheld?" — box 4; if not, the return may show a balance due.</li>
-        </ol>
+    <h2>Practice — an exception</h2>
+    <p class="sub">What does the volunteer do next?</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 14</span>Mira, 44, took &#36;5,000 from her traditional IRA to pay her son's college tuition, a qualified education exception. Her Form 1099-R shows code 1. You hold Basic certification. What do you do?</p>
+      <ul class="choices">
+        <li><b>A.</b> Prepare it; the software drops the additional tax by itself.</li>
+        <li><b>B.</b> Enter code 2 instead of code 1, since an exception applies.</li>
+        <li class="correct"><b>C.</b> Route the return to an Advanced volunteer: the exception is claimed on Form 5329, Part I.</li>
+        <li><b>D.</b> Tell her education is not an exception for IRAs.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Claiming an exception needs Form 5329, Part I, which is Advanced. Box 7a is always entered exactly as printed.</p>
+        <p class="look">Look it up: Pub 4012, Tab H, p. H-6; Scope of Service chart, Form 5329.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>Disability pension before minimum retirement age <span class="part">1 of 2</span></h2>
+    <p class="sub">A Form 1099-R with code 3 that is treated as wages, and counts as earned income</p>
+    <div class="cols w64">
+      <ul class="tree">
+        <li class="frag"><span class="q">Box 7a</span> — is the code 3 (disability)? <span class="ans next">yes → next</span></li>
+        <li class="frag"><span class="q">Age</span> — is the taxpayer still under the plan's minimum retirement age? <span class="ans next">yes → next</span> <span class="ans stop">no → an ordinary pension</span></li>
+        <li class="frag"><span class="q">TaxSlayer</span> — in the 1099-R "Rollover or Disability" section, check the disability box <span class="ans go">→ Form 1040 line 1h</span></li>
+      </ul>
+      <div class="box term"><span class="lbl">Term</span><b>Minimum retirement age</b>: generally the earliest age at which the taxpayer could have received a pension if not disabled. The employer's plan sets it, and it differs between employers. Ask.</div>
+    </div>
+    <p class="note frag">Result: the payment is treated as <b>wages</b>. TaxSlayer moves it to <b>other earned income</b> on Form 1040 (line 1h), and it counts as <b>earned income</b> for the earned income credit, the additional child tax credit and the child and dependent care credit.</p>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Form 1099-R Rollovers and Disability Under Minimum Retirement Age" (p. D-67) and code 3 (p. D-69).</div>
+    
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>Disability pension before minimum retirement age <span class="part">2 of 2</span></h2>
+    <p class="sub">Why it matters, and three details that trip people up</p>
+    <div class="cols w64">
       <div>
-        <h3>Quality review checklist — 1099-R</h3>
+        <div class="box key"><span class="lbl">Why it matters</span>Earned income unlocks the earned income credit and the refundable child tax credit (Lecture 6). Entering a disability pension on the pension line can cost a disabled worker thousands.</div>
         <ul class="tight">
-          <li>Box 2a entered as printed, or computed only when allowed</li>
-          <li>Box 7a code entered; box 7b IRA check matches the form</li>
-          <li>Box 4 withholding on the payments line</li>
-          <li>Code 3 under minimum retirement age → wages line</li>
-          <li>Code G with box 2a = 0 → not in taxable income</li>
+          <li>Some employers report disability pay on a <b>W-2</b> instead; then it is already wages.</li>
+          <li>Before minimum retirement age there is <b>no recovery</b> of the employee's own contributions.</li>
+          <li>The year the taxpayer reaches that age, the plan should issue <b>two</b> 1099-Rs. If not, split the amount by the date the age was reached and enter two 1099-Rs.</li>
         </ul>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D — "IRA/Pension and Social Security Distributions."</div>
+      </div>
+      <div>
+        <figure class="illus sm">
+          <img src="images/L04/fig-4-7-disability-pension.webp" alt="A person in a wheelchair at a kitchen table reads a benefits statement, a calendar on the wall behind.">
+          <figcaption>Minimum retirement age decides: wages before it, pension after it.</figcaption>
+        </figure>
+        <div class="box warn"><span class="lbl">Watch out</span>From minimum retirement age on, the same payments are a pension (lines 5a and 5b): taxable, <b>not</b> earned income.</div>
+      </div>
+    </div>
+    
+  </section>
+
+  <section class="slide">
+    <h2>Practice — a disability pension</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 15</span>Renée, 52, receives a disability pension from her former employer, reported on Form 1099-R with code 3 in box 7a. Her plan's minimum retirement age is 60. How is the taxable amount reported?</p>
+      <ul class="choices">
+        <li><b>A.</b> On the pensions and annuities line; not earned income</li>
+        <li class="correct"><b>B.</b> As other earned income on Form 1040 (line 1h); earned income</li>
+        <li><b>C.</b> Not reported: disability benefits are tax-free</li>
+        <li><b>D.</b> As unemployment compensation on Schedule 1</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Before the plan's minimum retirement age, a code 3 disability pension is treated as wages: other earned income, which counts for the earned income credit.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Disability Under Minimum Retirement Age (p. D-67).</p>
       </div>
     </div>
   </section>
 
   <section class="slide">
+    <h2>Practice — at minimum retirement age</h2>
+    <p class="sub">True or false</p>
+    <div class="qbox" data-min="1">
+      <p><span class="qn">Practice 16</span>Once Renée reaches her plan's minimum retirement age of 60, her disability payments are still earned income for the earned income credit.</p>
+      <ul class="choices two">
+        <li><b>A.</b> True</li>
+        <li class="correct"><b>B.</b> False</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>False.</b> From minimum retirement age on, the payments are a pension, and pensions are not earned income.</p>
+        <p class="look">Look it up: Pub 4012, Tab I, Earned Income Table (p. I-2); Tab D, code 3 (p. D-69).</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>The interview for a 1099-R <span class="part">1 of 2</span></h2>
+    <p class="sub">Five questions cover almost every Basic retirement return</p>
+    <ol class="steps">
+      <li>"Is this from a job you retired from, or from an IRA?" Pension or IRA; the IRA/SEP/SIMPLE box (7b) confirms.</li>
+      <li>"How old were you when you took the money?" Under 59½ with code 1 means the additional tax.</li>
+      <li>"Did any of it go into another retirement account?" A rollover: code G, or a 60-day rollover the taxpayer did.</li>
+      <li>"Is this a disability pension? What is your plan's minimum retirement age?" Code 3 under that age is earned income.</li>
+      <li>"Was tax withheld?" Box 4. If not, the return may show a balance due.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "IRA/Pension and Social Security Distributions" (p. D-60) and "Form 1099-R" (p. D-61).</div>
+  </section>
+
+  <section class="slide">
+    <p class="kicker">Part 4 · Form 1099-R</p>
+    <h2>The interview for a 1099-R <span class="part">2 of 2</span></h2>
+    <p class="sub">The quality reviewer's checklist</p>
+    <div class="cols">
+      <div>
+        <h3>Quality review checklist: 1099-R</h3>
+        <ul class="tight">
+          <li>Box 2a entered as printed, or changed only when allowed</li>
+          <li>Box 7a code entered exactly; box 7b IRA check matches the form</li>
+          <li>Box 4 withholding on the payments line</li>
+          <li>Code 3 under minimum retirement age: other earned income, line 1h</li>
+          <li>Code G with box 2a = 0: not in taxable income</li>
+          <li>Code 1 with no exception: the additional tax is on Schedule 2</li>
+        </ul>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Common error</span>Leaving the IRA box (7b) unchecked when the form shows it checked. The software then treats an IRA like an employer plan.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: "Form 1099-R" items 9 and 10 (p. D-63).</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Putting it together ============ -->
+  <section class="slide">
+    <p class="kicker">Putting it together</p>
     <h2>Withholding — the running total starts today</h2>
-    <p class="sub">Every form on this slide can carry a payment. Lecture 6 adds them up</p>
+    <p class="sub">Every form in this lecture can carry a payment. Lecture 6 adds them up</p>
     <table class="sm">
       <caption>Where federal income tax withheld appears</caption>
       <thead><tr><th scope="col">Form</th><th scope="col">Withholding box</th><th scope="col">Typical?</th></tr></thead>
       <tbody>
-        <tr><td>W-2</td><td>Box 2</td><td>Almost always</td></tr>
-        <tr><td>1099-R</td><td>Box 4</td><td>Common — many plans withhold 20% or 10%</td></tr>
-        <tr><td>1099-G</td><td>Box 4</td><td>Only if the taxpayer elected 10%</td></tr>
-        <tr><td>1099-INT, 1099-DIV</td><td>Box 4</td><td>Rare (backup withholding)</td></tr>
-        <tr><td>SSA-1099</td><td>Box 6</td><td>Only if the taxpayer filed Form W-4V (Lecture 5)</td></tr>
-        <tr><td>W-2G</td><td>Box 4</td><td>Sometimes (Lecture 5)</td></tr>
+        <tr><th scope="row">W-2</th><td>Box 2</td><td>Almost always</td></tr>
+        <tr><th scope="row">1099-R</th><td>Box 4</td><td>Common: many plans withhold 20% or 10%</td></tr>
+        <tr><th scope="row">1099-G</th><td>Box 4</td><td>Only if the taxpayer elected 10%</td></tr>
+        <tr><th scope="row">1099-INT, 1099-DIV</th><td>Box 4</td><td>Rare (backup withholding)</td></tr>
+        <tr><th scope="row">SSA-1099</th><td>Box 6</td><td>Only if the taxpayer filed Form W-4V (Lecture 5)</td></tr>
+        <tr><th scope="row">W-2G</th><td>Box 4</td><td>Sometimes (Lecture 5)</td></tr>
       </tbody>
     </table>
-    <div class="box warn"><span class="lbl">Common error</span>Missing one of the forms when adding up withholding — or adding Social Security tax (W-2 box 4) by mistake. Only the boxes in this table are federal income tax withheld.</div>
+    <div class="box warn"><span class="lbl">Common error</span>Missing one of the forms when adding up withholding, or adding Social Security tax (W-2 box 4) by mistake. Only the boxes in this table are federal income tax withheld.</div>
   </section>
 
   <section class="slide">
-    <h2>Practice — W-2 and unemployment</h2>
-    <p class="sub">New fact patterns. Tab D open</p>
-    <div class="cols">
-      <div class="qbox">
-        <p><span class="qn">Q1</span>Priya's W-2 shows box 1 wages of &#36;41,200 and box 3 Social Security wages of &#36;44,000; box 12 shows code D &#36;2,800. What amount goes on the wages line of her Form 1040?</p>
-        <ul class="choices"><li class="correct"><b>A.</b> &#36;41,200</li><li><b>B.</b> &#36;44,000</li><li><b>C.</b> &#36;46,800</li><li><b>D.</b> &#36;38,400</li></ul>
-        <button class="solbtn">Show solution</button>
-        <div class="sol"><p><b>A.</b> Box 1 is taxable wages. The &#36;2,800 she put into her 401(k) is excluded from box 1 but included in box 3 — that is the whole difference. Enter the form as printed.</p></div>
-      </div>
-      <div class="qbox">
-        <p><span class="qn">Q2</span>Owen received &#36;6,400 of unemployment compensation in 2026, shown in box 1 of Form 1099-G, with &#36;0 in box 4. True or False: because no tax was withheld, the unemployment is not taxable.</p>
-        <ul class="choices"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
-        <button class="solbtn">Show solution</button>
-        <div class="sol"><p><b>False.</b> Unemployment compensation is fully taxable for federal purposes regardless of withholding. Withholding only affects whether the taxpayer gets a refund or owes — with none withheld, expect a balance due.</p></div>
+    <p class="kicker">Putting it together</p>
+    <h2>Changing next year's withholding</h2>
+    <p class="sub">A balance due this year is a reason to fix the withholding for next year. Each kind of income has its own form</p>
+    <table class="sm">
+      <caption>Which form changes the withholding, and who gets it</caption>
+      <thead><tr><th scope="col">Income</th><th scope="col">Form</th><th scope="col">Given to</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Wages</th><td>Form W-4, Employee's Withholding Certificate</td><td>The employer</td></tr>
+        <tr><th scope="row">A pension or annuity</th><td>Form W-4P</td><td>The pension payer</td></tr>
+        <tr><th scope="row">IRA and other nonperiodic retirement payments</th><td>Form W-4R</td><td>The payer</td></tr>
+        <tr><th scope="row">Unemployment, Social Security</th><td>Form W-4V, Voluntary Withholding Request</td><td>The paying agency</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Key point</span>Income with no withholding at all (interest, dividends) may call for estimated tax payments instead (Lecture 6).</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab K: "How Can a Taxpayer Avoid a Balance Due in the Future?" (p. K-28).</div>
+  </section>
+
+  <section class="slide">
+    <h2>Practice — total withholding</h2>
+    <p class="sub">Fill in the amount</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 17</span>Gloria's documents show: W-2 box 2 &#36;1,850 and box 4 &#36;2,170; Form 1099-R box 4 &#36;600; Form 1099-DIV box 4 &#36;45; Form 1099-G box 4 &#36;0. What is her total federal income tax withheld?</p>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>&#36;2,495</b> (&#36;1,850 + &#36;600 + &#36;45). W-2 box 4 is Social Security tax, not income tax withheld.</p>
+        <p class="look">Look it up: Pub 4012, Tab H, Payments and Estimates.</p>
       </div>
     </div>
   </section>
 
   <section class="slide">
-    <h2>Practice — dividends and retirement</h2>
-    <p class="sub">Three more</p>
+    <h2>Mixed review — two quick ones</h2>
+    <p class="sub">True or false; open each answer on its own</p>
     <div class="cols">
       <div class="qbox">
-        <p><span class="qn">Q3</span>Lena's Form 1099-DIV shows &#36;1,900 in box 1a and &#36;1,500 in box 1b. Which statement is correct?</p>
-        <ul class="choices"><li><b>A.</b> Her total dividend income is &#36;3,400.</li><li class="correct"><b>B.</b> &#36;1,500 of her &#36;1,900 of dividends are qualified and taxed at the lower capital-gain rates.</li><li><b>C.</b> Qualified dividends are not taxable.</li><li><b>D.</b> Box 1b must be added to wages.</li></ul>
-        <button class="solbtn">Show solution</button>
-        <div class="sol"><p><b>B.</b> Box 1b is a subset of box 1a. Total ordinary dividends are &#36;1,900; &#36;1,500 of them qualify for the 0/15/20% rates. Enter both boxes as printed.</p></div>
+        <p><span class="qn">Practice 18</span>To get total dividends, add Form 1099-DIV box 1b to box 1a.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Box 1b is already inside box 1a.</p><p class="look">Look it up: Pub 4012, Tab D, Dividend Income.</p></div>
       </div>
       <div class="qbox">
-        <p><span class="qn">Q4</span>Carlos, 41, withdrew &#36;6,000 from his traditional IRA to pay for a wedding. Form 1099-R shows box 2a &#36;6,000 and box 7a code 1. Besides income tax, what additional tax does he owe?</p>
-        <ul class="choices"><li><b>A.</b> None — weddings are an exception</li><li><b>B.</b> 5% — &#36;300</li><li class="correct"><b>C.</b> 10% — &#36;600</li><li><b>D.</b> 20% — &#36;1,200</li></ul>
-        <button class="solbtn">Show solution</button>
-        <div class="sol"><p><b>C.</b> Under 59½, code 1, no exception: 10% × &#36;6,000 = &#36;600 in addition to the regular tax on the &#36;6,000. (20% is the withholding rate many plans apply — not the tax.)</p></div>
+        <p><span class="qn">Practice 19</span>A Basic volunteer may figure the taxable part of a pension when box 2a is blank and "not determined" is checked.</p>
+        <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+        <button class="solbtn">Show answer</button>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> That needs the Simplified Method: Advanced.</p><p class="look">Look it up: Pub 4012, Scope of Service chart, Form 1099-R.</p></div>
       </div>
     </div>
   </section>
 
   <section class="slide">
-    <h2>Practice — disability pension and a rollover</h2>
-    <p class="sub">Two more</p>
-    <div class="cols">
-      <div class="qbox">
-        <p><span class="qn">Q5</span>Renée, 52, receives a disability pension from her former employer, reported on Form 1099-R with code 3 in box 7a. Her plan's minimum retirement age is 60. Where is the taxable amount reported, and is it earned income for the earned income credit?</p>
-        <ul class="choices"><li><b>A.</b> Pension line; not earned income</li><li class="correct"><b>B.</b> Wages line; earned income</li><li><b>C.</b> Other income; not earned income</li><li><b>D.</b> Not reported — disability is tax-free</li></ul>
-        <button class="solbtn">Show solution</button>
-        <div class="sol"><p><b>B.</b> Disability pay received before the plan's minimum retirement age is treated as wages and is earned income for the EITC. At 60 it becomes a pension.</p><p class="note">Pub 4012, Tab D — Disability Under Minimum Retirement Age.</p></div>
-      </div>
-      <div class="qbox">
-        <p><span class="qn">Q6</span>When Sam changed jobs, his old 401(k) balance of &#36;28,000 was sent directly to his new employer's plan. His Form 1099-R shows box 1 &#36;28,000, box 2a &#36;0, box 7a code G. True or False: the &#36;28,000 is taxable income on Sam's return.</p>
-        <ul class="choices"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
-        <button class="solbtn">Show solution</button>
-        <div class="sol"><p><b>False.</b> Code G is a direct rollover: the money never left the retirement system. It is reported on the return (gross distribution) with a taxable amount of zero, and no additional tax applies.</p></div>
+    <h2>Mixed review — which code, which tax?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 20</span>Teresa, 57, left her job at 56 and then took &#36;12,000 from that employer's 401(k). Her Form 1099-R shows box 2a &#36;12,000 and box 7a code 2. Which statement is true?</p>
+      <ul class="choices">
+        <li><b>A.</b> The &#36;12,000 is taxable plus the 10% additional tax.</li>
+        <li class="correct"><b>B.</b> The &#36;12,000 is taxable, with no additional tax.</li>
+        <li><b>C.</b> The &#36;12,000 is not taxable, because she is over 55.</li>
+        <li><b>D.</b> The &#36;12,000 is other earned income.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Code 2 means an exception applies (she left the job in or after the year she turned 55). The exception removes the additional tax, never the income tax.</p>
+        <p class="look">Look it up: Pub 4012, Tab D, Box 7 Distribution Codes (p. D-69); Tab H, exception 01 (p. H-7).</p>
       </div>
     </div>
   </section>
 
   <section class="slide">
     <h2>Wrap-up</h2>
-    <p class="sub">Three things to take away · what to bring next time</p>
+    <p class="sub">Four things to take away</p>
     <ol class="steps">
       <li><b>Enter what is printed.</b> Box 1 of a W-2 is the taxable wage even when box 3 is bigger; 1099-DIV box 1b is inside box 1a; a 1099-G is taxable with or without withholding.</li>
-      <li><b>On a 1099-R, box 2a and the box 7a code tell the story.</b> Code 1 under 59½ means 10% more; code G with 2a = 0 means nothing is taxed; code 3 under minimum retirement age means wages and earned income.</li>
+      <li><b>Taxable and earned are two questions.</b> Interest and unemployment are taxable but not earned; a code 3 disability pension before minimum retirement age is earned income.</li>
+      <li><b>On a 1099-R, box 2a and the box 7a code tell the story.</b> Code 1 under 59½ means 10% more; code G with 2a = 0 means nothing is taxed; an exception or a blank box 2a means Advanced.</li>
       <li><b>Every form has a withholding box.</b> Find it, enter it, and never confuse it with Social Security tax.</li>
     </ol>
-    <div class="box ref"><span class="lbl">Next lecture — bring Tab D, E and F</span>Social Security benefits, other income, adjustments, and the new 2026 deductions — from income all the way down to tax.</div>
+    <div class="box ref"><span class="lbl">Coming next</span>Social Security benefits, other income, adjustments, and the new 2026 deductions: from income all the way down to tax. Keep Pub 4012 Tabs D, E and F at hand.</div>
   </section>
 
 </div>
