@@ -116,7 +116,7 @@
     <p class="sub">Ask them in order; one "no" ends it</p>
     <div class="cols w64">
       <ul class="tree">
-        <li class="frag"><span class="q">Tipped job</span> — Does the statement show a TTOC for the job? A code of all zeros means it is not a tipped occupation. <span class="ans next">yes → next</span></li>
+        <li class="frag"><span class="q">Tipped job</span> — Is the job a tipped occupation, with a TTOC? A code of all zeros means it is not. <span class="ans next">yes → next</span></li>
         <li class="frag"><span class="q">On a statement</span> — Are the qualified tips shown on a W-2, a 1099, or Form 4137? <span class="ans next">yes → next</span></li>
         <li class="frag"><span class="q">Valid SSN</span> — Is a valid Social Security number on the return? An ITIN is not enough. <span class="ans next">yes → next</span></li>
         <li class="frag"><span class="q">If married</span> — Is the couple filing a joint return? A person "considered unmarried" (Lecture 2) counts as unmarried. <span class="ans go">yes → tips deduction</span></li>
@@ -148,14 +148,13 @@
       </div>
       <ol class="steps">
         <li><b>Box 7</b>: tips reported to the employer. They are already inside box 1.</li>
-        <li><b>Code TP</b>: qualified cash tips. Use this amount for the tips deduction.</li>
+        <li><b>Code TP</b>: cash tips reported to the employer. The tips deduction starts here.</li>
         <li><b>Code TT</b>: qualified overtime. Use this amount for the overtime deduction.</li>
-        <li><b>Box 14b</b>: the TTOC for the job.</li>
-        <li><b>Code TS</b> (not on this W-2): tips in a "specified service" business, such as health, law or consulting. Do <b>not</b> use it.</li>
+        <li><b>Box 14b</b>: the TTOC for the job. An all-zeros code there means some tips came from a job that does not qualify.</li>
+        <li><b>Code TA</b> (not on this W-2): an employer's contribution to a Trump account. Not tips: do <b>not</b> use it.</li>
       </ol>
     </div>
-    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, D-13 (Form W-2 Reference Guide for Common Box 12 Codes).</div>
-    
+    <div class="box ref"><span class="lbl">Look it up</span>W-2 and W-3 instructions (box 12 codes, box 14b). Pub 4012, D-13 lists a code TS and no TA; the 2026 instructions list TA and no TS.</div>
   </section>
 
   <section class="slide">
@@ -190,10 +189,10 @@
     <p class="sub">True or false; open each answer on its own</p>
     <div class="cols">
       <div class="qbox">
-        <p><span class="qn">Practice 1</span>Kenji's W-2 shows box 12 code TS &#36;900. The &#36;900 counts for the tips deduction.</p>
+        <p><span class="qn">Practice 1</span>Kenji's W-2 shows box 12 code TA &#36;900. The &#36;900 counts for the tips deduction.</p>
         <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
         <button class="solbtn">Show answer</button>
-        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Code TS means tips in a specified service business. Do not use them.</p><p class="look">Pub 4012, D-13; TEMP-2.</p></div>
+        <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Code TA is an employer's contribution to a Trump account, not tips.</p><p class="look">W-2 and W-3 instructions (box 12); TEMP-2.</p></div>
       </div>
       <div class="qbox">
         <p><span class="qn">Practice 2</span>A 1099-K's only TTOC means "not a tipped occupation." Its box 1c tips still qualify.</p>
@@ -272,21 +271,21 @@
   <section class="slide">
     <p class="kicker">Part 1 · Tips and overtime</p>
     <h2>Worked example: a server with two jobs</h2>
-    <p class="sub">Marisol is single and has a valid SSN; each step adds one line</p>
+    <p class="sub">Marisol is single, has a valid SSN and MAGI under $150,000; each step adds one line</p>
     <div class="cols w64">
       <table class="sm">
         <caption>Marisol's Schedule 1-A (made-up amounts)</caption>
         <thead><tr><th scope="col">From her W-2s</th><th scope="col">Use it?</th><th scope="col" class="n">Deduction</th></tr></thead>
         <tbody>
           <tr class="frag"><td>Restaurant: code TP, with a TTOC, &#36;6,400</td><td>Yes: tips, Part II</td><td class="n">&#36;6,400</td></tr>
-          <tr class="frag no"><td>Weekend valet at a hospital: code TS, &#36;300</td><td>No: specified service</td><td class="n">&#36;0</td></tr>
+          <tr class="frag no"><td>Weekend job: code TP, &#36;300; box 14b all zeros</td><td>No: not a tipped occupation</td><td class="n">&#36;0</td></tr>
           <tr class="frag"><td>Restaurant: code TT, &#36;1,150</td><td>Yes: overtime, Part III</td><td class="n">&#36;1,150</td></tr>
           <tr class="tot frag"><td>Schedule 1-A total → Form 1040 line 13a</td><td></td><td class="n">&#36;7,550</td></tr>
         </tbody>
       </table>
       <div>
         <p class="note frag">Her AGI does not change: all three amounts stay in her wages. Only her taxable income goes down.</p>
-        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, TEMP-2; D-13.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, TEMP-2; W-2 and W-3 instructions (box 14b).</div>
       </div>
     </div>
   </section>
@@ -1325,7 +1324,7 @@
       <caption>Today's topics and where to find them (Pub 4012 unless named)</caption>
       <thead><tr><th scope="col">Topic</th><th scope="col">Where</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Tips and overtime deductions; W-2 codes TP, TS, TT</th><td>TEMP-2; D-13</td></tr>
+        <tr><th scope="row">Tips and overtime deductions; W-2 codes TP, TT, TA</th><td>TEMP-2; W-2 and W-3 instructions</td></tr>
         <tr><th scope="row">Tips on Form 1099-K; unreported tips (Form 4137)</th><td>D-33; H-4</td></tr>
         <tr><th scope="row">Schedule C income; Form 1099-NEC</th><td>D-28–D-32; D-39</td></tr>
         <tr><th scope="row">Form 1099-K, including personal items</th><td>D-33–D-35</td></tr>

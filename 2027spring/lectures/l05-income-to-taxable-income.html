@@ -926,8 +926,8 @@
       <tbody>
         <tr><td><b>Standard deduction</b></td><td>Everyone (by filing status; more at 65+ or blind)</td><td>$16,100 / $32,200 / $24,150</td><td>—</td><td>permanent</td></tr>
         <tr><td><b>Senior deduction</b> (Enhanced Deduction for Seniors)</td><td>Age 65+ at year end, with a valid SSN; married couples must file jointly</td><td>$6,000 per person ($12,000 if both spouses)</td><td>$75,000 / $150,000 joint</td><td>2025 through 2028</td></tr>
-        <tr><td><b>Qualified tips</b></td><td>Workers in listed tipped occupations; tips shown in W-2 box 12 code TP</td><td>$25,000</td><td>$150,000 / $300,000 joint</td><td>2025 through 2028</td></tr>
-        <tr><td><b>Qualified overtime</b></td><td>The premium portion of overtime pay; W-2 box 12 code TT</td><td>$12,500 ($25,000 joint)</td><td>$150,000 / $300,000 joint</td><td>2025 through 2028</td></tr>
+        <tr><td><b>Qualified tips</b></td><td>Workers in listed tipped occupations; tips on a W-2, a 1099 or Form 4137</td><td>$25,000</td><td>$150,000 / $300,000 joint</td><td>2025 through 2028</td></tr>
+        <tr><td><b>Qualified overtime</b></td><td>FLSA-required overtime premium (W-2 code TT, 1099-NEC, 1099-MISC)</td><td>$12,500 ($25,000 joint)</td><td>$150,000 / $300,000 joint</td><td>2025 through 2028</td></tr>
         <tr><td><b>Car loan interest</b></td><td>Interest on a loan taken after 2024 for a new, U.S.-assembled personal vehicle</td><td>$10,000</td><td>$100,000 / $200,000 joint</td><td>2025 through 2028</td></tr>
         <tr><td><b>Charitable gifts (non-itemizers)</b></td><td>Cash gifts to public charities, with receipts</td><td>$1,000 ($2,000 joint)</td><td>—</td><td>2026 onward</td></tr>
       </tbody>
@@ -1128,7 +1128,7 @@
         <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">Qualified tips</th><th scope="col">Qualified overtime</th></tr></thead>
         <tbody>
           <tr><th scope="row">What counts</th><td>Voluntary cash or charged tips in an occupation on the Treasury list, reported on a W-2, a Form 1099 or Form 4137</td><td>Only the <em>premium</em> half of time-and-a-half required by federal law, not the whole overtime paycheck</td></tr>
-          <tr><th scope="row">Where it shows</th><td>W-2 box 12 code <b>TP</b> (and box 14b occupation code); also Form 1099 or Form 4137</td><td>W-2 box 12 code <b>TT</b></td></tr>
+          <tr><th scope="row">Where it shows</th><td>W-2 box 12 code <b>TP</b> (and box 14b occupation code); also Form 1099 or Form 4137</td><td>W-2 box 12 code <b>TT</b>; also Form 1099-NEC or 1099-MISC</td></tr>
           <tr><th scope="row">Maximum</th><td>$25,000</td><td>$12,500; $25,000 joint</td></tr>
           <tr><th scope="row">Phase-out</th><td colspan="2">Reduced above MAGI of $150,000 ($300,000 joint)</td></tr>
           <tr><th scope="row">Requirements</th><td colspan="2">Valid SSN; married taxpayers must file jointly; the tips or overtime stay in income where they are reported, and the deduction comes off below AGI</td></tr>
@@ -1150,14 +1150,14 @@
     <p class="sub">The income is Basic; the deduction is Advanced</p>
     <ul class="tight">
       <li>Form 13614-C: "(B/A) Tips (Basic when reported on W-2)" and "Qualified over-time" under W-2s. Tip <em>income</em> on a W-2 stays Basic.</li>
-      <li>W-2 box 12: <b>TP</b> = tips used for the deduction; <b>TS</b> = tips at a specified service business, not used; <b>TT</b> = qualified overtime. Box 14b = the tipped occupation code.</li>
+      <li>W-2 box 12: <b>TP</b> = cash tips reported to the employer, where the tips deduction starts; <b>TT</b> = qualified overtime; <b>TA</b> = an employer's Trump account contribution, not tips. Box 14b = the tipped occupation code.</li>
       <li>Form 1099-K box 1c (cash tips) and 1d (occupation code); a code of all zeros, with no other code in box 1d, means the tips do not qualify.</li>
       <li>Tips never reported to the employer (Form 4137) are Advanced too.</li>
       <li>New schedule lines take tips and overtime from up to five employers each.</li>
     </ul>
-    <div class="box warn"><span class="lbl">Common error</span>Deducting the whole overtime amount. Only the premium portion qualifies, and the employer reports exactly that in code TT. Enter the code; do not compute it yourself.</div>
+    <div class="box warn"><span class="lbl">Common error</span>Deducting the whole overtime amount. Only the premium portion qualifies, and the payer reports exactly that (W-2 code TT, or the overtime box on a 1099-NEC or 1099-MISC). Enter the reported amount; do not compute it yourself.</div>
     <div class="box key"><span class="lbl">What a Basic volunteer does</span>Enter nothing on the deduction lines. Tell the site coordinator; an Advanced-certified volunteer prepares the return.</div>
-    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D: W-2 box 12 codes (D-13), Form 1099-K (D-33); Temporary Tax Provisions (TEMP-2).</div>
+    <div class="box ref"><span class="lbl">Look it up</span>W-2 and W-3 instructions (box 12 codes, box 14b); Pub 4012, Tab D: Form 1099-K (D-33); Temporary Tax Provisions (TEMP-2).</div>
     
   </section>
 
