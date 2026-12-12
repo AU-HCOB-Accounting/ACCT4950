@@ -745,7 +745,7 @@
       </div>
       <div>
         <div class="box key"><span class="lbl">Rule</span>Schedule 8812 does this arithmetic in the software. Your job is the inputs: number of qualifying children under age 17 with SSNs, and earned income.</div>
-        <div class="box new"><span class="lbl">New for 2026</span>The Form 1040 line 28 check box for refusing the ACTC is gone. A return claiming the EIC, the ACTC or the refundable AOTC now includes <b>Schedule 3-A</b> (Verification of Eligibility for Federal Public Benefit), where a taxpayer can also opt out of the refundable credits.</div>
+        <div class="box new"><span class="lbl">New for 2026</span>The Form 1040 line 28 check box for refusing the ACTC is gone. A return claiming the EIC, the ACTC or the refundable AOTC now includes <b>Schedule 3-A</b> (Verification of Eligibility for Federal Public Benefit), where a taxpayer can also give up the refunded part of those credits.</div>
       </div>
     </div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G, p.&nbsp;G&#8209;6; Important Changes pp. vi–vii; p.&nbsp;B&#8209;5 (which schedules a return needs).</div>
@@ -1107,7 +1107,6 @@
     <p class="kicker">Part 4 · Limits</p>
     <h2>Two limits on the expenses</h2>
     <p class="sub">The credit is a percentage of the expenses — but only up to the smaller of two limits</p>
-    
     <div class="cols w64">
       <div>
         <ol class="steps">
@@ -1153,20 +1152,19 @@
     <p class="kicker">Part 4 · The 2026 rate</p>
     <h2>The 2026 credit rate, step by step</h2>
     <p class="sub">The rate starts at 50% and drops one point at a time as AGI rises</p>
-    
     <table class="sm">
       <caption>Credit rate by adjusted gross income, tax year 2026</caption>
       <thead><tr><th scope="col">AGI</th><th scope="col">Rate</th><th scope="col">What happens</th></tr></thead>
       <tbody>
         <tr class="frag"><td>$15,000 or less</td><td><b>50%</b></td><td>The top rate</td></tr>
-        <tr class="frag"><td>Over $15,000</td><td>49%, 48%, …</td><td>Down 1 point for each $2,000 of AGI over $15,000</td></tr>
-        <tr class="frag"><td>$45,000 up to $75,000 ($150,000 joint)</td><td><b>35%</b></td><td>The first step-down stops here: the rate holds at 35%</td></tr>
-        <tr class="frag"><td>Over $75,000 ($150,000 joint)</td><td>34%, 33%, …</td><td>Down 1 point for each $2,000 ($4,000 joint) of AGI over that line</td></tr>
-        <tr class="frag"><td>$105,000 and up ($210,000 joint)</td><td><b>20%</b></td><td>The lowest rate</td></tr>
+        <tr class="frag"><td>Over $15,000 up to $43,000</td><td>49%, 48%, … 36%</td><td>Down 1 point for each $2,000, or part of $2,000, of AGI over $15,000</td></tr>
+        <tr class="frag"><td>Over $43,000 up to $75,000 ($150,000 joint)</td><td><b>35%</b></td><td>The first step-down stops here: the rate holds at 35%</td></tr>
+        <tr class="frag"><td>Over $75,000 up to $103,000 (over $150,000 up to $206,000 joint)</td><td>34%, 33%, … 21%</td><td>Down 1 point for each $2,000 ($4,000 joint), or part of one, of AGI over that line</td></tr>
+        <tr class="frag"><td>Over $103,000 (over $206,000 joint)</td><td><b>20%</b></td><td>The lowest rate</td></tr>
       </tbody>
     </table>
     <p class="note frag">The most a family can get: 50% × $3,000 = $1,500 with one qualifying person, 50% × $6,000 = $3,000 with two or more — if the tax is that large.</p>
-    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Important Changes p. ii (Child and Dependent Care Credit); Form 2441 instructions.</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Important Changes p. ii (Child and Dependent Care Credit); Form 2441 instructions, line 8 table.</div>
   </section>
 
   <section class="slide">
@@ -1182,7 +1180,7 @@
         <tr><td>Married filing jointly, AGI &#36;170,000</td><td><span class="frag fade" data-step="5">Already at 35%; &#36;170,000 − $150,000 = &#36;20,000</span></td><td><span class="frag fade" data-step="5">&#36;20,000 ÷ $4,000 = 5</span></td><td><span class="frag fade" data-step="6"><b>35% − 5 = 30%</b></span></td></tr>
       </tbody>
     </table>
-    <p class="note frag" data-step="7">Between $45,000 and $75,000 ($150,000 joint), every family gets 35%. On a joint return the second step-down is gentler: one point per $4,000, not $2,000.</p>
+    <p class="note frag" data-step="7">Over $43,000 up to $75,000 ($150,000 joint), every family gets 35%. Part of a step counts as a whole step. On a joint return the second step-down is gentler: one point per $4,000, not $2,000.</p>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Important Changes p. ii; the software computes the rate from AGI.</div>
   </section>
 
@@ -1254,13 +1252,12 @@
   <section class="slide">
     <h2>Practice — the rate on a joint return</h2>
     <p class="sub">Fill in the rate and the amount</p>
-    
     <div class="qbox" data-min="2">
       <p><span class="qn">Practice 20</span>Anton and Priscilla file jointly; their AGI is &#36;162,000, and each earns more than $6,000. They paid &#36;8,000 of day care for their twins, age 3. What is the credit rate, and the credit before the tax limit?</p>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>32% and $1,920.</b> On a joint return the rate drops 1 point for each $4,000 over $150,000: &#36;12,000 ÷ $4,000 = 3, so 35% − 3 = 32%. The &#36;8,000 is capped at $6,000: 32% × $6,000 = $1,920.</p>
+        <p><b>32% and $1,920.</b> On a joint return the rate drops 1 point for each $4,000, or part of one, over $150,000: &#36;12,000 ÷ $4,000 = 3, so 35% − 3 = 32%. The &#36;8,000 is capped at $6,000: 32% × $6,000 = $1,920.</p>
         <p class="look">Look it up: Pub 4012, Important Changes p. ii; Tab G, p.&nbsp;G&#8209;16.</p>
       </div>
     </div>
@@ -1269,7 +1266,6 @@
   <section class="slide">
     <h2>Practice — the earned income limit</h2>
     <p class="sub">Fill in both amounts</p>
-    
     <div class="qbox" data-min="2">
       <p><span class="qn">Practice 21</span>Ngozi and Paul file jointly with one child, age 2. Ngozi earned &#36;36,600; Paul worked part time and earned &#36;2,400. Their AGI is &#36;39,000, and they paid &#36;5,200 for day care. What are the expenses used, and the credit before the tax limit?</p>
       <button class="solbtn">Show answer</button>
