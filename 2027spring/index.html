@@ -3,78 +3,289 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ACCT 4950 Spring 2027 — VITA Course Home</title>
-<meta name="description" content="Course home for ACCT 4950 Service Learning in Tax, Spring 2027: six VITA Basic certification lectures and links to IRS resources.">
+<title>ACCT 4950 Service Learning in Tax (VITA), Spring 2027</title>
+<meta name="description" content="Course page of ACCT 4950 Service Learning in Tax at Augusta University, Spring 2027: this week, week by week, lecture notes, syllabus, IRS links.">
 <style>
-  :root{--navy:#1f3a5f;--navy-d:#14293f;--navy-l:#2f5b8c;--teal:#0b6e66;--teal-l:#e3f2f0;--gold:#7a5200;--gold-l:#fff4dc;
-        --ink:#1b2430;--ink-2:#3f4c5a;--ink-3:#586878;--line:#c9d3dc;--bg:#fff;--bg-2:#f4f7fa;--focus:#c8102e;
-        --serif:"Georgia","Times New Roman",serif;--sans:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
-  *{box-sizing:border-box}
-  body{margin:0;background:var(--bg-2);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.5}
-  :focus-visible{outline:3px solid var(--focus);outline-offset:2px}
-  header{background:linear-gradient(135deg,var(--navy),var(--navy-d));color:#fff;padding:40px 16px}
-  header .wrap{max-width:960px;margin:0 auto}
-  header .kicker{font-size:13px;letter-spacing:2.4px;text-transform:uppercase;color:#a9d4f5;margin:0 0 12px;font-weight:600}
-  header h1{font-family:var(--serif);font-size:38px;line-height:1.15;margin:0 0 10px}
-  header p{margin:0;color:#d6e4f0;font-size:18px;max-width:720px}
-  main{max-width:960px;margin:0 auto;padding:28px 16px 60px}
-  h2{font-family:var(--serif);color:var(--navy);font-size:26px;margin:32px 0 12px}
-  .glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:0 0 8px}
-  .g{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px 14px}
-  .g .l{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy-l);font-weight:700;margin-bottom:4px}
-  .g .v{font-weight:600}
-  ol.lectures{list-style:none;padding:0;margin:0;display:grid;gap:12px}
-  ol.lectures li{background:#fff;border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:8px;padding:14px 18px}
-  ol.lectures .n{display:inline-block;background:var(--navy);color:#fff;font-weight:800;font-size:13px;padding:2px 9px;border-radius:12px;margin-right:8px;vertical-align:middle}  ol.lectures a{font-family:var(--serif);font-size:21px;color:var(--navy);text-decoration:none;font-weight:700}
-  ol.lectures a:hover,ol.lectures a:focus{text-decoration:underline}
-  ol.lectures p{margin:6px 0 0;color:var(--ink-2)}
-  .note{background:var(--gold-l);border-left:5px solid var(--gold);padding:12px 16px;border-radius:0 6px 6px 0;margin:16px 0}
-  ul.res{padding-left:22px}
-  ul.res li{margin:0 0 6px}
-  a{color:var(--navy-l)}
-  footer{max-width:960px;margin:0 auto;padding:0 16px 40px;color:var(--ink-3);font-size:14px}
+:root{--ink:#10233b;--navy:#1a3a5c;--blue:#2b579a;--gold:#d9ac4c;--gold-ink:#7a5600;--paper:#f5f7fa;--text:#22303f;--soft:#526272;--line:#d7dee7;
+  --ui:system-ui,-apple-system,"Segoe UI","Helvetica Neue",Arial,sans-serif;--book:Georgia,"Times New Roman",serif}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1rem/1.55 var(--ui);color:var(--text);background:var(--paper)}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--blue)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.hero a:focus-visible,footer a:focus-visible{outline-color:var(--gold)}
+.in{max-width:1200px;margin:0 auto;padding:0 32px}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:.6rem 1rem}
+h2{font:700 1.75rem/1.2 var(--book);color:var(--navy);text-wrap:balance}
+p{text-wrap:pretty}
+section>.in>p{color:var(--soft);margin-top:6px;max-width:46rem}
+
+.school{background:#fff}
+.school .in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:14px;padding-bottom:14px}
+.school img{width:282px}
+.school span{font:700 1.05rem/1 var(--ui);color:var(--navy);white-space:nowrap}
+.hero{color:#fff;background:repeating-linear-gradient(0deg,rgba(255,255,255,.045) 0 1px,transparent 1px 34px),var(--ink)}
+.hero .in{padding-top:26px;padding-bottom:34px}
+.title{display:flex;justify-content:space-between;align-items:baseline;gap:.2rem 2rem;flex-wrap:wrap;margin-top:4px;padding-bottom:16px;border-bottom:4px solid var(--gold)}
+.title h1{font:700 clamp(2rem,4.3vw,3.3rem)/1.08 var(--book);letter-spacing:-.01em;text-wrap:balance}
+.title p{font:400 clamp(1.4rem,2.7vw,2.1rem)/1.1 var(--book);color:var(--gold);white-space:nowrap}
+.t{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.left{border-right:4px solid var(--gold);padding:10px 36px 6px 0;display:flex;flex-direction:column}
+.right{padding:22px 0 6px 36px;min-width:0}
+.entries{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.entries a{display:block;height:100%;padding:19px 0 18px;color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.17)}
+.entries b{display:block;font:700 1.22rem/1.3 var(--ui)}
+.entries span{font-size:.95rem;color:#c3d0df}
+.entries a:hover b{color:var(--gold)}
+.who{margin-top:auto;padding-top:16px;font-size:.9rem;color:#c3d0df}
+
+/* this week: a copy of the week's row below, made by the script; without it the dates to keep stay */
+.right h2{color:#fff;font-size:1.55rem}
+.right h3{font:600 .95rem/1.4 var(--ui);color:var(--gold);margin:2px 0 8px}
+.right h3 span{color:#c3d0df;font-weight:400;margin-left:.3rem}
+.right .lead{color:#dfe7f0}
+.right a{color:#fff;text-decoration-color:var(--gold);text-underline-offset:3px}
+.right a:hover{color:var(--gold)}
+.ses li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:0 14px;padding:9px 0}
+.ses time{display:block;white-space:nowrap;font-weight:600;color:var(--soft);font-variant-numeric:tabular-nums}
+.ses span{font-weight:600}
+.ses small{display:block;font:400 .9rem/1.45 var(--ui);color:var(--soft)}
+.ses .exam span{color:#a61b1b}
+.ses .off span{color:var(--soft);font-weight:400}
+.do li{display:flex;gap:12px;padding:6px 0;font-size:.975rem}
+.do .tag{flex:none;align-self:flex-start;width:5.6rem;text-align:center;font:700 .76rem/1.55rem var(--ui);border-radius:4px;background:#e6ecf4;color:var(--navy)}
+.do .due{background:var(--gold);color:var(--ink)}
+.right .ses li{border-bottom:1px solid rgba(255,255,255,.17)}
+.right .ses time{color:var(--gold)}
+.right .ses small,.right .ses .off span{color:#c3d0df}
+.right .ses .exam span{color:#fff}
+.right .do{margin-top:8px}
+.right .do .tag{background:rgba(255,255,255,.16);color:#fff}
+.right .do .due{background:var(--gold);color:var(--ink)}
+.dates{margin-top:16px;padding-top:12px;border-top:1px solid rgba(255,255,255,.3);font-size:.95rem}
+.dates b{color:var(--gold);font-weight:600}
+.dates li{display:grid;grid-template-columns:7.2rem minmax(0,1fr);gap:0 14px;padding:3px 0;color:#dfe7f0}
+.dates time{font-variant-numeric:tabular-nums}
+.dates .past{display:none}
+
+main>section{padding:52px 0 8px}
+.weeks{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.wk{display:grid;grid-template-columns:9.5rem minmax(0,1fr);gap:4px 24px;padding:16px 24px}
+.wk+.wk{border-top:1px solid var(--line)}
+.wk h3{font:700 1.1rem/1.35 var(--book);color:var(--navy);padding-top:9px}
+.wk h3 span{display:block;font:400 .925rem/1.4 var(--ui);color:var(--soft)}
+.wk>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:4px 30px}
+.wk .do{padding-top:3px}
+.wk.now{background:#fdf6e4;box-shadow:inset 6px 0 0 var(--gold)}
+
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
+.tile{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--text);text-decoration:none;transition:box-shadow .16s,border-color .16s}
+.tile:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13)}
+.tile img{width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line);background:#fff}
+.txt{display:block;padding:15px 18px 18px}
+.txt small{font:600 .875rem/1.4 var(--ui);color:var(--gold-ink)}
+.txt b{display:block;font:700 1.15rem/1.3 var(--ui);color:var(--navy);margin:1px 0 5px}
+.txt>span{display:block;font-size:.95rem;color:var(--soft)}
+.sub{font:700 1.25rem/1.3 var(--book);color:var(--navy);margin-top:36px}
+.sub+p{color:var(--soft);margin-top:4px;max-width:46rem}
+
+.syl{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:56px;padding-bottom:50px!important}
+.head{display:flex;justify-content:space-between;align-items:center;gap:14px 24px;flex-wrap:wrap}
+.btn{display:inline-block;background:var(--navy);color:#fff;font-weight:600;text-decoration:none;border-radius:7px;padding:11px 18px}
+.btn:hover{background:var(--blue)}
+.bar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin-top:22px}
+.bar li{border-top:12px solid var(--c);padding:10px 10px 0 2px;font-weight:600;line-height:1.35}
+.bar li b{display:block;font:700 1.35rem/1.3 var(--book);color:var(--navy)}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 34px;margin-top:34px}
+.facts li{border-top:3px solid var(--line);padding-top:12px}
+.facts .must{border-top-color:#c0392b}
+.facts h3{font:700 1.1rem/1.3 var(--book);color:var(--navy);margin-bottom:4px}
+
+.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:16px}
+.res li{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:0 16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.res a{font-weight:600}
+.res span{color:var(--soft);font-size:.95rem}
+
+footer{background:var(--ink);color:#c3d0df;margin-top:60px;font-size:.925rem}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 30px;padding-top:30px;padding-bottom:34px}
+footer b{color:#fff;font-size:1rem}
+footer a{color:#fff;text-underline-offset:3px}
+
+@media (max-width:960px){
+  .t{grid-template-columns:1fr}
+  .right{padding:18px 0 0;border-top:4px solid var(--gold)}
+  .left{border-right:0;padding:4px 0 18px}
+  .wk{grid-template-columns:1fr}
+  .wk h3{padding-top:0}
+  .wk h3 span{display:inline;margin-left:.4rem}
+  .wk>div{grid-template-columns:1fr}
+  .tiles,.facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .res{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .in{padding:0 18px}
+  .school img{width:196px}
+  .entries{column-gap:18px}
+  .entries a{padding:11px 0}
+  .entries b{font-size:1.05rem}
+  .entries span{display:none}
+  .tiles,.facts{grid-template-columns:1fr}
+  .wk{padding:16px 18px}
+  .ses li,.dates li,.res li{grid-template-columns:1fr}
+  .do li{display:block}
+  .do .tag{display:inline-block;margin:0 8px 2px 0}
+  .bar{grid-template-columns:1fr;gap:8px}
+  .bar li{border-top:0;border-left:12px solid var(--c);padding:2px 0 2px 12px}
+  .bar li b{display:inline;margin-right:8px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}}
+@media print{.hero,footer{background:#fff;color:#000}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to the content</a>
 <header>
-  <div class="wrap">
-    <p class="kicker">Augusta University · Hull College of Business · Spring 2027</p>
-    <h1>ACCT 4950 — Service Learning in Tax (VITA)</h1>
-    <p>Six lectures that take you from "what is a tax return" to ready for the IRS Basic certification — then a season of preparing real returns for real families, for free.</p>
-  </div>
+  <div class="school"><div class="in"><img src="images/front/hull-logo.png" width="923" height="170" alt="Augusta University, James M. Hull College of Business"><span>ACCT 4950</span></div></div>
+  <div class="hero"><div class="in">
+    <div class="title"><h1>Service Learning in Tax (VITA)</h1><p>Spring 2027</p></div>
+    <div class="t">
+      <nav class="left" aria-label="Course pages">
+        <ul class="entries">
+          <li><a href="#lectures"><b>Lecture Notes</b><span>Six lectures and three extra sessions</span></a></li>
+          <li><a href="#weeks"><b>Week by Week</b><span>What we do, and what is due</span></a></li>
+          <li><a href="https://augusta.simplesyllabus.com/en-US/doc/enu9qsdpv"><b>Syllabus</b><span>Grading, policies, and the schedule</span></a></li>
+          <li><a href="https://lms.augusta.edu/d2l/home/562500"><b>D2L</b><span>Exams, grades, and announcements</span></a></li>
+          <li><a href="https://www.linklearncertification.com/"><b>IRS Certification</b><span>The three tests on Link &amp; Learn</span></a></li>
+          <li><a href="https://vita.taxslayerpro.com/IRSTraining/en/Account/Access"><b>Practice Lab</b><span>TaxSlayer, the software of the site</span></a></li>
+        </ul>
+        <p class="who">Monday and Wednesday, 2:30–3:45 pm, Allgood Hall N234</p>
+      </nav>
+      <div class="right">
+        <div id="now" hidden><h2>This week</h2><div id="now-body"></div></div>
+        <div class="dates"><b>Dates to keep</b><ul><li data-day="2027-02-10"><time datetime="2027-02-10">Wed, Feb 10</time><span>Exam #1; IRS tests and Practice Lab due</span></li><li data-day="2027-03-24"><time datetime="2027-03-24">Wed, Mar 24</time><span>Last day to withdraw with a W</span></li><li data-day="2027-04-11"><time datetime="2027-04-11">Sun, Apr 11</time><span>Presentation file due on D2L, 11:59 PM</span></li><li data-day="2027-04-26"><time datetime="2027-04-26">Mon, Apr 26</time><span>Exam #2</span></li></ul></div>
+      </div>
+    </div>
+  </div></div>
 </header>
-<main>
-  <div class="glance">
-    <div class="g"><div class="l">Instructor</div><div class="v">Dr. Sang Hyun Park</div></div>
-    <div class="g"><div class="l">Meets</div><div class="v">Monday &amp; Wednesday, 2:30–3:45 p.m.</div></div>
-  </div>
-  <div class="note">Syllabus, course schedule, and site information will be posted here before the first class. The lecture decks below are complete; each opens as slides and can be switched to a scrollable document view with the <b>Document view</b> button (or the <kbd>D</kbd> key).</div>
+<main id="main">
+  <section id="lectures"><div class="in">
+    <h2>Lecture notes</h2>
+    <p>Each one opens as slides in your browser. Press <b>Document view</b> (or the D key) to read it as one page. D2L has all of them in one ZIP file.</p>
+    <ul class="tiles">
+<li><a class="tile" href="lectures/l01-how-vita-works.html"><img src="lectures/images/L01/fig-1-1-volunteer-helps-family.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 1</small><b>How VITA Works</b><span>What VITA is, how a tax return works, the six Volunteer Standards of Conduct, and the way from intake to quality review.</span></span></a></li>
+<li><a class="tile" href="lectures/l02-who-files-and-how.html"><img src="lectures/images/L02/fig-2-6-id-check.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 2</small><b>Who Files, and How</b><span>Who must file and who should file, identification numbers, the five filing statuses, and the standard deduction.</span></span></a></li>
+<li><a class="tile" href="lectures/l03-dependents-and-credits.html"><img src="lectures/images/L03/fig-3-3-three-generations.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 3</small><b>Dependents and the Credits They Unlock</b><span>Qualifying child and qualifying relative, tie-breakers, divorced parents, and the credits that follow a dependent.</span></span></a></li>
+<li><a class="tile" href="lectures/l04-income-documents.html"><img src="lectures/images/L04/fig-4-1-document-pile.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 4</small><b>Reading Income Documents</b><span>Form W-2 box by box, interest, dividends, unemployment, and retirement income on Form 1099-R.</span></span></a></li>
+<li><a class="tile" href="lectures/l05-income-to-taxable-income.html"><img src="lectures/images/L05/fig-5-1-retired-couple-letter.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 5</small><b>From Income to Taxable Income</b><span>Social Security, other income, adjustments, the deductions of 2026, and how the tax is figured.</span></span></a></li>
+<li><a class="tile" href="lectures/l06-credits-and-refund.html"><img src="lectures/images/L06/fig-6-4-direct-deposit-phone.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 6</small><b>Credits, Payments, and the Refund</b><span>Education credits, the earned income credit, payments, the refund, and one return from start to end.</span></span></a></li>
+    </ul>
+    <h3 class="sub">Extra sessions</h3>
+    <p>Advanced topics. We cover them in class only if time permits, and they are not on the exams.</p>
+    <ul class="tiles">
+<li><a class="tile" href="lectures/l07-working-for-yourself.html"><img src="lectures/images/L07/fig-7-1-gig-workers.webp" alt="" loading="lazy"><span class="txt"><small>Extra 1</small><b>Working for Yourself: Gig Work, Schedule C, Tips, and Overtime</b><span>Gig work, Schedule C, self-employment tax, tips, and overtime.</span></span></a></li>
+<li><a class="tile" href="lectures/l08-health-coverage-and-family-costs.html"><img src="lectures/images/L08/fig-8-1-family-kitchen-table.webp" alt="" loading="lazy"><span class="txt"><small>Extra 2</small><b>Health Coverage and Family Costs: Marketplace Insurance, HSAs, and Child Care</b><span>Marketplace insurance, health savings accounts, and child care.</span></span></a></li>
+<li><a class="tile" href="lectures/l09-retirement-investments-itemizing.html"><img src="lectures/images/L09/fig-9-2-phone-investing.webp" alt="" loading="lazy"><span class="txt"><small>Extra 3</small><b>Retirement Payouts, Investments, Car Loans, and Itemizing</b><span>Early retirement payouts, sales of investments, car loan interest, and itemized deductions.</span></span></a></li>
+    </ul>
+  </div></section>
 
-  <h2>Lectures</h2>
-  <ol class="lectures">
-    <li><span class="n">1</span><a href="lectures/l01-how-vita-works.html">How VITA Works</a>
-      <p>What VITA is, how a tax return works, the six Volunteer Standards of Conduct, and the intake → interview → quality review process.</p></li>
-    <li><span class="n">2</span><a href="lectures/l02-who-files-and-how.html">Who Files, and How</a>
-      <p>Must file vs should file, identification numbers, the five filing statuses, the standard deduction, and "can anyone claim you?"</p></li>
-    <li><span class="n">3</span><a href="lectures/l03-dependents-and-credits.html">Dependents and the Credits They Unlock</a>
-      <p>Qualifying child and qualifying relative tests, tie-breakers, divorced parents, and the child tax credit family.</p></li>
-    <li><span class="n">4</span><a href="lectures/l04-income-documents.html">Reading Income Documents</a>
-      <p>Form W-2 box by box, 1099-INT, 1099-DIV and qualified dividends, 1099-G unemployment, and 1099-R retirement income.</p></li>
-    <li><span class="n">5</span><a href="lectures/l05-income-to-taxable-income.html">From Income to Taxable Income</a>
-      <p>Taxable Social Security, other income, adjustments, the standard deduction and the new 2026 deductions, and how tax is computed.</p></li>
-    <li><span class="n">6</span><a href="lectures/l06-credits-and-refund.html">Credits, Payments, and the Refund</a>
-      <p>Education credits, the earned income credit, payments, refund and balance-due options, and one return worked end to end.</p></li>
-  </ol>
+  <section id="weeks"><div class="in">
+    <h2>Week by week</h2>
+    <p>“Required” items come from the syllabus. “Suggested” items tell you a good time to do something.</p>
+    <ol class="weeks" data-first="2027-01-13" data-last="2027-04-28">
+<li class="wk" id="week-1" data-start="2027-01-11" data-end="2027-01-17"><h3>Week 1 <span>Jan 11 – 17</span></h3><div><ul class="ses"><li class="plain"><div><time>Wed, Jan 13</time></div><span>Welcome to VITA: Course Introduction with United Way</span></li></ul><ul class="do"><li><b class="tag try">Suggested</b><span>Read the <a href="https://augusta.simplesyllabus.com/en-US/doc/enu9qsdpv">syllabus</a>.</span></li><li><b class="tag try">Suggested</b><span>Make your account on the <a href="https://www.linklearncertification.com/">IRS certification site</a> and look at the first lessons.</span></li><li><b class="tag try">Suggested</b><span>Plan your 3 hours of Practice Lab at United Way. The times are announced after the first class.</span></li></ul></div></li>
+<li class="wk" id="week-2" data-start="2027-01-18" data-end="2027-01-24"><h3>Week 2 <span>Jan 18 – 24</span></h3><div><ul class="ses"><li class="off"><div><time>Mon, Jan 18</time></div><span>Martin Luther King Jr. Day Observance</span></li><li class="plain"><div><time>Wed, Jan 20</time></div><span><a href="lectures/l01-how-vita-works.html">Lecture 1: How VITA Works</a></span></li></ul><ul class="do"><li><b class="tag try">Suggested</b><span>Answer the practice questions of Lecture 1 on your own.</span></li><li><b class="tag try">Suggested</b><span>Take the two short <a href="https://www.linklearncertification.com/">IRS tests</a>: Volunteer Standards of Conduct, and Intake/Interview &amp; Quality Review.</span></li><li><b class="tag try">Suggested</b><span>Take the quiz “Install Lockdown Browser” on <a href="https://lms.augusta.edu/d2l/home/562500">D2L</a>, on the laptop you will bring to the exams.</span></li></ul></div></li>
+<li class="wk" id="week-3" data-start="2027-01-25" data-end="2027-01-31"><h3>Week 3 <span>Jan 25 – 31</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Jan 25</time></div><span><a href="lectures/l02-who-files-and-how.html">Lecture 2: Who Files, and How</a></span></li><li class="plain"><div><time>Wed, Jan 27</time></div><span><a href="lectures/l03-dependents-and-credits.html">Lecture 3: Dependents and the Credits They Unlock</a></span></li></ul><ul class="do"><li><b class="tag try">Suggested</b><span>Answer the practice questions of Lectures 2 and 3.</span></li><li><b class="tag try">Suggested</b><span>Do your Practice Lab hours at United Way, if a session fits your week.</span></li></ul></div></li>
+<li class="wk" id="week-4" data-start="2027-02-01" data-end="2027-02-07"><h3>Week 4 <span>Feb 1 – 7</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Feb 1</time></div><span><a href="lectures/l04-income-documents.html">Lecture 4: Reading Income Documents</a></span></li><li class="plain"><div><time>Wed, Feb 3</time></div><span><a href="lectures/l05-income-to-taxable-income.html">Lecture 5: From Income to Taxable Income</a></span></li></ul><ul class="do"><li><b class="tag try">Suggested</b><span>Answer the practice questions of Lectures 4 and 5.</span></li><li><b class="tag try">Suggested</b><span>Take the <a href="https://www.linklearncertification.com/">IRS Basic test</a>. It is open book, and you have two attempts, so leave time for the second one.</span></li></ul></div></li>
+<li class="wk" id="week-5" data-start="2027-02-08" data-end="2027-02-14"><h3>Week 5 <span>Feb 8 – 14</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Feb 8</time></div><span><a href="lectures/l06-credits-and-refund.html">Lecture 6: Credits, Payments, and the Refund</a></span></li><li class="exam"><div><time>Wed, Feb 10</time></div><span>Exam #1 (Lectures 1–6), in class<small>On D2L with LockDown Browser: bring your laptop</small></span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>By Wed, Feb 10: pass the Standards of Conduct and the Intake/Interview &amp; Quality Review tests. You need both to stay in the course.</span></li><li><b class="tag due">Required</b><span>By Wed, Feb 10: pass the Basic test to earn its 20 points.</span></li><li><b class="tag due">Required</b><span>By Wed, Feb 10: finish the 3 hours of Practice Lab.</span></li><li><b class="tag due">Required</b><span>When you have passed the tests that your role needs, sign Form 13615, and email it with your certificates to the United Way site coordinator.</span></li><li><b class="tag try">Suggested</b><span>Before the exam, go over the practice questions of Lectures 1–6.</span></li></ul></div></li>
+<li class="wk" id="week-6" data-start="2027-02-15" data-end="2027-02-21"><h3>Week 6 <span>Feb 15 – 21</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Feb 15</time><time>Wed, Feb 17</time></div><span>United Way VITA Practicum (On-site Service-Learning)</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Set your volunteer schedule with the site coordinator, if you have not done it yet.</span></li><li><b class="tag due">Required</b><span>Serve the hours you scheduled with the site coordinator for this week.</span></li></ul></div></li>
+<li class="wk" id="week-7" data-start="2027-02-22" data-end="2027-02-28"><h3>Week 7 <span>Feb 22 – 28</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Feb 22</time><time>Wed, Feb 24</time></div><span>United Way VITA Practicum (On-site Service-Learning)</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Serve the hours you scheduled with the site coordinator for this week.</span></li><li><b class="tag try">Suggested</b><span>Note one case for your presentation. Leave out names, addresses, and numbers of taxpayers.</span></li></ul></div></li>
+<li class="wk" id="week-8" data-start="2027-03-01" data-end="2027-03-07"><h3>Week 8 <span>Mar 1 – 7</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Mar 1</time><time>Wed, Mar 3</time></div><span>United Way VITA Practicum (On-site Service-Learning)</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Serve the hours you scheduled with the site coordinator for this week.</span></li></ul></div></li>
+<li class="wk" id="week-9" data-start="2027-03-08" data-end="2027-03-14"><h3>Week 9 <span>Mar 8 – 14</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Mar 8</time><time>Wed, Mar 10</time></div><span>United Way VITA Practicum (On-site Service-Learning)</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Serve the hours you scheduled with the site coordinator for this week.</span></li><li><b class="tag try">Suggested</b><span>Count your hours: the goal is 21 with the Practice Lab.</span></li></ul></div></li>
+<li class="wk" id="week-10" data-start="2027-03-15" data-end="2027-03-21"><h3>Week 10 <span>Mar 15 – 21</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Mar 15</time><time>Wed, Mar 17</time></div><span>United Way VITA Practicum (On-site Service-Learning)</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Serve the hours you scheduled with the site coordinator for this week.</span></li></ul></div></li>
+<li class="wk" id="week-11" data-start="2027-03-22" data-end="2027-03-28"><h3>Week 11 <span>Mar 22 – 28</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Mar 22</time><time>Wed, Mar 24</time></div><span>United Way VITA Practicum (On-site Service-Learning)</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Serve the hours you scheduled with the site coordinator for this week.</span></li><li><b class="tag date">Date</b><span>Wed, Mar 24: last day to withdraw with a W.</span></li></ul></div></li>
+<li class="wk" id="week-12" data-start="2027-03-29" data-end="2027-04-04"><h3>Week 12 <span>Mar 29 – Apr 4</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Mar 29</time><time>Wed, Mar 31</time></div><span>United Way VITA Practicum (On-site Service-Learning)</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Serve the hours you scheduled with the site coordinator for this week.</span></li><li><b class="tag try">Suggested</b><span>Check that your 21 hours are complete: this is the last week of the practicum.</span></li><li><b class="tag try">Suggested</b><span>Start the slides of your presentation.</span></li></ul></div></li>
+<li class="wk" id="week-13" data-start="2027-04-05" data-end="2027-04-11"><h3>Week 13 <span>Apr 5 – 11</span></h3><div><ul class="ses"><li class="off"><div><time>Mon, Apr 5</time><time>Wed, Apr 7</time></div><span>Spring Break</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>By Sun, Apr 11, 11:59 PM: upload your presentation file to <a href="https://lms.augusta.edu/d2l/home/562500">D2L</a> (Assessments → Assignments → Final Presentation).</span></li></ul></div></li>
+<li class="wk" id="week-14" data-start="2027-04-12" data-end="2027-04-18"><h3>Week 14 <span>Apr 12 – 18</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Apr 12</time></div><span>Student Presentations: VITA Service Reflection &amp; Case Debriefs</span></li><li class="plain"><div><time>Wed, Apr 14</time></div><span>Student Presentations: VITA Service Reflection &amp; Case Debriefs</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Give your presentation on your day, and fill in the peer evaluation for your classmates.</span></li></ul></div></li>
+<li class="wk" id="week-15" data-start="2027-04-19" data-end="2027-04-25"><h3>Week 15 <span>Apr 19 – 25</span></h3><div><ul class="ses"><li class="plain"><div><time>Mon, Apr 19</time><time>Wed, Apr 21</time></div><span>Student Presentations: VITA Service Reflection &amp; Case Debriefs</span></li></ul><ul class="do"><li><b class="tag due">Required</b><span>Give your presentation on your day, and fill in the peer evaluation for your classmates.</span></li><li><b class="tag try">Suggested</b><span>Go over the practice questions of Lectures 1–6 again for Exam #2.</span></li></ul></div></li>
+<li class="wk" id="week-16" data-start="2027-04-26" data-end="2027-05-02"><h3>Week 16 <span>Apr 26 – May 2</span></h3><div><ul class="ses"><li class="exam"><div><time>Mon, Apr 26</time></div><span>Exam #2 (Lectures 1–6), in class<small>On D2L with LockDown Browser: bring your laptop</small></span></li><li class="plain"><div><time>Wed, Apr 28</time></div><span>VITA Celebration and Recognition with United Way</span></li></ul></div></li>
+    </ol>
+  </div></section>
 
-  <h2>IRS resources you will use every week</h2>
-  <ul class="res">
-    <li><a href="https://www.irs.gov/pub/irs-pdf/p4012.pdf">Publication 4012, Volunteer Resource Guide (PDF)</a> — the tabbed reference used at the site</li>
-    <li><a href="https://www.irs.gov/pub/irs-pdf/p4491.pdf">Publication 4491, VITA/TCE Training Guide (PDF)</a> — the textbook</li>
-    <li><a href="https://www.irs.gov/pub/irs-pdf/f6744.pdf">Form 6744, VITA/TCE Volunteer Assistor's Test/Retest (PDF)</a> — the certification questions</li>
-    <li><a href="https://apps.irs.gov/app/vita/">Link &amp; Learn Taxes</a> — IRS e-learning and the certification tests</li>
-    <li><a href="https://vita.taxslayerpro.com/IRSTraining/en/Account/Access">TaxSlayer Practice Lab</a> — the tax software used at the site</li>
-  </ul>
+  <section class="syl" id="syllabus"><div class="in">
+    <div class="head"><h2>The syllabus in one minute</h2><a class="btn" href="https://augusta.simplesyllabus.com/en-US/doc/enu9qsdpv">Open the full syllabus</a></div>
+    <ul class="bar">
+      <li style="--c:#1a3a5c"><b>20</b> IRS Basic Certification</li>
+      <li style="--c:#2b579a"><b>20</b> Exam #1</li>
+      <li style="--c:#5f8f86"><b>20</b> Exam #2</li>
+      <li style="--c:#d9ac4c"><b>20</b> VITA Site Service</li>
+      <li style="--c:#8a6fa8"><b>20</b> Final Presentation</li>
+    </ul>
+    <ul class="facts">
+      <li class="must"><h3>IRS certification</h3><p>By Wednesday, February 10, 2027, pass two tests to stay in the course: Standards of Conduct, and Intake/Interview &amp; Quality Review. Pass the Basic test by the same day to earn its 20 points.</p></li>
+      <li><h3>Practice Lab</h3><p>3 hours of TaxSlayer practice at United Way, also by Wednesday, February 10, 2027. If you cannot attend any session, the syllabus says what to do instead. The access password is announced on D2L.</p></li>
+      <li><h3>Site service</h3><p>21 hours in total: the 3 lab hours and 18 hours of VITA service, with at least two visits on site.</p></li>
+      <li><h3>Exams</h3><p>25 multiple-choice questions each, on Lectures 1–6: Wednesday, February 10, 2027, and Monday, April 26, 2027.</p></li>
+      <li><h3>Taking the exams</h3><p>In our classroom, on D2L, with LockDown Browser and no webcam. Bring your laptop. Before Exam #1, take the quiz “Install Lockdown Browser” on D2L.</p></li>
+      <li><h3>Final presentation</h3><p>18–20 minutes with slides on your VITA service, without any personal information of a taxpayer. Upload the file to D2L by Sunday, April 11, 2027, 11:59 PM, whatever your presentation day is.</p></li>
+    </ul>
+  </div></section>
+
+  <section id="irs"><div class="in">
+    <h2>IRS resources</h2>
+    <ul class="res">
+<li><a href="https://www.irs.gov/pub/irs-pdf/p4012.pdf">Publication 4012</a><span>The volunteer&#x27;s reference at the site, with tabs. PDF</span></li>
+<li><a href="https://www.irs.gov/pub/irs-pdf/p4491.pdf">Publication 4491</a><span>The IRS training guide. PDF</span></li>
+<li><a href="https://www.irs.gov/pub/irs-pdf/f6744.pdf">Form 6744</a><span>The test booklet for the IRS certification. PDF</span></li>
+<li><a href="https://www.irs.gov/pub/irs-pdf/f13614c.pdf">Form 13614-C</a><span>The intake sheet of every VITA taxpayer. PDF</span></li>
+<li><a href="https://www.irs.gov/pub/irs-pdf/p5101.pdf">Publication 5101</a><span>Intake, interview, and quality review training. PDF</span></li>
+<li><a href="https://www.irs.gov/pub/irs-pdf/p4961.pdf">Publication 4961</a><span>Volunteer Standards of Conduct training. PDF</span></li>
+<li><a href="https://apps.irs.gov/app/vita/">Link &amp; Learn Taxes</a><span>The IRS online lessons.</span></li>
+<li><a href="https://www.linklearncertification.com/">IRS certification tests</a><span>The three tests and Form 13615.</span></li>
+    </ul>
+  </div></section>
 </main>
-<footer>Course materials by Dr. Sang Hyun Park, Hull College of Business. Tax year 2026 figures; updated when the IRS publishes the 2026-returns training materials.</footer>
+<footer><div class="in">
+  <p><b>Sang Hyun (Sam) Park, Ph.D., EA</b><br>Professor of Accounting, Knox School of Accountancy</p>
+  <p>Allgood Hall, E144<br>(706) 729-2172<br><a href="mailto:sapark@augusta.edu">sapark@augusta.edu</a></p>
+  <p><a href="https://augusta.simplesyllabus.com/en-US/doc/enu9qsdpv">Syllabus</a><br><a href="https://lms.augusta.edu/d2l/home/562500">D2L</a></p>
+</div></footer>
+<script>
+/* Copies the row of today's week (in Augusta) into the hero and marks it in the list; asks again every minute and when the tab comes back. */
+(function () {
+  var list = document.querySelector(".weeks"), now = document.getElementById("now"), body = document.getElementById("now-body"), shown = null, put = null;
+  if (!list || !window.Intl || !Intl.DateTimeFormat.prototype.formatToParts) return;
+  function today() {
+    var o = {};
+    new Intl.DateTimeFormat("en-US", {timeZone: "America/New_York", year: "numeric", month: "2-digit", day: "2-digit"})
+      .formatToParts(new Date()).forEach(function (p) { o[p.type] = p.value; });
+    return o.year + "-" + o.month + "-" + o.day;
+  }
+  function tick() {
+    var t = today(), rows = [].slice.call(list.children), row = null, title = "This week", text;
+    if (t === shown) return;
+    shown = t;
+    rows.forEach(function (r) {
+      var here = r.getAttribute("data-start") <= t && t <= r.getAttribute("data-end");
+      r.classList.toggle("now", here);
+      if (here) r.setAttribute("aria-current", "date"); else r.removeAttribute("aria-current");
+      if (here) row = r;
+    });
+    [].forEach.call(document.querySelectorAll(".dates li"), function (d) { d.classList.toggle("past", d.getAttribute("data-day") < t); });
+    document.querySelector(".dates").hidden = !document.querySelector(".dates li:not(.past)");
+    if (t < list.getAttribute("data-first")) { row = rows[0]; title = "Classes start on Wednesday, January 13, 2027"; }
+    if (t > list.getAttribute("data-last")) { row = null; title = "Classes have ended"; }
+    now.querySelector("h2").textContent = title;
+    text = row ? row.innerHTML : '<p class="lead">The lecture notes stay open.</p>';
+    if (text !== put) body.innerHTML = put = text;
+    now.hidden = false;
+  }
+  tick();
+  setInterval(tick, 60000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) tick(); });
+})();
+</script>
 </body>
 </html>
