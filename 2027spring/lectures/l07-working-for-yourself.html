@@ -115,9 +115,9 @@
     <p class="sub">Ask them in order; one "no" ends it</p>
     <div class="cols w64">
       <ul class="tree">
-        <li class="frag"><span class="q">Tipped job</span> — Is the job a tipped occupation, with a TTOC? A code of all zeros means it is not. <span class="ans next">yes → next</span></li>
+        <li class="frag"><span class="q">Listed job</span> — Were the tips earned in an occupation on the IRS list? On a W-2 or 1099 the TTOC shows it (all zeros alone means not listed); for Form 4137 tips, check the job itself. <span class="ans next">yes → next</span></li>
         <li class="frag"><span class="q">On a statement</span> — Are the qualified tips shown on a W-2, a 1099, or Form 4137? <span class="ans next">yes → next</span></li>
-        <li class="frag"><span class="q">Valid SSN</span> — Is a valid Social Security number on the return? An ITIN is not enough. <span class="ans next">yes → next</span></li>
+        <li class="frag"><span class="q">Valid SSN</span> — Does the person who received the tips have a valid Social Security number? An ITIN is not enough. <span class="ans next">yes → next</span></li>
         <li class="frag"><span class="q">If married</span> — Is the couple filing a joint return? A person "considered unmarried" (Lecture 2) counts as unmarried. <span class="ans go">yes → tips deduction</span></li>
       </ul>
       <div>
@@ -206,11 +206,11 @@
     <p class="sub">In "time-and-a-half," only the half qualifies</p>
     <div class="cols">
       <div>
-        <p><span class="term">Qualified overtime</span>: the part of overtime pay above the worker's regular rate, in a job covered by the federal Fair Labor Standards Act (FLSA).</p>
+        <p><span class="term">Qualified overtime</span>: only the premium the federal Fair Labor Standards Act (FLSA) requires above the worker's regular rate (the half of time-and-a-half), for a worker the FLSA covers and does not exempt. Pay above time-and-a-half does not count.</p>
         <ul class="tight">
-          <li>Use the amount the employer reports: W-2 <b>code TT</b>, or the overtime box on a 1099-NEC or 1099-MISC. Do not figure it yourself.</li>
+          <li>Use the amount the employer reports: W-2 <b>code TT</b>, or the overtime box on a 1099-NEC or 1099-MISC. Do not figure it yourself. A Form 1099-MISC with an amount in box 14 goes to the site coordinator.</li>
           <li>Up to $12,500 ($25,000 joint); reduced above MAGI $150,000 ($300,000 joint).</li>
-          <li>Valid SSN on the return; a joint return if married.</li>
+          <li>The person who received the overtime has a valid SSN; a joint return if married.</li>
         </ul>
       </div>
       <div>
@@ -364,9 +364,10 @@
   <section class="slide">
     <p class="kicker">Part 2 · Who is self-employed</p>
     <h2>A business, a hobby, or not involved?</h2>
-    <p class="sub">Two questions decide whether a Schedule C belongs on this return</p>
+    <p class="sub">Three questions decide whether a Schedule C belongs on this return</p>
     <ul class="tree">
-      <li><span class="q">Profit</span> — Is the main purpose to earn income or a profit, and does the person do it with continuity and regularity? A <b>hobby</b>, something done for pleasure in leisure time, is not a business. <span class="ans next">yes → next</span> <span class="ans stop">no → out of scope</span></li>
+      <li><span class="q">Profit</span> — Is the main purpose to earn income or a profit? A <b>hobby</b>, something done for pleasure in leisure time, is not a business. <span class="ans next">yes → next</span> <span class="ans stop">no → out of scope</span></li>
+      <li><span class="q">Regularity</span> — Is it done with continuity and regularity? Paid work done once, with no plan to repeat it, outside a job and any ongoing business, is not a business. <span class="ans next">yes → next</span> <span class="ans go">no → other income on Schedule 1, not Schedule C</span></li>
       <li><span class="q">Involvement</span> — Does the person <span class="term">materially participate</span>: run the business and do the work? Most VITA clients do. <span class="ans go">yes → Schedule C</span> <span class="ans stop">no, or unsure → out of scope</span></li>
     </ul>
     <div class="box warn"><span class="lbl">Watch out</span>Income from a hobby is out of scope at every certification level: stop, explain kindly, and refer the client to a professional tax preparer.</div>
@@ -400,10 +401,10 @@
       <caption>Where the income goes, and whether SE tax applies</caption>
       <thead><tr><th scope="col">Situation</th><th scope="col">Where it goes</th><th scope="col">SE tax?</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Statutory employee (W-2 box 13 checked), such as a full-time life insurance agent</th><td>Its own Schedule C, never mixed with other business income</td><td>No: the employer already withheld</td></tr>
+        <tr><th scope="row">Statutory employee (the "Statutory employee" box in W-2 box 13 is checked), such as a full-time life insurance agent</th><td>The W-2 entered as usual; the income entered again as statutory income on its own Schedule C, never mixed with other business income</td><td>No: the employer already withheld</td></tr>
         <tr><th scope="row">Notary public fees</th><td>Schedule C, marked as exempt notary income</td><td>No</td></tr>
-        <tr><th scope="row">Spouses who own a business 50/50 and file jointly</th><td>One Schedule C marked "qualified joint venture"; TaxSlayer splits it</td><td>Yes, each on their share</td></tr>
-        <tr><th scope="row">A 1099-NEC, but the person is not in business (a one-time job)</th><td>Other income on Schedule 1, not Schedule C</td><td>No</td></tr>
+        <tr><th scope="row">Spouses who own a business 50/50, both run it, file jointly, and choose qualified joint venture treatment</th><td>One Schedule C marked "qualified joint venture"; TaxSlayer splits it</td><td>Yes, each on their share</td></tr>
+        <tr><th scope="row">A 1099-NEC for one-time work, not as an employee and not part of an ongoing business</th><td>Other income on Schedule 1, not Schedule C</td><td>No</td></tr>
       </tbody>
     </table>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, D-29 (notary), D-31 (not self-employed), D-38 (joint venture), D-39 (statutory employee); H-4.</div>
@@ -485,18 +486,19 @@
         <li>Total expenses over $50,000</li>
         <li>Employees, or contract labor</li>
         <li>Paying someone enough that Forms 1099 must be filed</li>
-        <li>Depreciation, or Form 4562 (the de minimis election, up to $2,500 per item or invoice, is fine)</li>
+        <li>An asset bought for more than $2,500; depreciation or Form 4562 (the de minimis election, up to $2,500 per item or invoice, is fine when its conditions are met)</li>
         <li>Business use of the home</li>
       </ul>
       <ul class="tight">
         <li>Actual car expenses: only the standard mileage rate is in scope</li>
         <li>A vehicle leased 30 days or more, unless the mileage rate is used</li>
+        <li>A deduction for the owner's own SEP, SIMPLE, or qualified retirement plan</li>
         <li>Casualty losses, amortization, depletion</li>
         <li>Lines VITA never uses: contract labor, depletion, depreciation, employee benefits, mortgage interest, pension and profit sharing, wages</li>
       </ul>
     </div>
     <div class="box warn"><span class="lbl">Common error</span>Leaving an out-of-scope expense off to keep the return in scope. Every allowable expense must be reported, so the whole return is out of scope.</div>
-    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, D-36 (Schedule C menu), D-42 (expenses out of scope), D-43 (car).</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, D-36 (Schedule C menu), D-42 (expenses out of scope), D-43 (car), E-3 (the owner's retirement plan deduction).</div>
   </section>
 
   <section class="slide">
@@ -572,7 +574,7 @@
     <p><span class="term">Gross receipts</span>: everything the business took in during the year, before any expenses.</p>
     <ul>
       <li><b>Form 1099-NEC</b>, box 1: pay from a business for work as a non-employee.</li>
-      <li><b>Form 1099-K</b>: payments through payment apps and card processors.</li>
+      <li><b>Form 1099-K</b>: card payments, and goods-and-services payments through a payment network, such as a payment app.</li>
       <li><b>Form 1099-MISC</b>: only when the payment is for the person's own business work.</li>
       <li><b>Cash, checks, and app payments with no form at all.</b> These must be reported too.</li>
       <li><b>Tips</b> that customers gave a self-employed worker.</li>
@@ -600,9 +602,9 @@
           <li>A business sends it to a person it paid for work who is not its employee (an independent contractor).</li>
           <li>The income is taxable <b>even with no form</b>: cash jobs count too.</li>
           <li>A worker who believes they were really an employee can contact the IRS for help.</li>
-          <li>In TaxSlayer, add one 1099-NEC screen per form and link each to the right Schedule C; an unlinked form causes an e-file error. A 1099-NEC that is not self-employment is entered as Other Income instead (D-32).</li>
+          <li>In TaxSlayer, add one 1099-NEC screen per form and link each to the right Schedule C; an unlinked form causes an e-file error. A 1099-NEC for one-time work outside a job or business is entered as Other Income instead (D-32).</li>
         </ul>
-        <div class="box new"><span class="lbl">Changed for 2026</span>For payments made after 2025, a payer must send Form 1099-NEC when it paid a person $2,000 or more (the threshold used to be lower).</div>
+        <div class="box new"><span class="lbl">Changed for 2026</span>For payments made after 2025, a payer generally must send Form 1099-NEC when it paid a person $2,000 or more (it used to be lower), or at any amount with backup withholding. Card and payment-network payments follow the Form 1099-K rules.</div>
       </div>
     </div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, D-30–D-32 (Form 1099-NEC); Pub 4491, lesson on business income.</div>
@@ -613,7 +615,7 @@
     <h2>Form 1099-K <span class="part">1 of 2</span></h2>
     <p class="sub">For a business: count the gross amount, then deduct the fees</p>
     <ul>
-      <li>Sent by payment apps and card processors. Card payments are always reported; payment-app payments only above the threshold ($20,000 and more than 200 transactions).</li>
+      <li>Sent by card processors and payment networks, such as a payment app. Card payments are reported at any amount; a third-party settlement organization must report goods-and-services payments above the threshold ($20,000 and more than 200 transactions), and some send the form for less. A direct bank transfer alone is not reported on Form 1099-K, but business income paid that way still counts in gross receipts.</li>
       <li><b>Box 1a is the gross amount</b>: before the app's fees and refunds, and it may include sales tax, which is not a receipt. Use it together with all other income to find gross receipts.</li>
       <li>The fees the app kept are a business <b>expense</b>.</li>
       <li>Box 1c tips are already inside box 1a. Do not add them twice.</li>
@@ -630,9 +632,9 @@
       <caption>A 1099-K that does not belong on Schedule C</caption>
       <thead><tr><th scope="col">Situation</th><th scope="col">What to do</th></tr></thead>
       <tbody>
-        <tr><th scope="row">A personal item sold for less than it cost (an old couch)</th><td>Not income. Enter the amount on the line at the top of Schedule 1; it nets to zero. No Schedule C.</td></tr>
+        <tr><th scope="row">A personal item sold for less than its basis, what was paid plus the selling and payment fees (an old couch)</th><td>Not income. Enter the amount on the line at the top of Schedule 1; it nets to zero. No Schedule C.</td></tr>
         <tr><th scope="row">A form sent in error (a friend paid back a concert ticket)</th><td>Ask for a corrected form; if that fails, use the same line at the top of Schedule 1.</td></tr>
-        <tr><th scope="row">A personal item sold for more than it cost</th><td>A taxable gain on Form 8949: out of scope.</td></tr>
+        <tr><th scope="row">A personal item sold for more than its basis</th><td>A taxable gain on Form 8949: out of scope.</td></tr>
         <tr><th scope="row">A form that belongs to someone else</th><td>The client contacts the company that issued it for a correction.</td></tr>
       </tbody>
     </table>
@@ -647,14 +649,14 @@
     <div class="cols w64">
       <ul>
         <li>Tips a self-employed stylist, manicurist or delivery driver receives are <b>gross receipts</b> on Schedule C.</li>
-        <li>If a 1099 shows them as qualified tips with a TTOC, the worker may <b>also</b> deduct them on Schedule 1-A Part II.</li>
+        <li>If a 1099 shows them as cash tips with a listed TTOC, the worker may <b>also</b> deduct them on Schedule 1-A Part II, up to the business's net income (net profit minus the half of SE tax and other deductions of the business).</li>
         <li>Tips taken back out by the tips deduction are <b>not</b> part of QBI, so the QBI deduction (Part 3) is figured without them.</li>
       </ul>
       <dl class="kv">
         <dt>Example</dt><dd>A self-employed stylist, single, valid SSN</dd>
         <dt>Gross receipts</dt><dd>&#36;30,000, including &#36;3,800 of tips on a 1099-K with a TTOC</dd>
         <dt>Schedule C</dt><dd>All &#36;30,000 is income</dd>
-        <dt>Schedule 1-A</dt><dd>&#36;3,800 tips deduction</dd>
+        <dt>Schedule 1-A</dt><dd>&#36;3,800 tips deduction (her net income, after the half of SE tax, is more than that)</dd>
         <dt>QBI</dt><dd>Figured without the &#36;3,800</dd>
       </dl>
     </div>
@@ -966,11 +968,11 @@
   <section class="slide">
     <p class="kicker">Part 3 · QBI deduction</p>
     <h2>The QBI deduction <span class="part">1 of 2</span></h2>
-    <p class="sub">A deduction of up to 20% for owners of small businesses</p>
-    <p><span class="term">Qualified business income (QBI)</span>: the business's net profit, minus the deductible half of SE tax (and minus the self-employed health insurance deduction and certain retirement contributions, if any).</p>
+    <p class="sub">Generally 20% of QBI, limited by taxable income, with a new minimum</p>
+    <p><span class="term">Qualified business income (QBI)</span>: the business's net profit, minus the deductible half of SE tax (and minus the self-employed health insurance deduction, if any).</p>
     <ul>
       <li>Tips taken back out with the tips deduction are not QBI.</li>
-      <li>The deduction is up to 20% of QBI. Form 8995 → Form 1040 <b>line 13b</b>.</li>
+      <li>The deduction is generally 20% of QBI, limited by taxable income, with a 2026 minimum for an active business that qualifies (next slide). Form 8995 → Form 1040 <b>line 13b</b>.</li>
       <li>Like Schedule 1-A, it comes after AGI: it lowers taxable income, not AGI. People who take the standard deduction get it too.</li>
       <li>It does not change Schedule C or Schedule SE.</li>
       <li>QBI from a Schedule C needs Advanced certification. (Basic covers only line 6 of Form 8995.)</li>
@@ -983,7 +985,7 @@
     <h2>The QBI deduction <span class="part">2 of 2</span></h2>
     <p class="sub">The limits, and the new minimum</p>
     <ul>
-      <li>The deduction is the <b>smaller</b> of 20% of QBI, or 20% of taxable income before the QBI deduction (less net capital gain and qualified dividends). It never pushes taxable income below zero.</li>
+      <li>For a Schedule C with no qualified REIT dividends or other QBI, the deduction is the <b>smaller</b> of 20% of QBI, or 20% of taxable income before the QBI deduction (less net capital gain and qualified dividends). It never pushes taxable income below zero.</li>
       <li>Out of scope: taxable income before the QBI deduction over $201,750 ($403,500 joint; see F-19 for married filing separately), Form 8995-A, and QBI from sources other than Schedule C and REIT dividends.</li>
     </ul>
     <div class="box new"><span class="lbl">New for 2026</span>A taxpayer with at least $1,000 of QBI from businesses they materially participated in gets a QBI deduction of at least $400.</div>
@@ -1240,8 +1242,8 @@
         <li>No stop sign: no loss, no inventory, expenses no more than $50,000</li>
       </ul>
       <ul class="tight">
-        <li>SE tax and the half-SE adjustment are on the return</li>
-        <li>The QBI deduction is on line 13b</li>
+        <li>SE tax and the half-SE adjustment, when net earnings subject to SE tax are $400 or more</li>
+        <li>The QBI deduction on line 13b, including why it is zero when it is</li>
         <li>Tips and overtime on Schedule 1-A, from the right codes</li>
         <li>Due diligence answers are written down</li>
         <li>The client heard the estimated-tax advice</li>
@@ -1255,7 +1257,7 @@
     <h2>Practice — paying ahead</h2>
     <p class="sub">Answer first, then open the answer</p>
     <div class="qbox" data-min="2">
-      <p><span class="qn">Practice 22</span>Keon finishes his return and owes &#36;1,240, mostly SE tax from weekend lawn jobs. He expects the same next year and also has a W-2 job. What can he do to avoid a balance due next year?</p>
+      <p><span class="qn">Practice 22</span>Keon finishes his return and owes &#36;1,240, mostly SE tax from weekend lawn jobs. He expects the same next year and also has a W-2 job. Which answer lists the ways he can avoid a balance due next year?</p>
       <ul class="choices">
         <li><b>A.</b> Nothing; balances due cannot be avoided</li>
         <li><b>B.</b> File Form 2210 now</li>
@@ -1265,7 +1267,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>D.</b> Nothing is withheld from self-employment, so he can pay during the year either way. Form 2210 is out of scope.</p>
+        <p><b>D.</b> Self-employment income usually has no withholding (check box 4 of each Form 1099 for backup withholding), so he can pay during the year either way. C names only one of the two ways. Form 2210 is out of scope.</p>
         <p class="look">Look it up: Pub 4012, H-9.</p>
       </div>
     </div>
@@ -1341,8 +1343,8 @@
       <dl class="kv">
         <dt>Qualified tips</dt><dd>Cash or card tips in a job where tips are customary</dd>
         <dt>TTOC</dt><dd>The code on a W-2 or 1099 for a tipped job</dd>
-        <dt>Qualified overtime</dt><dd>Only the pay above the regular rate</dd>
-        <dt>Self-employed</dt><dd>Works for themselves; no tax held back</dd>
+        <dt>Qualified overtime</dt><dd>Only the half of time-and-a-half the FLSA requires</dd>
+        <dt>Self-employed</dt><dd>Works for themselves; usually no tax held back</dd>
         <dt>Material participation</dt><dd>Runs the business and does the work</dd>
         <dt>Gross receipts</dt><dd>All business income before expenses</dd>
       </dl>
@@ -1363,7 +1365,7 @@
     <ol class="steps">
       <li><b>Tips and overtime</b> are deducted on Schedule 1-A from the codes on the forms (TP, TT, the TTOC), with a valid SSN and a joint return if married. They do not change AGI.</li>
       <li><b>Schedule C</b> starts with every 1099 plus cash, subtracts ordinary and necessary expenses, and uses the standard mileage rate, split by date in 2026.</li>
-      <li><b>A profit brings</b> SE tax (half of it back as an adjustment) and the QBI deduction.</li>
+      <li><b>A profit may bring</b> SE tax (half of it back as an adjustment) and may qualify for the QBI deduction.</li>
       <li><b>Stop signs</b> come first: a loss, inventory, expenses over $50,000, a hobby, or a profit with the premium tax credit means refer.</li>
     </ol>
     <div class="box ref"><span class="lbl">Read more</span>Pub 4491, lessons on business income and other taxes; Pub 4012, Tab D (Schedule C pages) and TEMP-2.</div>
