@@ -41,8 +41,8 @@
         <ol class="ladder">
           <li class="dim">Total income → adjustments → AGI <span class="op">L4–5</span></li>
           <li class="dim">Deductions → taxable income → tax <span class="op">L5</span></li>
-          <li class="hi">minus Credits — education, earned income (child credits: L3) <span class="op">today</span></li>
-          <li class="hi">minus Payments — withholding, refundable credits <span class="op">today</span></li>
+          <li class="hi">minus Nonrefundable credits — care, education (child credits: L3) <span class="op">today</span></li>
+          <li class="hi">minus Payments — withholding, refundable credits (earned income credit, ACTC, refundable AOTC) <span class="op">today</span></li>
           <li class="hi">= Refund or balance due <span class="op">today</span></li>
         </ol>
       </div>
@@ -513,12 +513,12 @@
     <div class="cols">
       <ol class="steps">
         <li><b>Earned income</b> — wages, tips, self-employment, a disability pension before minimum retirement age. Not interest, unemployment, Social Security or pensions.</li>
-        <li><b>Valid SSN</b> for the taxpayer, spouse, and every qualifying child, issued by the due date. An ITIN disqualifies; so does "not valid for employment."</li>
+        <li><b>Valid SSN</b> for the taxpayer and, on a joint return, the spouse, issued by the due date. An ITIN disqualifies; so does an SSN marked "not valid for employment" obtained for a federally funded benefit. A qualifying child without a valid SSN is not counted in figuring the credit.</li>
         <li><b>Investment income</b> of $12,200 or less — interest (even tax-exempt), dividends, capital gains, rents.</li>
       </ol>
       <div>
         <div class="box warn"><span class="lbl">Common error</span>A joint return where one spouse has an ITIN. No EITC — both spouses need SSNs. (The child tax credit needs only one spouse's SSN — a difference worth remembering.)</div>
-        <div class="box term"><span class="lbl">Term</span><b>Investment income</b>: money earned by money, not by work — interest, dividends, capital gains. A card that says "valid for work only with INS or DHS authorization" is still a valid SSN for the credit.</div>
+        <div class="box term"><span class="lbl">Term</span><b>Investment income</b>: money earned by money, not by work — interest, dividends, capital gains. A card that says "valid for work only with INS or DHS authorization" is still a valid SSN for the credit while that authorization is valid.</div>
       </div>
     </div>
   </section>
@@ -534,7 +534,7 @@
         <li>The taxpayer is <b>not a qualifying child</b> of another person.</li>
       </ol>
       <div>
-        <div class="box key"><span class="lbl">Rule</span>Earned income and AGI are both tested; the higher decides. &#36;15,000 of wages plus &#36;12,000 of pension is &#36;27,000 of AGI — over the childless limit even though wages alone are under it.</div>
+        <div class="box key"><span class="lbl">Rule</span>Earned income and AGI must both be under the limit. &#36;15,000 of wages plus &#36;12,000 of pension is &#36;27,000 of AGI — over the childless limit even though wages alone are under it. Under the limit, the table is read for earned income, and again for AGI only when AGI differs and is at or above the start of the phase-out; then the smaller credit counts.</div>
         <div class="box new"><span class="lbl">New for 2026</span>Form 1040 has a check box for a taxpayer filing <b>MFS or HOH</b> who meets the separated-spouse rule. The maximums, the income limits and the $12,200 investment-income limit are this year's.</div>
       </div>
     </div>
@@ -699,11 +699,11 @@
           <tr class="frag"><td>Age 25–64</td><td>29 and 33</td><td><span class="ok">Pass</span></td></tr>
           <tr class="frag"><td>Earned income and AGI under $26,820</td><td>Wages &#36;11,500 + &#36;5,200; interest &#36;180 → AGI &#36;16,880</td><td><span class="ok">Pass</span></td></tr>
           <tr class="frag"><td>Investment income ≤ $12,200</td><td>&#36;180 of interest</td><td><span class="ok">Pass</span></td></tr>
-          <tr class="tot frag"><td>Eligible?</td><td>Yes — the software reads the table with <em>earned</em> income &#36;16,700 and AGI &#36;16,880</td><td>Yes</td></tr>
+          <tr class="tot frag"><td>Eligible?</td><td>Yes — AGI is under $18,140, so the software reads the table once, with <em>earned</em> income &#36;16,700</td><td>Yes</td></tr>
         </tbody>
       </table>
       <div>
-        <div class="box warn"><span class="lbl">Common error</span>Including the interest in earned income. Interest is investment income, not earned income — it counts against the $12,200 gate and in AGI. The software uses both amounts: earned income &#36;16,700 and AGI &#36;16,880.</div>
+        <div class="box warn"><span class="lbl">Common error</span>Including the interest in earned income. Interest is investment income, not earned income — it counts against the $12,200 gate and in AGI. The software reads the table for earned income, &#36;16,700; AGI, &#36;16,880, is below the start of the phase-out, so it is not read.</div>
         <div class="box warn"><span class="lbl">Common error</span>A 24-year-old with no children: one year too young. A 65-year-old: one year too old. Check the age at December 31.</div>
       </div>
     </div>
