@@ -142,7 +142,7 @@
       <div>
         <ol class="steps">
           <li><b>Part I</b>: is the client the recipient? Do the policy dates match what they tell you?</li>
-          <li><b>Part II</b>: is every person listed also on <b>this</b> return (taxpayer, spouse if joint, dependents)? Someone else listed → a shared policy, out of scope.</li>
+          <li><b>Part II</b>: is every person listed also on <b>this</b> return (taxpayer, spouse if joint, dependents)? Someone else listed → maybe a shared policy: ask who was covered together, and when; refer if the amounts must be split.</li>
           <li><b>Part III</b>: one row per month, three columns (next slide).</li>
         </ol>
         <p class="note">The Marketplace sends it by January 31. The client can also download it from their Marketplace account.</p>
@@ -175,7 +175,7 @@
         <div class="box key"><span class="lbl">Key point</span>A minus C is the client's share of that premium: here &#36;115 a month.</div>
       </div>
     </div>
-    <p class="note">Same A and B in all 12 months → the software can use the annual totals. Otherwise, enter month by month.</p>
+    <p class="note">Same A (after any unpaid part is taken out) and B in all 12 months → the software can use the annual totals. Otherwise, enter month by month.</p>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. H-12–H-13.</div>
   </section>
 
@@ -217,16 +217,16 @@
   <section class="slide">
     <p class="kicker">Part 1 · Who can claim</p>
     <h2>Who can claim the PTC: six checks</h2>
-    <p class="sub">Asked for each month, in order; one "no" ends it</p>
+    <p class="sub">Asked for each covered person and each month, in order</p>
     <ul class="tree">
-      <li class="frag"><span class="q">Plan</span> — a Marketplace plan covered the taxpayer, the spouse (if joint) or a dependent that month? <span class="ans next">yes → next</span></li>
-      <li class="frag"><span class="q">Income</span> — household income at least 100% and not more than 400% of the federal poverty line? (Below 100% can still qualify in some cases, such as when APTC was paid.) <span class="ans next">yes → next</span></li>
+      <li class="frag"><span class="q">Plan</span> — a qualifying Marketplace plan covered this person (the taxpayer, the spouse if joint, or a dependent) on the first day of the month? <span class="ans next">yes → next</span></li>
+      <li class="frag"><span class="q">Income</span> — household income at least 100% and not more than 400% of the federal poverty line? (Below 100% only in one case: the Marketplace estimated 100% to 400% at sign-up, APTC was paid, and every other rule is met.) <span class="ans next">yes → next</span></li>
       <li class="frag"><span class="q">Dependent</span> — nobody can claim the taxpayer as a dependent? <span class="ans next">yes → next</span></li>
       <li class="frag"><span class="q">Married</span> — not married, or filing jointly? (Exceptions: "considered unmarried" for head of household, or the relief for victims of domestic abuse or abandonment who file MFS.) <span class="ans next">yes → next</span></li>
-      <li class="frag"><span class="q">Other coverage</span> — not able to get Medicaid, Medicare, or affordable employer coverage that month? <span class="ans next">yes → next</span></li>
-      <li class="frag"><span class="q">Paid</span> — the client's share of the premium paid by the return's due date? <span class="ans go">yes → PTC for that month</span></li>
+      <li class="frag"><span class="q">Other coverage</span> — not able to get Medicaid, Medicare, or affordable employer coverage for every day of that month? <span class="ans next">yes → next</span></li>
+      <li class="frag"><span class="q">Paid</span> — the client's share of the premium paid by the return's due date (or all of it covered by APTC; a few exceptions)? <span class="ans go">yes → figure that month's PTC</span></li>
     </ul>
-    <p class="note frag">Married filing separately without the relief: no PTC, and the APTC is paid back. Figuring how much is out of scope (Pub 4012 p. H-15): refer the taxpayer.</p>
+    <p class="note frag">Married filing separately without the relief: no PTC, and the APTC is paid back. Refer if the APTC of one policy must be divided between the spouses (Pub 4012 p. H-15); otherwise check with the site coordinator.</p>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. H-13, H-15; Pub 4491, p. 25-9.</div>
   </section>
 
@@ -237,7 +237,7 @@
     <div class="box new"><span class="lbl">New for 2026</span>
       <ul>
         <li>Household income <b>above 400%</b> of the federal poverty line means <b>no PTC at all</b>. Even a little over the line loses the whole credit.</li>
-        <li><b>No repayment caps.</b> When the advance payments were more than the credit, the client pays back <b>all</b> of the difference, at any income.</li>
+        <li><b>No repayment caps.</b> When the advance payments were more than the credit, the client pays back <b>all</b> of the difference, at any income (under the regular calculation).</li>
       </ul>
     </div>
     <div class="box warn"><span class="lbl">Watch out</span>A client with APTC who got a raise, a work bonus, a lump-sum Social Security or disability payment, or gambling winnings can owe a large amount back. Ask about income changes during the interview.</div>
@@ -288,7 +288,7 @@
     <p class="sub">The credit depends on where household income falls against the poverty line for the family's size</p>
     <div class="cols w64">
       <div>
-        <div class="formula sm">FPL % = household income ÷ the poverty line for the tax family's size</div>
+        <div class="formula sm">FPL % = household income ÷ the poverty line for the family size × 100, decimals dropped (above 4 × the poverty line: 401)</div>
         <ul>
           <li>The <span class="term">federal poverty line (FPL)</span> is an income amount, set each year for each family size, that counts as poverty level.</li>
           <li>The software looks it up in the tables of the Form 8962 instructions. Alaska and Hawaii have their own, higher tables.</li>
@@ -328,12 +328,12 @@
     <p class="kicker">Part 1 · Figuring the credit</p>
     <h2>How each month's credit is figured</h2>
     <p class="sub">The software does the math; you should know what it compares</p>
-    <div class="formula sm frag">(a) the enrollment premium: column A</div>
-    <div class="formula sm frag">(b) the SLCSP premium (column B) − the client's monthly contribution amount</div>
-    <div class="formula frag">Monthly PTC = the <span class="hl">smaller</span> of (a) and (b)</div>
+    <div class="formula sm frag">(a) the enrollment premium: column A (less any unpaid part, when that applies)</div>
+    <div class="formula sm frag">(d) the SLCSP premium (column B) − the client's monthly contribution amount, never below zero</div>
+    <div class="formula frag">Monthly PTC = the <span class="hl">smaller</span> of (a) and (d)</div>
     <ul>
       <li><span class="term">Contribution amount</span>: the share of the benchmark plan's price the law expects the family to pay. It is household income × a percentage from the Form 8962 instructions (the percentage rises with the FPL %), divided by 12.</li>
-      <li>The year's PTC = the 12 months added up. If the amounts are the same every month, one yearly line does it.</li>
+      <li>The year's PTC = the 12 months added up. A full year with the same premium for the credit (column A less any unpaid part) and the same, correct column B every month: one yearly line does it.</li>
     </ul>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, p. H-16; Pub 4491, pp. 26-3–26-4.</div>
   </section>
@@ -372,9 +372,9 @@
       <tbody>
         <tr class="frag" data-step="1"><td>(a) Enrollment premium, a month (1095-A column A)</td><td class="n">&#36;480</td><td class="n">&#36;480</td></tr>
         <tr class="frag" data-step="1"><td>SLCSP premium, a month (column B)</td><td class="n">&#36;560</td><td class="n">&#36;560</td></tr>
-        <tr class="frag" data-step="2"><td>Monthly contribution amount (rises with income)</td><td class="n">&#36;150</td><td class="n">&#36;230</td></tr>
-        <tr class="frag" data-step="3"><td>(b) SLCSP minus the contribution amount</td><td class="n">&#36;410</td><td class="n">&#36;330</td></tr>
-        <tr class="sub frag" data-step="4"><td>Monthly PTC: the smaller of (a) and (b)</td><td class="n">&#36;410</td><td class="n">&#36;330</td></tr>
+        <tr class="frag" data-step="2"><td>Monthly contribution amount (rises with income; &#36;1,800 and &#36;2,760 a year)</td><td class="n">&#36;150</td><td class="n">&#36;230</td></tr>
+        <tr class="frag" data-step="3"><td>(d) SLCSP minus the contribution amount</td><td class="n">&#36;410</td><td class="n">&#36;330</td></tr>
+        <tr class="sub frag" data-step="4"><td>Monthly PTC: the smaller of (a) and (d)</td><td class="n">&#36;410</td><td class="n">&#36;330</td></tr>
         <tr class="frag" data-step="5"><td>PTC for the year (× 12), line 24</td><td class="n">&#36;4,920</td><td class="n">&#36;3,960</td></tr>
         <tr class="frag" data-step="5"><td>APTC for the year (&#36;380 × 12), line 25</td><td class="n">&#36;4,560</td><td class="n">&#36;4,560</td></tr>
         <tr class="tot frag" data-step="6"><td>Result</td><td class="n">Net PTC &#36;360 → Schedule 3</td><td class="n">Pay back &#36;600 → Schedule 2</td></tr>
@@ -425,10 +425,10 @@
     <p class="sub">The PTC is figured month by month; a month fails if the person could get other coverage or the premium wasn't paid</p>
     <ul>
       <li><b>Employer coverage</b>: enrolled in an employer plan → no PTC that month. Offered one that is affordable and gives "minimum value" → generally no PTC, even if turned down.</li>
-      <li><b>Medicaid, CHIP, Medicare, TRICARE</b>: eligible → no PTC. But if the Marketplace said "not eligible for Medicaid" at sign-up, that decision stands for the plan year.</li>
-      <li><b>Medicare at 65</b>: the PTC stops on the first day of the <b>fourth full month</b> after the person becomes eligible for Medicare, even if they never sign up.</li>
+      <li><b>Medicaid, CHIP, Medicare, TRICARE</b>: eligible → no PTC, even without enrolling (a few, such as Part A that needs a premium, count only if enrolled). But if the Marketplace found the person not eligible for Medicaid and eligible for APTC at sign-up (with accurate information), that finding generally stands for the coverage period. For a person with APTC, a retroactive Medicaid finding counts only from the month after it.</li>
+      <li><b>Medicare at 65</b>: for premium-free Part A not signed up for in time, the PTC stops on the first day of the <b>fourth full month</b> after the person becomes eligible, even if they never sign up.</li>
       <li><b>Mid-month change</b>: other coverage counts only if it was available every day of the month. Eligible from the 5th → that month still counts.</li>
-      <li><b>Premium not paid</b> by the return's due date → no PTC for that month, and its APTC is paid back.</li>
+      <li><b>Premium not paid</b> by the return's due date → no PTC for that month; its APTC still counts on line 25. (A few exceptions, such as the first month of a grace period.)</li>
     </ul>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. H-18–H-20; Pub 4491, pp. 26-1–26-2.</div>
   </section>
@@ -438,7 +438,7 @@
     <h2>Practice — turning 65</h2>
     <p class="sub">Answer first, then open the answer</p>
     <div class="qbox" data-min="2">
-      <p><span class="qn">Practice 6</span>Tomás became eligible for Medicare on his 65th birthday, March 10. He did not sign up for Medicare and kept his Marketplace plan, with APTC, all year. For which months can he get the PTC?</p>
+      <p><span class="qn">Practice 6</span>Tomás became eligible for premium-free Medicare Part A on his 65th birthday, March 10. He did not sign up for it and kept his Marketplace plan, with APTC, all year. For which months can he get the PTC?</p>
       <ul class="choices">
         <li><b>A.</b> All 12 months</li>
         <li><b>B.</b> January through March</li>
@@ -459,10 +459,10 @@
     <h2>When a PTC return is out of scope</h2>
     <p class="sub">Any one of these: stop, explain kindly, and refer the client to a professional tax preparer</p>
     <ul>
-      <li><b>Shared policy</b>: the 1095-A lists someone who is not on this return, or someone on this return is on another family's 1095-A (common after a divorce). The amounts must be split between returns.</li>
+      <li><b>Shared policy</b>: one policy covered people on this return and people on another return in the same months (common after a divorce). Ask who was covered when; amounts that must be split between returns → refer.</li>
       <li><b>Married during the year</b> and choosing the special "year of marriage" calculation (only possible when APTC must be paid back).</li>
       <li><b>Self-employed</b>: a Schedule C with a net profit and PTC eligibility, or the self-employed health insurance deduction with the PTC. The two calculations depend on each other.</li>
-      <li><b>Employer reimbursement plans</b>: W-2 box 12 code FF (a QSEHRA) with a Marketplace plan, or opting out of an employer's individual-coverage HRA.</li>
+      <li><b>Employer reimbursement plans</b>: W-2 box 12 code FF (a QSEHRA) with a Marketplace plan when otherwise eligible for the PTC, or opting out of an employer's individual-coverage HRA and claiming the PTC.</li>
     </ul>
     <div class="box warn"><span class="lbl">Watch out</span>Don't prepare part of the return. Give the documents back and note why on the intake sheet.</div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. H-14, H-19; Scope of Service chart (Form 8962).</div>
@@ -476,14 +476,14 @@
       <p><span class="qn">Practice 7</span>Which of these Marketplace returns is out of scope for a VITA site?</p>
       <ul class="choices">
         <li><b>A.</b> Single, one 1095-A, and everyone on it is on the return</li>
-        <li class="correct"><b>B.</b> Divorced in June; the 1095-A also lists her ex-husband, who files his own return</li>
+        <li class="correct"><b>B.</b> Divorced in June; she and her ex-husband, who files his own return, were covered together under her policy from January through May</li>
         <li><b>C.</b> Married in August; they have no advance payments to pay back</li>
         <li><b>D.</b> Household income at 250% of the poverty line, with APTC</li>
       </ul>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>B.</b> A person on the 1095-A who isn't on this return means the policy amounts must be split between two returns. (C stays in scope: with nothing to pay back, the year-of-marriage calculation isn't used.)</p>
+        <p><b>B.</b> Her ex-husband was covered under her policy for part of the year and is on another return, so the policy amounts must be split between two returns: a shared policy. (C stays in scope: with nothing to pay back, the year-of-marriage calculation isn't used.)</p>
         <p class="look">Look it up: Pub 4012, p. H-14.</p>
       </div>
     </div>
@@ -624,9 +624,10 @@
         <h3>Married couples, part-year coverage</h3>
         <ul class="tight">
           <li>No joint HSA: each spouse has their own account.</li>
-          <li>If either spouse has family coverage, both use the family limit, split between them as they agree (equally if they don't).</li>
+          <li>If both spouses are eligible and either has family coverage, both use the family limit, split between them as they agree (equally if they don't).</li>
           <li>Each spouse 55 or older adds the catch-up to their <b>own</b> HSA.</li>
-          <li>Eligible for only part of the year: the limit is usually figured month by month. The software guides it.</li>
+          <li>Part of the year: month by month, unless the last-month rule applies. Coverage changed: the larger of the month-by-month limit and the December 1 limit (line 3 worksheet).</li>
+          <li>Each spouse's HSA got contributions (employer money too) and either had family coverage: adjust lines 3 and 6.</li>
         </ul>
       </div>
     </div>
@@ -686,7 +687,7 @@
           <tr class="frag"><td>Self-only limit</td><td class="n">$4,400</td></tr>
           <tr class="frag"><td>+ catch-up (age 55 or older)</td><td class="n">$1,000</td></tr>
           <tr class="sub frag"><td>= Ivy's limit</td><td class="n">$5,400</td></tr>
-          <tr class="frag"><td>− Employer money (code W)</td><td class="n">(&#36;1,450)</td></tr>
+          <tr class="frag"><td>− Employer money for the year (code W)</td><td class="n">(&#36;1,450)</td></tr>
           <tr class="tot frag"><td>= Room for her own deductible contributions</td><td class="n">$3,950</td></tr>
         </tbody>
       </table>
@@ -702,7 +703,7 @@
     <h2>Practice — room left to deduct</h2>
     <p class="sub">Fill in the amount</p>
     <div class="qbox" data-min="1.5">
-      <p><span class="qn">Practice 10</span>Opal, 56, had family HDHP coverage all year. Her W-2 shows box 12 code W &#36;2,000. What is the most she can deduct for her own contributions?</p>
+      <p><span class="qn">Practice 10</span>Opal, 56, had family HDHP coverage all year and is the only one in her family with an HSA. Her W-2 shows box 12 code W &#36;2,000. What is the most she can deduct for her own contributions?</p>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
@@ -739,7 +740,7 @@
     <ul>
       <li><b>Qualified medical expenses</b> of the owner, the spouse or a dependent → tax-free. It doesn't matter whether the plan was self-only or family.</li>
       <li>Spent on anything else → that part is <b>taxable income</b>, plus an <b>additional 20% tax</b>.</li>
-      <li>No additional tax if the owner <b>died</b>, became <b>disabled</b>, or is <b>65 or older</b>. (The amount is still taxable.)</li>
+      <li>No additional tax on money taken out after the owner <b>died</b>, became <b>disabled</b>, or turned <b>65</b>. (The amount is still taxable.)</li>
       <li>The owner doesn't need to be eligible any more: an HSA can still pay medical bills after the HDHP ends. The care must have happened after the HSA was opened; the bill date does not decide this.</li>
       <li>Ask: "What did you use the money for?" Bills already paid back by insurance, or itemized on Schedule A, don't count again.</li>
     </ul>
@@ -757,10 +758,10 @@
         <tr><th scope="row">Doctor visits, prescriptions, dental work</th><td><span class="ok">Yes</span></td><td>Medical care on the Schedule A list</td></tr>
         <tr><th scope="row">Eyeglasses and contact lenses</th><td><span class="ok">Yes</span></td><td>On the Schedule A list</td></tr>
         <tr><th scope="row">Over-the-counter medicine</th><td><span class="ok">Yes</span></td><td>Allowed for HSAs, but <b>not</b> on Schedule A</td></tr>
-        <tr><th scope="row">Menstrual care products</th><td><span class="ok">Yes</span></td><td>Allowed for HSAs</td></tr>
-        <tr><th scope="row">Health insurance premiums</th><td><span class="no">Usually no</span></td><td>Except long-term care (limited), COBRA, coverage while on unemployment, Medicare or other health coverage at 65+ (not Medigap)</td></tr>
-        <tr><th scope="row">Gym or health club dues</th><td><span class="no">No</span></td><td>General health, not medical care</td></tr>
-        <tr><th scope="row">Teeth whitening, cosmetic surgery, toiletries</th><td><span class="no">No</span></td><td>Not medical care</td></tr>
+        <tr><th scope="row">Menstrual care products; direct primary care fees</th><td><span class="ok">Yes</span></td><td>Allowed for HSAs (direct primary care fees from 2026, if the owner paid them after tax)</td></tr>
+        <tr><th scope="row">Health insurance premiums</th><td><span class="no">Usually no</span></td><td>Except long-term care (limited), COBRA, coverage while receiving unemployment compensation, Medicare or other health coverage when the owner is 65+ (not Medigap)</td></tr>
+        <tr><th scope="row">Gym or health club dues for general fitness</th><td><span class="no">No</span></td><td>General health, not medical care</td></tr>
+        <tr><th scope="row">Teeth whitening, purely cosmetic surgery, toiletries</th><td><span class="no">No</span></td><td>Not medical care</td></tr>
       </tbody>
     </table>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. E-20, F-8–F-9.</div>
@@ -771,7 +772,7 @@
     <h2>Practice — what was it spent on?</h2>
     <p class="sub">Answer first, then open the answer</p>
     <div class="qbox" data-min="2">
-      <p><span class="qn">Practice 13</span>Mei, 40, who is not disabled, took money out of her HSA for &#36;230 of over-the-counter cold medicine, &#36;840 of dental work and a &#36;420 gym membership. What is the result?</p>
+      <p><span class="qn">Practice 13</span>Mei, 40, who is not disabled, took money out of her HSA for &#36;230 of over-the-counter cold medicine, &#36;840 of dental work and a &#36;420 gym membership for general fitness. What is the result?</p>
       <ul class="choices">
         <li><b>A.</b> All &#36;1,490 is tax-free</li>
         <li class="correct"><b>B.</b> &#36;1,070 is tax-free; &#36;420 is taxable, plus the additional 20% tax</li>
@@ -781,7 +782,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>B.</b> Over-the-counter medicine and dental work qualify; a gym is general health. She is under 65 and not disabled, so the additional tax applies.</p>
+        <p><b>B.</b> Over-the-counter medicine and dental work qualify; a gym membership for general fitness is general health. She is under 65 and not disabled, so the additional tax applies.</p>
         <p class="look">Look it up: Pub 4012, pp. E-18, E-20.</p>
       </div>
     </div>
@@ -805,9 +806,10 @@
         <h3>Stop and refer</h3>
         <ul class="tight">
           <li>Too much put in, and the excess (with its earnings) not taken out by the due date, extensions included.</li>
-          <li>Form 8889 Part III: someone who joined late in the year, put in a full year's amount, then didn't stay covered.</li>
+          <li>Form 8889 Part III: contributions above the month-by-month limit that the last-month rule allowed, then the client didn't stay eligible through the testing period (not because of death or disability).</li>
           <li>Archer MSA or Medicare Advantage MSA; moving IRA money into an HSA.</li>
           <li>The owner died and the spouse isn't the beneficiary; the HSA was used to secure a loan.</li>
+          <li>An HRA on the return; money put in for someone who was not eligible.</li>
         </ul>
       </div>
     </div>
@@ -871,7 +873,7 @@
     <ul>
       <li>A <b>qualifying child under 13</b> who can be claimed as a dependent. A child who turned 13 during the year counts only for care before the birthday.</li>
       <li>A <b>spouse</b> who was physically or mentally <span class="term">incapable of self-care</span>: cannot dress, clean or feed themselves, or needs constant attention to stay safe.</li>
-      <li>A person of <b>any age</b> who is incapable of self-care and is the taxpayer's dependent, or would be except that their gross income was over $5,300, they filed a joint return, or the taxpayer can be claimed by someone else.</li>
+      <li>A person of <b>any age</b> who is incapable of self-care and is the taxpayer's dependent, or would be except that their gross income was $5,300 or more, they filed a joint return, or the taxpayer can be claimed by someone else.</li>
       <li>The person must have <b>lived with the taxpayer more than half the year</b>.</li>
     </ul>
     <div class="box warn"><span class="lbl">Watch out</span>"Incapable of self-care" is not the same as "permanently and totally disabled". Ask what the person can do for themselves.</div>
@@ -890,7 +892,7 @@
     <ul class="tight">
       <li>"Full-time student" here means full time for some part of at least <b>five</b> calendar months.</li>
       <li>If both spouses are students or disabled in the same month, only one of them gets the amount for that month.</li>
-      <li>In the software, enter the number of months; it adds the amount for you.</li>
+      <li>Each month counts the larger of this amount and the spouse's actual pay, not both. In the software, enter the number of months; check the result if the spouse also worked.</li>
     </ul>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. G-15 (note 1), G-18; Pub 4491, pp. 21-3–21-4.</div>
   </section>
@@ -898,7 +900,7 @@
   <section class="slide">
     <p class="kicker">Part 3 · Married couples</p>
     <h2>Married? File jointly, or be "considered unmarried"</h2>
-    <p class="sub">Married filing separately loses the credit unless all four tests are met</p>
+    <p class="sub">Married filing separately loses the current-year credit unless all four tests are met</p>
     <div class="cols w64">
       <div>
         <p>To be <span class="term">considered unmarried</span>, the taxpayer:</p>
@@ -912,7 +914,7 @@
       </div>
       <div>
         <div class="box key"><span class="lbl">Key point</span>Most people who pass these tests file as head of household.</div>
-        <div class="box warn"><span class="lbl">Watch out</span>MFS and not considered unmarried: no credit. W-2 box 10 benefits still need Form 2441 to be excluded.</div>
+        <div class="box warn"><span class="lbl">Watch out</span>MFS and not considered unmarried: no current-year credit (last year's care paid this year can still count, line 9b). W-2 box 10 benefits still need Form 2441 to be excluded.</div>
       </div>
     </div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. G-15 (steps 7–9), G-16; Pub 4491, p. 21-6.</div>
@@ -951,8 +953,8 @@
       <div>
         <h3>The provider's information</h3>
         <ul class="tight">
-          <li>Name, address and ID number: an SSN for a person, an EIN for a business.</li>
-          <li>A tax-exempt provider (a church, a school) needs no ID number.</li>
+          <li>Name, address and ID number: an SSN or ITIN for a person, an EIN for a business.</li>
+          <li>A tax-exempt provider (a church, a school) writes "Tax-Exempt" instead of an ID number.</li>
           <li>The provider won't give it: the credit is still allowed if the client made a real effort (due diligence), but the return is paper-filed with a statement.</li>
           <li>Paying a <b>household employee</b>, such as a nanny in the home, may mean employment taxes → refer.</li>
         </ul>
@@ -974,7 +976,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>True.</b> The bar is for the taxpayer's own child under 19, a dependent, a spouse, or the child's other parent. Her daughter is none of these.</p>
+        <p><b>True.</b> The bar is for the taxpayer's own child under 19, a dependent, a spouse, or the other parent of a qualifying child under 13. Her daughter is none of these.</p>
         <p class="look">Look it up: Pub 4012, p. G-15, steps 4–6.</p>
       </div>
     </div>
@@ -1014,9 +1016,9 @@
     <p class="sub">Help with care costs through work, often a "flexible spending account", changes the credit</p>
     <ul>
       <li>Box 10 shows care money from the employer, paid to the worker or straight to the provider.</li>
-      <li>Any amount in box 10 → <b>Form 2441 is required</b> (Part III, then Part II). Skip it, and the box 10 amount is added to taxable wages.</li>
+      <li>Any amount in box 10 → <b>Form 2441 is required</b> (Part III; then Part II if the credit is claimed). Skip it, and the box 10 amount is added to taxable wages.</li>
       <li>Benefits left out of pay <b>can't be counted again</b> as care costs, and they <b>lower the dollar limit</b>.</li>
-      <li>One qualifying person and at least $3,000 left out of pay → no credit is left, but Form 2441 is still filed for the exclusion.</li>
+      <li>One qualifying person and at least $3,000 left out of pay → no current-year credit is left, but Form 2441 is still filed for the exclusion.</li>
     </ul>
     <div class="formula sm">Example: two children, box 10 &#36;1,350 left out of pay → dollar limit $6,000 − &#36;1,350 = $4,650</div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. G-14, G-15 (step 11); Pub 4491, pp. 21-1, 21-8.</div>
@@ -1103,20 +1105,20 @@
   <section class="slide">
     <p class="kicker">Part 3 · Putting the rules in order</p>
     <h2>The screening sheet: eleven questions in order</h2>
-    <p class="sub">Pub 4012 p. G-15 walks every care-credit case; one wrong answer stops the credit</p>
+    <p class="sub">Pub 4012 p. G-15 walks every care-credit case; one wrong answer stops the current-year credit</p>
     <table class="xs">
       <caption>Form 2441 screening sheet, in short</caption>
-      <thead><tr><th scope="col" class="n">Step</th><th scope="col">Ask</th><th scope="col">Stops the credit when</th></tr></thead>
+      <thead><tr><th scope="col" class="n">Step</th><th scope="col">Ask</th><th scope="col">Stops the current-year credit when</th></tr></thead>
       <tbody>
         <tr><td class="n">1</td><td>Was the care for a qualifying person?</td><td>No</td></tr>
-        <tr><td class="n">2</td><td>Did you (and your spouse) have earned income?</td><td>No</td></tr>
+        <tr><td class="n">2</td><td>Did you (and your spouse, if filing jointly) have earned income?</td><td>No</td></tr>
         <tr><td class="n">3</td><td>Did you pay so you could work or look for work?</td><td>No</td></tr>
         <tr><td class="n">4</td><td>Paid to someone you or your spouse could claim as a dependent?</td><td>Yes</td></tr>
         <tr><td class="n">5</td><td>Paid to your spouse, or to the parent of your qualifying child under 13?</td><td>Yes</td></tr>
         <tr><td class="n">6</td><td>Paid to your child who was under 19 at year end?</td><td>Yes</td></tr>
-        <tr><td class="n">7–9</td><td>Single? Filing jointly? If neither: considered unmarried?</td><td>No to all three (box 10 still needs Form 2441)</td></tr>
+        <tr><td class="n">7–9</td><td>Single, head of household, or qualifying surviving spouse? Filing jointly? If married filing separately: considered unmarried?</td><td>No to all three (box 10 still needs Form 2441)</td></tr>
         <tr><td class="n">10</td><td>Have the provider's name, address and ID number, or made a real effort to get them?</td><td>No</td></tr>
-        <tr><td class="n">11</td><td>Only one qualifying person, and at least $3,000 of box 10 benefits left out of pay?</td><td>Yes (Form 2441 still filed)</td></tr>
+        <tr><td class="n">11</td><td>Excluded box 10 benefits at least the dollar limit ($3,000 for one, $6,000 for two or more)?</td><td>Yes (Form 2441 still filed)</td></tr>
       </tbody>
     </table>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. G-15–G-18. Software: Deductions → Credits Menu → Child and Dependent Care Credit; a qualifying person with no cost is still entered, with zero.</div>
@@ -1131,14 +1133,14 @@
       <p><span class="qn">Practice 19</span>Marcus and his wife are married and file separately. She lived in their home until October. Marcus paid for their son's day care, and his W-2 box 10 shows &#36;1,650. What does the volunteer do?</p>
       <ul class="choices">
         <li><b>A.</b> Claim the credit on Marcus's return</li>
-        <li class="correct"><b>B.</b> No credit for Marcus, but complete Form 2441 so the box 10 benefits can be left out of pay</li>
+        <li class="correct"><b>B.</b> No current-year credit for Marcus; complete Form 2441 to see how much of the box 10 benefits can be left out of pay</li>
         <li><b>C.</b> No credit, and no Form 2441</li>
         <li><b>D.</b> Change his filing status to head of household</li>
       </ul>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>B.</b> His wife lived in the home during the last 6 months, so he isn't "considered unmarried" (or head of household). Box 10 still needs Form 2441, or it becomes taxable wages.</p>
+        <p><b>B.</b> His wife lived in the home during the last 6 months, so he isn't "considered unmarried" (or head of household). Box 10 still needs Form 2441, to figure how much of it stays out of his wages: as he files separately, the limit is $3,750 and not more than his wife's earned income.</p>
         <p class="look">Look it up: Pub 4012, pp. G-14, G-15 (steps 8–9).</p>
       </div>
     </div>
@@ -1148,7 +1150,7 @@
   <section class="slide">
     <p class="kicker">Putting it together</p>
     <h2>One family, three topics</h2>
-    <p class="sub">The Reeds (married, filing jointly) have a bronze Marketplace plan with APTC and pay for day care. Before the due date, they open an HSA and put in &#36;1,300.</p>
+    <p class="sub">The Reeds (married, filing jointly) have a bronze Marketplace plan with APTC and pay for day care. Before the due date, one eligible spouse opens an HSA in their own name and puts in &#36;1,300, designated for 2026.</p>
     <ol class="ladder">
       <li class="frag">The HSA deposit is deducted <span class="op">Form 8889 → Schedule 1, line 13</span></li>
       <li class="frag">AGI goes down by &#36;1,300 <span class="op">an adjustment, before AGI</span></li>
