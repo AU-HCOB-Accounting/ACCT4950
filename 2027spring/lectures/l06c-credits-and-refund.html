@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VITA Lecture 6 (class) — Credits, Payments, and the Refund</title>
+<meta name="description" content="ACCT 4950 VITA Lecture 6, class version: the education credits, the earned income credit, payments, getting the refund, and one return end to end.">
+<link rel="stylesheet" href="_assets/vita.css">
+</head>
+<body data-tag="ACCT 4950 · VITA · Lecture 6 · class version">
+<div id="stage">
+
+  <!-- Condensed class deck (75 minutes). Each PICK line copies that slide of src/L06.html at build time:
+       fix a picked slide in L06.html, never here. The title after "|" must match the slide's heading. -->
+
+  <!-- ===================== Opening ===================== -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 4950 · Service Learning in Tax (VITA)</p>
+      <h1>Credits, Payments, <span class="soft">and the Refund</span></h1>
+      <p class="c-sub">Lecture 6 — education credits, the earned income credit, what the taxpayer already paid, and finishing the return</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Lecture 6 · Credits, payments, and the refund</p>
+    <h2>Today</h2>
+    <p class="sub">The bottom of the ladder — where the refund is decided</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Choose between the <b>American opportunity credit</b> and the <b>lifetime learning credit</b>, and count only <b>qualified education expenses</b>.</li>
+        <li>Apply the <b>earned income credit</b> rules — with and without a qualifying child, and the SSN and investment-income gates.</li>
+        <li>Add up <b>payments</b>: withholding from every document, estimated payments, refundable credits.</li>
+        <li>Deliver the result: <b>direct deposit</b>, split refunds, and what to say when there is a <b>balance due</b>.</li>
+        <li>Prepare one family's return <b>end to end</b>, then a mixed review of the whole course.</li>
+      </ol>
+      <div>
+        <h3>Where we are on the map</h3>
+        <ol class="ladder">
+          <li class="dim">Total income → adjustments → AGI <span class="op">L4–5</span></li>
+          <li class="dim">Deductions → taxable income → tax <span class="op">L5</span></li>
+          <li class="hi">minus Nonrefundable credits — care, education (child credits: L3) <span class="op">today</span></li>
+          <li class="hi">minus Payments — withholding, refundable credits (earned income credit, ACTC, refundable AOTC) <span class="op">today</span></li>
+          <li class="hi">= Refund or balance due <span class="op">today</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Opening · Two kinds of credits</p>
+    <h2>Nonrefundable and refundable credits</h2>
+    <p class="sub">A credit subtracts from the tax itself. Whether it can go below zero is the whole difference</p>
+    <div class="cols">
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Nonrefundable credit</b>: lowers the tax to zero but not below; any extra is lost. <b>Refundable credit</b>: paid to the taxpayer even when it is larger than the tax.</div>
+        <table class="sm">
+          <caption>Example: a tax of &#36;600 and a credit of &#36;1,000</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Nonrefundable</th><th scope="col" class="n">Refundable</th></tr></thead>
+          <tbody>
+            <tr><td>Tax before the credit</td><td class="n">&#36;600</td><td class="n">&#36;600</td></tr>
+            <tr class="frag"><td>Credit used against the tax</td><td class="n">&#36;600</td><td class="n">&#36;600</td></tr>
+            <tr class="sub frag"><td>Tax after the credit</td><td class="n">0</td><td class="n">0</td></tr>
+            <tr class="tot frag"><td>The other &#36;400</td><td class="n">lost</td><td class="n">paid as a refund</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <h3>Which is which</h3>
+        <ul class="tight">
+          <li><b>Nonrefundable</b>: child tax credit, credit for other dependents, lifetime learning credit, child and dependent care credit, saver's credit, credit for the elderly or disabled</li>
+          <li><b>Refundable</b>: earned income credit, additional child tax credit, premium tax credit</li>
+          <li><b>Part of each</b>: the American opportunity credit (40% refundable)</li>
+        </ul>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G (Nonrefundable Credits) and Tab H (Other Taxes, Payments, and Refundable Credits).</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 1 — Education benefits ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Education benefits</p>
+    <h2>Form 1098-T — where every education credit starts</h2>
+    <p class="sub">The school's statement of what was paid. It is the starting point, not the answer</p>
+    <div class="cols">
+      <div>
+        <div class="doc">
+          <div class="dh">Form 1098-T · Tuition Statement <span>example, not a real form</span></div>
+          <div class="grid">
+            <div class="bx glow" data-on="1"><span class="bn">Box 1 · Payments received for qualified tuition and related expenses</span><span class="bv">&#36;6,400.00</span></div>
+            <div class="bx"><span class="bn">Box 4 · Adjustments made for a prior year</span><span class="bv">—</span></div>
+            <div class="bx glow" data-on="2"><span class="bn">Box 5 · Scholarships or grants</span><span class="bv">&#36;2,000.00</span></div>
+            <div class="bx"><span class="bn">Box 6 · Adjustments to scholarships or grants for a prior year</span><span class="bv">—</span></div>
+            <div class="bx glow" data-on="3"><span class="bn">Box 8 · At least half-time student</span><span class="bv">Checked</span></div>
+            <div class="bx"><span class="bn">Box 9 · Graduate student</span><span class="bv">—</span></div>
+          </div>
+        </div>
+        <div class="box warn"><span class="lbl">Scope</span>An amount in box 4 or box 6 (an adjustment for a prior year) is out of scope: refer the return.</div>
+      </div>
+      <div>
+        <ol class="steps">
+          <li><b>Box 1</b>: what the school received for tuition and required fees. Check it against the student's account statement.</li>
+          <li><b>Box 5</b>: scholarships and grants. Tax-free amounts come off the expenses.</li>
+          <li><b>Box 8</b>: at least half-time, one of the American opportunity credit rules.</li>
+        </ol>
+        <div class="box key"><span class="lbl">Key point</span>The taxpayer needs a Form 1098-T to claim an education benefit. It is usually in the student's online school account. If the school is not required to issue one, a credit is still possible when the student qualifies and enrollment and payment can be proved. If the school had to issue one and did not, ask the site coordinator (Pub 970).</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab J — "What is Tax-Free Educational Assistance?"; Scope of Service chart, Form 1098-T.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Education benefits</p>
+    <h2>American opportunity credit vs lifetime learning credit <span class="part">1 of 2</span></h2>
+    <p class="sub">One credit per student per year. When the AOTC is available it is almost always the better one</p>
+    <table class="sm">
+      <caption>Comparison of the two education credits, tax year 2026: amount and student</caption>
+      <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">American opportunity credit (AOTC)</th><th scope="col">Lifetime learning credit (LLC)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Maximum</th><td><b>$2,500</b> per student: 100% of the first $2,000 of expenses + 25% of the next $2,000</td><td><b>$2,000</b> per return: 20% of up to $10,000 of expenses</td></tr>
+        <tr><th scope="row">Refundable?</th><td>40% — up to <b>$1,000</b> — even with zero tax (not for most under-24 students claiming it themselves)</td><td>No — nonrefundable only</td></tr>
+        <tr><th scope="row">Student must be</th><td>In a program leading to a degree or other recognized credential, at least half-time, first four years of college not completed before the year, AOTC claimed fewer than four times, no felony drug conviction</td><td>Courses at an eligible school toward a degree or to gain or improve job skills — any year, even one class</td></tr>
+      </tbody>
+    </table>
+    <div class="box key"><span class="lbl">Key point</span>The choice is made <b>student by student</b>. A family with two students can take the AOTC for one and the LLC for the other, but never both credits for the same student in the same year.</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Education benefits</p>
+    <h2>American opportunity credit vs lifetime learning credit <span class="part">2 of 2</span></h2>
+    <p class="sub">Expenses, income limits, and who is shut out</p>
+    <table class="sm">
+      <caption>Comparison of the two education credits, tax year 2026: expenses and limits</caption>
+      <thead><tr><th scope="col"><span class="sr-only">Feature</span></th><th scope="col">American opportunity credit (AOTC)</th><th scope="col">Lifetime learning credit (LLC)</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Expenses</th><td>Tuition, required fees, <b>and</b> books, supplies, equipment needed for the course (any seller)</td><td>Tuition and required fees; books only if they must be paid to the school as a condition of enrollment</td></tr>
+        <tr><th scope="row">Income limit (MAGI)</th><td>Phases out $80,000 to $90,000 ($160,000 to $180,000 joint)</td><td>Phases out $80,000 to $90,000 ($160,000 to $180,000 joint)</td></tr>
+        <tr><th scope="row">Not available if</th><td colspan="2">Married filing separately; a taxpayer listed as a dependent on another person's return. A dependent student's credit goes to the person who claims the student</td></tr>
+      </tbody>
+    </table>
+    <div class="box new"><span class="lbl">New for 2026</span>The person claiming either credit needs an <b>SSN valid for work</b> issued before the due date (including extensions); on a joint return, one spouse is enough. A student other than the taxpayer or spouse needs one too. Form 8863 must show the school's EIN for the AOTC, and for the LLC when the student received that school's 2026 Form 1098-T or its 2025 one with box 7 checked.</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab J — "Education Credits" comparison chart.</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Education benefits</p>
+    <h2>How the American opportunity credit is figured</h2>
+    <p class="sub">Two tiers of expenses, then the refundable part</p>
+    <div class="cols w64">
+      <div>
+        <table class="sm">
+          <caption>Example: Lena, a sophomore, has &#36;3,200 of qualified expenses after scholarships</caption>
+          <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag"><td>100% of the first $2,000 of expenses</td><td class="n">$2,000</td></tr>
+            <tr class="frag"><td>25% of the remaining &#36;1,200</td><td class="n">$300</td></tr>
+            <tr class="sub frag"><td>American opportunity credit</td><td class="n">$2,300</td></tr>
+            <tr class="frag"><td>Refundable part: 40% of the credit</td><td class="n">$920</td></tr>
+            <tr class="tot frag"><td>Nonrefundable part: the rest</td><td class="n">$1,380</td></tr>
+          </tbody>
+        </table>
+        <p class="note frag">The most it can be: $4,000 of expenses gives $2,000 + 25% × $2,000 = $2,500, of which $1,000 is refundable.</p>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Watch out</span>No part is refundable when the <b>person claiming it</b> is under 18, or is 18 or a full-time student under 24 with earned income under half of their own support, has a living parent, and does not file jointly. In practice: a student claiming it on their own return.</div>
+        <div class="box key"><span class="lbl">Lifetime learning credit</span>20% of up to $10,000 of expenses = at most $2,000 per <b>return</b>, nonrefundable.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab J — "Highlights of Education Tax Benefits."</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Education benefits</p>
+    <h2>Qualified education expenses</h2>
+    <p class="sub">Form 1098-T is the starting point, not the answer</p>
+    <table class="sm">
+      <caption>Counts / does not count as a qualified education expense</caption>
+      <thead><tr><th scope="col">Qualified</th><th scope="col">Not qualified</th></tr></thead>
+      <tbody>
+        <tr><td>Tuition</td><td>Room and board (dormitory, meal plan)</td></tr>
+        <tr><td>Fees required for enrollment or attendance</td><td>Transportation, parking</td></tr>
+        <tr><td>Books, supplies, equipment (AOTC: from any seller; LLC: only if required to be paid to the school)</td><td>Insurance, medical expenses, student health fees</td></tr>
+        <tr><td>A computer, if needed for the course of study (AOTC)</td><td>Sports, games, hobbies — unless part of the degree program or, for the LLC, taken to gain or improve job skills</td></tr>
+      </tbody>
+    </table>
+    <div class="box term"><span class="lbl">Term</span><b>Qualified education expenses</b>: what the credit is figured on — tuition and required fees, and for the AOTC the books, supplies and equipment the course needs. Living costs never count.</div>
+  </section>
+  <section class="slide">
+    <h2>Practice — which education credit?</h2>
+    <p class="sub">Multiple choice. Tab J</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 1</span>Derek, 45, works as an electrician and took one evening course at a community college to renew his license. He is not working toward a degree or other credential, and the one course is less than half-time. He paid &#36;900 of tuition. Which credit may he claim?</p>
+      <ul class="choices">
+        <li><b>A.</b> American opportunity credit</li>
+        <li class="correct"><b>B.</b> Lifetime learning credit</li>
+        <li><b>C.</b> Both</li>
+        <li><b>D.</b> Neither — job-related courses do not qualify</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Not in a degree or credential program and not half-time, so no AOTC. The lifetime learning credit covers courses at an eligible school taken toward a degree or to improve job skills, as this one is: 20% × &#36;900 = $180, nonrefundable.</p>
+        <p class="look">Look it up: Pub 4012, Tab J — education credits comparison chart.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — scholarships and books</h2>
+    <p class="sub">Multiple choice. Tab J</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 2</span>Aisha claims her son, a full-time freshman. His &#36;8,000 tuition was paid entirely by a tax-free grant. Aisha paid &#36;800 for his required textbooks, &#36;5,000 for his dormitory, and &#36;200 for parking. Her qualified expenses for the American opportunity credit are:</p>
+      <ul class="choices">
+        <li><b>A.</b> &#36;8,800</li>
+        <li><b>B.</b> &#36;6,000</li>
+        <li class="correct"><b>C.</b> &#36;800</li>
+        <li><b>D.</b> &#36;0 — the grant covered tuition</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Tuition paid by a tax-free grant is not a qualified expense; room, board and parking never are. Required textbooks count for the AOTC from any seller. Credit: 100% × &#36;800 = &#36;800, of which 40% ($320) is refundable.</p>
+        <p class="look">Look it up: Pub 4012, Tab J — "Determining Qualified Education Expenses."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 2 — Earned income credit ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Earned income credit</p>
+    <h2>What the earned income credit is</h2>
+    <p class="sub">A refundable credit for people who work and earn a low or moderate income. Shaped like a hill</p>
+    <div class="cols w64">
+      <div>
+        <table class="sm">
+          <caption>Earned income credit, tax year 2026: maximum credit and the income above which it is zero</caption>
+          <thead><tr><th scope="col">Qualifying children</th><th scope="col" class="n">Maximum credit</th><th scope="col" class="n">Income limit — single, HOH, QSS</th><th scope="col" class="n">Income limit — MFJ</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">None</th><td class="n">$664</td><td class="n">$19,540</td><td class="n">$26,820</td></tr>
+            <tr><th scope="row">One</th><td class="n">$4,427</td><td class="n">$51,593</td><td class="n">$58,863</td></tr>
+            <tr><th scope="row">Two</th><td class="n">$7,316</td><td class="n">$58,629</td><td class="n">$65,899</td></tr>
+            <tr><th scope="row">Three or more</th><td class="n">$8,231</td><td class="n">$62,974</td><td class="n">$70,244</td></tr>
+          </tbody>
+        </table>
+        <p>Both <b>earned income</b> and <b>AGI</b> must be below the limit. The credit rises with earned income, stays at the maximum through a plateau, then falls to zero — the software reads it from the IRS table.</p>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L06/fig-6-2-earned-income-hill.webp" alt="Five vertical bars that rise from short to tall and fall again like a hill, with a small figure walking up the left side: the earned income credit phases in, levels off, then phases out.">
+        <figcaption>Phase-in, plateau, phase-out. More earned income first raises the credit, then lowers it.</figcaption>
+      </figure>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab I — "Earned Income Table" and "Summary of EIC Eligibility Requirements."</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Earned income credit</p>
+    <h2>What counts as earned income</h2>
+    <p class="sub">Earned income is pay for work; the credit uses both earned income and AGI</p>
+    <div class="cols">
+      <div>
+        <h3>Earned income</h3>
+        <ul class="tight">
+          <li>Wages, salaries and tips (W-2 box 1)</li>
+          <li>Union strike benefits</li>
+          <li>Taxable long-term disability benefits, and a disability pension, received before minimum retirement age</li>
+          <li>Net earnings from self-employment (Advanced)</li>
+          <li>Household employee income; election and poll worker pay</li>
+          <li>Nontaxable combat pay, if the taxpayer elects to include it (Military certification)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Not earned income</h3>
+        <ul class="tight">
+          <li>Interest and dividends</li>
+          <li>Social Security (including SSI and SSDI)</li>
+          <li>Unemployment compensation</li>
+          <li>Pensions and annuities (except a disability pension before minimum retirement age)</li>
+          <li>Alimony, child support, welfare, workers' compensation, veterans' benefits</li>
+          <li>Pay for work done while an inmate</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cols">
+      <div class="box warn"><span class="lbl">Common error</span>Counting interest as earned income. Interest is <b>not earned income</b>; it is investment income. Taxable interest also counts in AGI; tax-exempt interest counts only as investment income.</div>
+      <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab I — "Earned Income Table."</div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Earned income credit</p>
+    <h2>Rules for everyone — the gates</h2>
+    <p class="sub">Every one of these must be true before the qualifying-child rules even matter</p>
+    <div class="cols">
+      <ol class="steps">
+        <li><b>Earned income</b> — wages, tips, self-employment, a disability pension before minimum retirement age. Not interest, unemployment, Social Security or pensions.</li>
+        <li><b>Valid SSN</b> for the taxpayer and, on a joint return, the spouse, issued by the due date. An ITIN disqualifies; so does an SSN marked "not valid for employment" obtained for a federally funded benefit. A qualifying child without a valid SSN is not counted in figuring the credit.</li>
+        <li><b>Investment income</b> of $12,200 or less — interest (even tax-exempt), dividends, capital gains, rents.</li>
+      </ol>
+      <div>
+        <div class="box warn"><span class="lbl">Common error</span>A joint return where one spouse has an ITIN. No EITC — both spouses need SSNs. (The child tax credit needs only one spouse's SSN — a difference worth remembering.)</div>
+        <div class="box term"><span class="lbl">Term</span><b>Investment income</b>: money earned by money, not by work — interest, dividends, capital gains. A card that says "valid for work only with INS or DHS authorization" is still a valid SSN for the credit while that authorization is valid.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — the SSN gate</h2>
+    <p class="sub">Multiple choice. Tabs G and I</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 3</span>Rafael (ITIN) and Carla (SSN, a U.S. citizen) file jointly. Their daughter Sofia, 6, has an SSN and lived with them all year. Wages: &#36;24,000. Which credits can they claim for Sofia?</p>
+      <ul class="choices">
+        <li><b>A.</b> Child tax credit and earned income credit</li>
+        <li class="correct"><b>B.</b> Child tax credit only</li>
+        <li><b>C.</b> Earned income credit only</li>
+        <li><b>D.</b> Neither</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Child tax credit: the child has an SSN, and Carla has an SSN and is a U.S. citizen (Schedule 3-A), so they are eligible; with no tax on &#36;24,000 of wages, it reaches them as the additional child tax credit. Earned income credit: <em>both</em> spouses on a joint return need SSNs — Rafael's ITIN disqualifies the couple.</p>
+        <p class="look">Look it up: Pub 4012, Tab I — "Summary of EIC Eligibility Requirements" (footnote 1); Tab G, Child Tax Credit.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Earned income credit</p>
+    <h2>With a qualifying child</h2>
+    <p class="sub">Almost the Lecture 3 tests — with two differences that matter</p>
+    <div class="cols">
+      <div>
+        <table class="xs">
+          <caption>Qualifying child for the earned income credit</caption>
+          <thead><tr><th scope="col">Test</th><th scope="col">Requirement</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Relationship</th><td>Son, daughter, stepchild, eligible foster child, sibling, half- or step-sibling, or a descendant of any</td></tr>
+            <tr><th scope="row">Age</th><td>Under 19, or under 24 and a full-time student, and younger than the taxpayer (or spouse); or any age if permanently and totally disabled</td></tr>
+            <tr><th scope="row">Residency</th><td>Lived with the taxpayer <b>in the United States</b> more than half the year</td></tr>
+            <tr><th scope="row">Joint return</th><td>Not filing a joint return (refund-only exception)</td></tr>
+            <tr><th scope="row">SSN</th><td>Valid for employment, issued by the due date</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">The two differences</span>
+          <ul>
+            <li><b>No support test.</b> A child who paid more than half their own support can still be an EITC qualifying child.</li>
+            <li><b>The child need not be the taxpayer's dependent</b> (a married child must be one the taxpayer can claim as a dependent, or could but for a release to the other parent) — but if two people could claim the child, the tie-breaker rules (Lecture 3) decide who gets the EITC, and the noncustodial parent never does, Form 8332 or not.</li>
+          </ul>
+        </div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab I — "EIC With a Qualifying Child."</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — a disabled adult child</h2>
+    <p class="sub">Multiple choice. Tab I</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 4</span>Ruth, 61, is single and earned &#36;22,000 in wages. Her son Marcus, 34, is permanently and totally disabled and lived with her all year. Both have SSNs. Can Marcus be Ruth's qualifying child for the earned income credit?</p>
+      <ul class="choices">
+        <li><b>A.</b> No — he is too old to be a qualifying child</li>
+        <li><b>B.</b> No — he receives disability benefits</li>
+        <li class="correct"><b>C.</b> Yes — a permanently and totally disabled child of any age can qualify</li>
+        <li><b>D.</b> Only if Ruth pays more than half of his support</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> The age test is met at any age when the child is permanently and totally disabled, and the earned income credit has no support test.</p>
+        <p class="look">Look it up: Pub 4012, Tab I — "EIC With a Qualifying Child," step 3.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Earned income credit</p>
+    <h2>Without a qualifying child</h2>
+    <p class="sub">A smaller credit, with an age window</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Not married filing separately, and not a married person filing as head of household.</li>
+        <li>Age <b>25 to 64</b> at the end of the year (on a joint return, at least one spouse).</li>
+        <li>Main home in the United States for more than half the year — for both spouses on a joint return.</li>
+        <li>Cannot be claimed as anyone's dependent, and is not anyone's qualifying child — in both, unless that other person is not required to file and either does not file or files only to get back income tax withheld or estimated tax.</li>
+        <li>Earned income and AGI below <b>$19,540</b> ($26,820 joint); maximum credit <b>$664</b>.</li>
+      </ol>
+      <div>
+        <div class="box term"><span class="lbl">Birthdays on January 1</span>A person who turns 25 on January 1 counts as 25 on the December 31 before. A person who turns 65 on January 1 still counts as 64 on December 31.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab I — "EIC Without a Qualifying Child."</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — who qualifies without a child?</h2>
+    <p class="sub">Multiple choice. Tab I</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 5</span>None of these taxpayers has a qualifying child, and each has wages well under the income limit and lived in the U.S. all year. Who can claim the earned income credit?</p>
+      <ul class="choices">
+        <li><b>A.</b> Ellen, 67, single</li>
+        <li class="correct"><b>B.</b> Walt, 66, and June, 52, filing jointly</li>
+        <li><b>C.</b> Sam, 30, single, whom his parents claim as a dependent</li>
+        <li><b>D.</b> Ivy, 23, single, a full-time worker</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> On a joint return only one spouse must be 25–64, and June is. Ellen is too old, Ivy too young, and Sam is someone's dependent.</p>
+        <p class="look">Look it up: Pub 4012, Tab I — "EIC Without a Qualifying Child," steps 1 and 2.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Earned income credit</p>
+    <h2>Due diligence and the disallowance rules <span class="part">1 of 2</span></h2>
+    <p class="sub">Why EITC questions on the intake sheet are asked twice</p>
+    <div class="cols">
+      <div>
+        <h3>What the preparer must do</h3>
+        <ul class="tight">
+          <li>Ask, and record, how many months each child lived with the taxpayer and where</li>
+          <li>Ask who else lived in the home and whether anyone else could claim the child</li>
+          <li>Confirm every name and SSN from the card, a copy, or another accepted SSA document</li>
+          <li>Ask about all income, including cash pay — it may be wages (a household employee with no W-2) or self-employment (Advanced)</li>
+        </ul>
+        <p class="note">The Due Diligence Worksheet in TaxSlayer is not required for volunteers; the questions above still are.</p>
+      </div>
+      <div>
+        <h3>Common EIC filing errors</h3>
+        <ul class="tight">
+          <li>Claiming a child who does not meet the residency and relationship tests</li>
+          <li>Married taxpayers incorrectly filing as single or head of household</li>
+          <li>Reporting income wrongly, especially self-employment income</li>
+          <li>Wrong Social Security numbers</li>
+          <li><b>Not</b> claiming a qualifying child because the child is not a dependent</li>
+        </ul>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab I — "Common EIC Filing Errors."</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Earned income credit</p>
+    <h2>Due diligence and the disallowance rules <span class="part">2 of 2</span></h2>
+    <p class="sub">If the IRS disallowed the credit before</p>
+    <div class="cols w64">
+      <ul>
+        <li>A taxpayer whose EITC was reduced or denied must attach <b>Form 8862</b> to claim it again — not after a math or clerical error; not once a later claim with Form 8862 was allowed and the credit was not reduced or denied again; and not when now claiming it without a qualifying child after it was reduced or denied only because a child did not qualify. The AOTC and the child tax credits (child tax credit, additional child tax credit, credit for other dependents) have their own Form 8862 rules</li>
+        <li>Reckless or intentional disregard of the rules brings a <b>2-year</b> ban; fraud, <b>10 years</b>. The same bans apply to the AOTC and those child tax credits</li>
+        <li>Ask: "Has the IRS ever reduced or denied your earned income credit, child tax credit, additional child tax credit, credit for other dependents or American opportunity credit?" — a follow-up to the intake sheet's question about a disallowed credit</li>
+      </ul>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>The taxpayer will have had an IRS letter about the reduction or denial. An e-filed return that needs Form 8862 and lacks it is rejected. During a ban the credit cannot be claimed at all.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab I — "Common EIC Filing Errors" and "Disallowance of Certain Credits."</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 3 — Payments, refund, balance due ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Payments</p>
+    <h2>Payments — the running total from Lecture 4</h2>
+    <p class="sub">One total from every document. Find every box</p>
+    <div class="cols w64">
+      <div>
+        <table class="sm">
+          <caption>Worked example — total federal income tax withheld from four documents</caption>
+          <thead><tr><th scope="col">Document and box</th><th scope="col" class="n">Withheld</th></tr></thead>
+          <tbody>
+            <tr class="frag"><td>W-2 (taxpayer), box 2</td><td class="n">&#36;2,480</td></tr>
+            <tr class="frag"><td>W-2 (spouse), box 2</td><td class="n">&#36;1,720</td></tr>
+            <tr class="frag"><td>1099-R, box 4</td><td class="n">&#36;2,050</td></tr>
+            <tr class="frag"><td>1099-DIV, box 4</td><td class="n">&#36;300</td></tr>
+            <tr class="tot frag"><td>Total federal income tax withheld</td><td class="n">&#36;6,550</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Not included: W-2 box 4 (Social Security tax) and box 6 (Medicare tax) — never income-tax withholding.</p>
+      </div>
+      <div>
+        <div class="box warn"><span class="lbl">Common error</span>Adding W-2 box 4 or box 6 to the withholding. Those are payroll taxes, not income-tax withholding. Only when one person's two or more employers together withheld more Social Security tax than the yearly maximum does the extra come back, as a Schedule 3 credit — figured for each spouse separately. An employer that alone withheld too much corrects it itself.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab H — "Payments and Estimates"; Form 1040 lines 25a–25c.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Refund</p>
+    <h2>Getting the refund to the taxpayer</h2>
+    <p class="sub">Direct deposit is fastest and safest — if the numbers are right</p>
+    <div class="cols w64">
+      <div>
+        <ul class="tight">
+          <li><b>Direct deposit</b> — routing and account numbers read from a <em>check</em> or the bank's own documents, never from a deposit slip or memory. Checking or savings; a prepaid debit card with a routing number also works.</li>
+          <li>The routing number has 9 digits. The account number has up to 17 characters; the 16 digits on a debit card are <b>not</b> the account number.</li>
+          <li>The account is in the <b>taxpayer's name</b> (or the spouse's, on a joint return) — <b>never a volunteer's account</b> or the site's.</li>
+          <li>Numbers not taken from a check go through the site's verification procedure. A credit union: the taxpayer confirms its direct-deposit routing number.</li>
+        </ul>
+        <div class="box warn"><span class="lbl">Common error</span>One wrong digit can get the deposit rejected, delay the refund, or send it to someone else's account, and the IRS is not responsible for a refund lost that way. The quality reviewer checks the numbers on the return against the source; the taxpayer confirms them.</div>
+      </div>
+      <div>
+        <figure class="illus sm">
+          <img src="images/L06/fig-6-4-direct-deposit-phone.webp" alt="Two hands hold a smartphone showing a plain banking screen with a teal checkmark: the refund goes straight into the taxpayer's own account.">
+          <figcaption>Read the numbers from the bank, confirm them twice.</figcaption>
+        </figure>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab K — "Pointers for Direct Deposit of Refunds."</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Refund</p>
+    <h2>Getting the refund to the taxpayer</h2>
+    <p class="sub">Split refunds: up to three accounts on Form 8888</p>
+    <div class="cols">
+      <div>
+        <ul class="tight">
+          <li><b>Split refund</b> — up to <b>three</b> accounts (Form 8888 — the software prepares it in e-file). Handy for putting part into savings. Not allowed when the return includes Form 8379 (injured spouse).</li>
+          <li>In TaxSlayer, Form 8888 is part of the e-file section; the site administrator turns on "Offer 8888."</li>
+          <li>At most <b>three refunds</b> can be deposited into one account or prepaid card; a fourth comes as a paper check.</li>
+        </ul>
+        
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab K — "Split Refund Option"; Pub 4491, refund lesson (accounts and adjustments).</div>
+      </div>
+      <div>
+        <table class="sm">
+          <caption>Example: a &#36;900 refund split three ways is cut by &#36;400 (an IRS correction or a past-due federal tax)</caption>
+          <thead><tr><th scope="col">Account</th><th scope="col" class="n">Asked for</th><th scope="col" class="n">Received</th></tr></thead>
+          <tbody>
+            <tr><td>1 · Checking</td><td class="n">&#36;300</td><td class="n frag" data-step="3">&#36;300</td></tr>
+            <tr><td>2 · Savings</td><td class="n">&#36;300</td><td class="n frag" data-step="2">&#36;200</td></tr>
+            <tr><td>3 · Savings</td><td class="n">&#36;300</td><td class="n frag" data-step="1">0</td></tr>
+          </tbody>
+        </table>
+        <p class="note frag" data-step="4">The IRS cuts from the bottom up: the last account loses its &#36;300 first, then account 2 loses &#36;100. Account 1 is untouched. Other debts (state tax, child support, student loans) are taken in a different order: from the account listed first on the Treasury payment file (lowest routing number).</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Refund</p>
+    <h2>Which form does what?</h2>
+    <p class="sub">Forms at the end of the return — and one new form that is not a refund form</p>
+    <table class="sm">
+      <caption>Forms you will see when finishing a return</caption>
+      <thead><tr><th scope="col">Form</th><th scope="col">What it does</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Form 8888</th><td>Allocation of Refund: splits a direct-deposit refund among up to three accounts</td></tr>
+        <tr><th scope="row">Form 1040-V</th><td>Payment voucher mailed with a check or money order for a balance due</td></tr>
+        <tr><th scope="row">Form 9465</th><td>Installment agreement request: pay a balance due over time</td></tr>
+        <tr><th scope="row">Form 1040-ES</th><td>Estimated tax vouchers for next year</td></tr>
+        <tr><th scope="row">Form 8879</th><td>The taxpayer's signature authorizing the e-file</td></tr>
+        <tr><th scope="row">Form 4547</th><td>Trump Account Election(s): an election for a child's Trump account (a new savings account for children). <b>Not</b> a refund form</td></tr>
+      </tbody>
+    </table>
+    
+    <div class="cols w64">
+      <div class="box new"><span class="lbl">New for 2026</span><b>Form 4547</b> is a new form on the Scope of Service chart. A refund split between accounts needs Form 8888, not Form 4547.</div>
+      <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Scope of Service chart (Forms 4547, 8888); Tab K.</div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Balance due</p>
+    <h2>Balance due — and how to avoid the next one</h2>
+    <p class="sub">Preventing next year's — both, or either</p>
+    <div class="cols w64">
+      <div>
+        <ul class="tight">
+          <li><b>Increase withholding</b>: a new Form <b>W-4</b> with the employer; Form <b>W-4P</b> for periodic pension or annuity payments; Form <b>W-4R</b> for nonperiodic payments and eligible rollover distributions; Form <b>W-4V</b> to withhold a flat percentage from Social Security (7, 10, 12 or 22%) or 10% from unemployment</li>
+          <li><b>Make estimated tax payments</b> with Form 1040-ES, four times a year — for income with no withholding (interest, dividends, self-employment). TaxSlayer prints the vouchers.</li>
+          <li>Point the taxpayer to the IRS Tax Withholding Estimator</li>
+        </ul>
+        <div class="box warn"><span class="lbl">Scope</span>The estimated tax penalty (Form 2210) is out of scope.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab K — "Balance Due Returns" and "Estimated Tax Payments"; Tab H — "Payments and Estimates."</div>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L06/fig-6-6-paycheck-jar.webp" alt="Small coins drop from a row of pay envelopes into one jar during the year; a calm person sets the full jar beside a closed envelope.">
+        <figcaption>A little set aside from each payment avoids a big bill at filing time.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — avoiding next year's balance due</h2>
+    <p class="sub">Multiple choice. Tab K</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 6</span>Harold, 68, owes &#36;900 this year because no tax is withheld from his monthly pension. He asks how to avoid owing next year. What is the best advice?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> Give the pension payer a Form W-4P to have tax withheld, or make estimated payments</li>
+        <li><b>B.</b> Give his former employer a new Form W-4</li>
+        <li><b>C.</b> File Form 4547 with next year's return</li>
+        <li><b>D.</b> Nothing can be done; retirees always owe</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> Pension withholding is set on Form W-4P with the pension payer; estimated tax (Form 1040-ES) also works. Form W-4 is for wages from a current employer.</p>
+        <p class="look">Look it up: Pub 4012, Tab K — "How Can a Taxpayer Avoid a Balance Due in the Future?"</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 4 — One return, end to end ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 4 · The Nguyens</p>
+    <h2>The Nguyens — facts and documents</h2>
+    <p class="sub">Read the intake sheet the way the site would</p>
+    <div class="cols w64">
+      <ul>
+        <li>Minh (34) and Linh (33), married, lived together all year, both SSNs, U.S. citizens.</li>
+        <li>Children Bao (15) and An (9), both SSNs, at home all year, fully supported.</li>
+        <li>Minh's W-2: wages &#36;21,000, federal withholding &#36;640. Linh's W-2: wages &#36;8,000, withholding &#36;210.</li>
+        <li>1099-INT from their credit union: &#36;45 of interest.</li>
+        <li>No other income, no Marketplace insurance, no education expenses; they rent.</li>
+      </ul>
+      <figure class="illus sm">
+        <img src="images/L06/fig-6-3-family-of-four.webp" alt="Two parents, a teenager and a young child holding a piggy bank stand in front of a modest house: the working family whose return is prepared end to end.">
+        <figcaption>Two working parents, two children, one return.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · The Nguyens</p>
+    <h2>The Nguyens — down Form 1040</h2>
+    <p class="sub">Credits. With zero tax, only the refundable ones pay</p>
+    <div class="cols">
+      <table class="sm">
+        <caption>The credit lines</caption>
+        <thead><tr><th scope="col">Line</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag" data-step="1"><td>19 · Child tax credit, 2 × $2,200 — nonrefundable, but tax is already 0</td><td class="n">0 used</td></tr>
+          <tr class="frag" data-step="4"><td>28 · Additional child tax credit — with two children, the smallest of the three amounts</td><td class="n">$3,400</td></tr>
+          <tr class="frag" data-step="5"><td>27a · Earned income credit — two children, joint; earned income &#36;29,000 and AGI &#36;29,045 are both on the plateau (below $31,160)</td><td class="n">$7,316</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <table class="sm">
+          <caption>Additional child tax credit: the smallest of three</caption>
+          <thead><tr><th scope="col">Amount</th><th scope="col" class="n">Value</th></tr></thead>
+          <tbody>
+            <tr class="frag strike" data-step="2" data-on="3"><td>Child tax credit not used: 2 × $2,200</td><td class="n">$4,400</td></tr>
+            <tr class="frag strike" data-step="2" data-on="3"><td>15% × (&#36;29,000 − $2,500)</td><td class="n">$3,975</td></tr>
+            <tr class="frag glow" data-step="2" data-on="3"><td>2 × $1,700, the refundable cap per child</td><td class="n">$3,400</td></tr>
+          </tbody>
+        </table>
+        <p class="note frag" data-step="6">Refundable credits: $10,716 — on a return with no tax at all.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · The Nguyens</p>
+    <h2>The Nguyens — down Form 1040</h2>
+    <p class="sub">Payments and the refund</p>
+    <table class="sm">
+      <caption>Form 1040, from total tax to the refund</caption>
+      <thead><tr><th scope="col">Line</th><th scope="col">What goes there</th><th scope="col" class="n">Amount</th></tr></thead>
+      <tbody>
+        <tr><td>24a · Total tax</td><td>Tax minus nonrefundable credits, plus other taxes</td><td class="n">0</td></tr>
+        <tr class="frag"><td>25a · Federal income tax withheld, Forms W-2</td><td>&#36;640 + &#36;210</td><td class="n">&#36;850</td></tr>
+        <tr class="frag"><td>27a · Earned income credit</td><td>Two children, on the plateau</td><td class="n">$7,316</td></tr>
+        <tr class="frag"><td>28 · Additional child tax credit</td><td>2 × $1,700</td><td class="n">$3,400</td></tr>
+        <tr class="sub frag"><td>32a · Refundable credits</td><td>27a + 28</td><td class="n">$10,716</td></tr>
+        <tr class="sub frag"><td>32b · Amount from Schedule 3-A, subtracted</td><td>Eligible, no opt-out: 0</td><td class="n">0</td></tr>
+        <tr class="sub frag"><td>32c · Line 32a − line 32b</td><td>Nothing taken off</td><td class="n">$10,716</td></tr>
+        <tr class="sub frag"><td>33 · Total payments</td><td>Withholding (25d) + line 26 (0) + line 32c</td><td class="n">$11,566</td></tr>
+        <tr class="frag"><td>34 · Amount overpaid</td><td>Line 33 − line 24c (= 24a here)</td><td class="n">$11,566</td></tr>
+        <tr class="tot frag"><td>35a · Refund</td><td>By direct deposit</td><td class="n">$11,566</td></tr>
+      </tbody>
+    </table>
+    <p class="note frag">Total payments and refundable credits $11,566, all of it refunded — on &#36;29,045 of income.</p>
+  </section>
+
+  <!-- ===================== Wrap-up (written for the class version) ===================== -->
+
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Four things to take away, and where the details are</p>
+    <ol class="steps">
+      <li><b>One education credit per student.</b> The American opportunity credit (up to $2,500, 40% refundable) for a student in a program leading to a degree or other recognized credential, at least half-time, who had not finished four years of college before the year; if not, check the lifetime learning credit (20%, up to $2,000 a return). Count tuition, required fees and, for the AOTC, course materials, minus tax-free scholarships and any refund of these expenses received before filing that box 1 does not already show; living costs never count.</li>
+      <li><b>The earned income credit is a set of gates.</b> Earned income, an SSN valid for employment for the taxpayer and the spouse on a joint return, investment income of $12,200 or less; then a qualifying child (no support test), or age 25 to 64 without one. Ask the residency and household questions every time.</li>
+      <li><b>Payments are found, not guessed.</b> Add the federal income tax withheld from every document, never Social Security or Medicare tax. Refundable credits are paid even when the tax is zero.</li>
+      <li><b>Finish with the taxpayer's money.</b> Direct-deposit numbers come from the bank's own documents, up to three accounts on Form 8888; a balance due is paid by the deadline and prevented with Form W-4, W-4P or estimated tax.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">The details</span>This class version leaves out some slides, such as who claims a student's credit, the scholarship worked example, the rest of the earned income credit gates and the tie-breakers, other credits and Schedule 3-A, paper checks and refund timing, paying a balance due this year, the Nguyens' first lines and finishing steps, and the mixed review of Lectures 1 to 5, and has fewer practice questions. Every topic, with more practice, is in <a href="l06-credits-and-refund.html">the full version of Lecture 6</a>; all but the finishing steps (Textbook Chapters 1 and 7) and the mixed review are also in <a href="../textbook/ch06.html">Textbook Chapter 6, Credits, Payments, and the Refund</a>.</div>
+  </section>
+
+</div>
+<script src="_assets/vita.js"></script>
+</body>
+</html>

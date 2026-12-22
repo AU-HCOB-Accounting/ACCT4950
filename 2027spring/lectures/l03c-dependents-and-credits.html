@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VITA Lecture 3 (class) — Dependents and the Credits They Unlock</title>
+<meta name="description" content="ACCT 4950 VITA Lecture 3, class version: qualifying child and relative, tie-breakers, divorced parents, the child tax credit family, and the care credit.">
+<link rel="stylesheet" href="_assets/vita.css">
+</head>
+<body data-tag="ACCT 4950 · VITA · Lecture 3 · class version">
+<div id="stage">
+
+  <!-- Condensed class deck (75 minutes). Each PICK line copies that slide of src/L03.html at build time:
+       fix a picked slide in L03.html, never here. The title after "|" must match the slide's heading. -->
+
+  <!-- ===================== Opening ===================== -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 4950 · Service Learning in Tax (VITA)</p>
+      <h1>Dependents and the Credits <span class="soft">They Unlock</span></h1>
+      <p class="c-sub">Lecture 3 — who counts as a dependent, and the credits that follow</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Lecture 3 · Dependents and credits</p>
+    <h2>Today</h2>
+    <p class="sub">Who counts as a dependent — and the credits that follow directly from the answer</p>
+    <div class="cols w64">
+      <div>
+        <ol class="steps">
+          <li>Run the five <b>qualifying child</b> tests and the four <b>qualifying relative</b> tests from Pub 4012 Tab C.</li>
+          <li>Settle a conflict: <b>tie-breaker rules</b> and the special rule for <b>divorced or separated parents</b>.</li>
+          <li>Compute the <b>child tax credit</b> ($2,200), its refundable part ($1,700), and the <b>credit for other dependents</b> ($500).</li>
+          <li>Apply the <b>SSN rules</b> that decide which credit a mixed-status family can get.</li>
+          <li>Decide whether a family gets the <b>child and dependent care credit</b>, and at what 2026 rate.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>Where we are on the map</h3>
+        <ol class="ladder">
+          <li class="dim">Who files, and as what? <span class="op">L2</span></li>
+          <li class="dim">Total income → adjustments → AGI <span class="op">L4–5</span></li>
+          <li class="dim">Standard deduction → taxable income → tax <span class="op">L2, L5</span></li>
+          <li class="hi">minus Credits — child tax credit, credit for other dependents, child and dependent care credit <span class="op">today</span></li>
+          <li class="dim">Payments → refund <span class="op">L6</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 1 — Who is a dependent? ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Who is a dependent?</p>
+    <h2>The one-page algorithm</h2>
+    <p class="sub">Every dependent question follows this order</p>
+    <ol class="flow">
+      <li><b>1. Three tests for everyone</b>Dependent taxpayer · joint return · citizen or resident</li>
+      <li class="hi"><b>2. Qualifying child?</b>Relationship · age · residency · support · not filing jointly</li>
+      <li><b>3. If not — qualifying relative?</b>Not anyone's QC · member of household or relationship · gross income · support</li>
+      <li class="go"><b>4. Dependent</b>Then ask which credits: CTC, ODC, EITC, HOH, child care…</li>
+    </ol>
+    <div class="cols">
+      <div class="box term"><span class="lbl">Term</span><b>Dependent</b> — a person who meets either the <span class="term">qualifying child</span> (QC) tests or the <span class="term">qualifying relative</span> (QR) tests for the taxpayer. The two sets of tests are different; a person who fails QC may still be a QR.</div>
+      <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Overview (p.&nbsp;C&#8209;3), then Table 1: All Dependents (pp.&nbsp;C&#8209;4–C&#8209;5) and Table 2: Qualifying Relative Dependents (p.&nbsp;C&#8209;6).</div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Qualifying child</p>
+    <h2>Qualifying child — test 1: relationship</h2>
+    <p class="sub">Who can be a qualifying child at all</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">Your son, daughter, stepchild, or eligible foster child; your brother, sister, half- or step-sibling; <b>or a descendant of any of them</b> (grandchild, niece, nephew).</p>
+        <ul class="tight">
+          <li>An <b>adopted child</b> is always treated as your own child — including a child lawfully placed with you for legal adoption.</li>
+          <li>An adopted brother or sister is your brother or sister.</li>
+          <li>Not on the list: cousins, aunts and uncles, parents, a partner's child. Some of them may still be <b>qualifying relatives</b>.</li>
+        </ul>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Table 1, step 5 and footnote 4 (p.&nbsp;C&#8209;5).</div>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L03/fig-3-1-family-tree.webp" alt="A simple family tree of portrait icons: two grandparents at the top, two parents in the middle, three children and a niece at the bottom, joined by thin lines.">
+        <figcaption>Children, siblings, and their descendants. Not cousins, not a partner's child.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Qualifying child</p>
+    <h2>Qualifying child — test 2: age</h2>
+    <p class="sub">Any one of three, checked on December 31</p>
+    <div class="cols">
+      <div>
+        <ul class="tight">
+          <li>Under <b>19</b> at the end of the year, or</li>
+          <li>Under <b>24</b> at the end of the year and a <b>full-time student</b>, or</li>
+          <li><b>Any age</b> if permanently and totally disabled at any time during the year.</li>
+        </ul>
+        <p>And the child must be <b>younger than the taxpayer</b> (or the taxpayer's spouse if filing jointly) — unless disabled.</p>
+        <p><span class="term">Full-time student</span> — enrolled for the number of hours or classes the school calls full time, for some part of five calendar months of the year.</p>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Table 1, step 6 and footnote 1 (pp.&nbsp;C&#8209;4–C&#8209;5); Tab R glossary.</div>
+      </div>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Permanently and totally disabled</b> — cannot engage in any substantial gainful activity because of a physical or mental condition, and a doctor says the condition has lasted or will last at least a year, or can lead to death.</div>
+        <div class="box warn"><span class="lbl">Common error</span>A 19-year-old who is not a student fails the age test on the last day of the year — even if they were 18 for most of it. Check the age <em>at December 31</em>.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Qualifying child</p>
+    <h2>Qualifying child — test 3: residency</h2>
+    <p class="sub">Lived with the taxpayer more than half the year. Residency is the one the IRS audits most</p>
+    <ul>
+      <li>The child lived with the taxpayer for <b>more than half the year</b>.</li>
+      <li><b>Temporary absences count as time at home</b>: school, vacation, illness or medical care, business, military service, detention or incarceration, and institutional care for a child who is permanently and totally disabled.</li>
+      <li>A child <b>born or who died during the year</b> counts as living with you all year if your home was the child's home for more than half the time the child was alive.</li>
+      <li>A child placed with you for adoption, or an eligible foster child, passes if your home was the child's main home for more than half the time since the placement.</li>
+      <li>Parents who live apart: the <b>custodial parent</b> rule in Part 2 decides which parent meets this test.</li>
+    </ul>
+    <div class="cols">
+      <div class="box warn"><span class="lbl">Common error</span>Writing down "all the time." Ask for months. School or medical records with the address are what the IRS asks for.</div>
+      <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Table 1, step 7 and footnote 2 (pp.&nbsp;C&#8209;4–C&#8209;5).</div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Qualifying child</p>
+    <h2>Qualifying child — tests 4 and 5: support and joint return</h2>
+    <p class="sub">The child's own money, and the child's own return</p>
+    <div class="cols">
+      <div>
+        <h3>Support test</h3>
+        <p>The child did <b>not</b> provide more than half of <b>their own</b> support. Scholarships a full-time student receives are <em>not</em> counted as support the student provided.</p>
+        <p>Social Security benefits the child receives and spends on their own support <em>do</em> count as support the child provided.</p>
+        <h3>Joint return test</h3>
+        <p>The child is not filing a joint return for the year — unless the joint return is filed only to claim a refund of income tax withheld or estimated tax paid and neither spouse would owe tax on separate returns.</p>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">Notice the direction</span>For a qualifying child the question is what the <em>child</em> paid toward their own support — <b>not</b> whether the taxpayer paid more than half. The taxpayer-pays-more-than-half test belongs to qualifying relatives.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Table 1, steps 3 and 8 and footnote 3 (pp.&nbsp;C&#8209;4–C&#8209;5), and the "Worksheet for Determining Support" (p.&nbsp;C&#8209;9).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Qualifying relative</p>
+    <h2>Qualifying relative — the four tests</h2>
+    <p class="sub">The catch-all for parents, adult children, and people who live with the taxpayer all year</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li><b>Not a qualifying child</b> of the taxpayer or of anyone else. (A child is not someone else's QC if that person does not have to file and either does not file or files only to get back income tax withheld or estimated tax paid.)</li>
+        <li><b>Member of household or relationship</b> — either lived with the taxpayer <b>all year</b> as a member of the household, <em>or</em> is related in a listed way: child or descendant, sibling or a sibling's child, parent or grandparent, aunt or uncle, or a step- or in-law relative. Cousins are not on the list. Relationships by marriage do not end with death or divorce.</li>
+        <li><b>Gross income</b> for the year less than <b>$5,300</b>.</li>
+        <li><b>Support</b> — the taxpayer provided <b>more than half</b> of the person's total support.</li>
+      </ol>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>A parent does not have to live with the taxpayer; the relationship alone satisfies test 2. An unrelated partner must have lived in the home for the <em>entire</em> year.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Table 2, "Qualifying Relative Dependents" (pp.&nbsp;C&#8209;6–C&#8209;7).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Qualifying relative</p>
+    <h2>Qualifying relative — the gross income test</h2>
+    <p class="sub">Less than $5,300 of income that is not exempt from tax</p>
+    <div class="cols">
+      <div>
+        <ul>
+          <li><span class="term">Gross income</span> here means income that is <b>not exempt from tax</b> — wages, interest, taxable pensions, rents.</li>
+          <li>Tax-exempt income is left out: SSI, a tax-free scholarship, tax-exempt interest.</li>
+          <li><b>Social Security does not count</b> — unless the person is married filing separately and lived with the spouse during the year, or half the benefits plus other gross income and tax-exempt interest is more than $25,000 ($32,000 if MFJ).</li>
+          <li>For a permanently and totally disabled person, pay from a sheltered workshop is left out only when medical care is the main reason for being there (a rare case: ask the coordinator).</li>
+        </ul>
+      </div>
+      <div>
+        <div class="box new"><span class="lbl">New for 2026</span>The gross income limit is <b>$5,300</b> for 2026. It is adjusted for inflation every year — always check the current Pub 4012.</div>
+        <div class="box emph"><span class="lbl">Remember</span>A parent living on Social Security alone usually has zero gross income for this test. For such a parent, the support test is the hard one.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Table 2, step 4 and footnote 3 (pp.&nbsp;C&#8209;6–C&#8209;7); Important Changes p. iii.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — dependent or not?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 1</span>Ben turned 19 in March 2026. He finished high school in 2025 and was not a student at any time in 2026. Ben is not permanently and totally disabled. He lived with his mother all year and earned &#36;4,800 at a warehouse; she paid all household costs and more than half of his support. Ben is his mother's:</p>
+      <ul class="choices">
+        <li><b>A.</b> Qualifying child</li>
+        <li class="correct"><b>B.</b> Qualifying relative</li>
+        <li><b>C.</b> Not a dependent — he had income</li>
+        <li><b>D.</b> Not a dependent — he is over 18</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Not a qualifying child: 19 at year end, not a student, not disabled. A qualifying relative: not anyone's QC, her son, &#36;4,800 of gross income is under $5,300, and she paid over half his support. She gets the $500 credit for other dependents (and head of household if unmarried).</p>
+        <p class="look">Look it up: Pub 4012, Tab C, Table 1 and Table 2.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 2 — When two people can claim the same child ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 2 · One child, one taxpayer</p>
+    <h2>One child, one taxpayer</h2>
+    <p class="sub">Six benefits travel with a qualifying child — and all six go to the same person</p>
+    <div class="cols w64">
+      <div>
+        <h3>The six benefits</h3>
+        <ul class="tight">
+          <li>Child tax credit and additional child tax credit</li>
+          <li>Credit for other dependents</li>
+          <li>Head of household filing status</li>
+          <li>Earned income credit</li>
+          <li>Child and dependent care credit</li>
+          <li>Exclusion from income for dependent care benefits (Form W-2, box 10)</li>
+        </ul>
+        <div class="box key"><span class="lbl">Rule</span>Two eligible people may agree on who claims the child (a non-parent only if their AGI beats the parent's); if both claim, the tie-breaker decides. Either way one person takes <b>all</b> the child-related benefits. The divorced-parents rule is the single exception.</div>
+      </div>
+      <div>
+        <figure class="illus sm">
+          <img src="images/L03/fig-3-3-three-generations.webp" alt="A grandmother, a mother and a young child sit together on the porch step of one house, smiling.">
+          <figcaption>Grandmother and mother in one home: the mother has first claim.</figcaption>
+        </figure>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — "Qualifying Child of More Than One Person" (p.&nbsp;C&#8209;4); also repeated in Tab I for the EITC.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Tie-breaker rules</p>
+    <h2>Tie-breaker rules — one rule at a time</h2>
+    <p class="sub">When both people claim the same child, read from the top; the first rule that fits decides</p>
+    <div class="cols w64">
+      <ul class="tree">
+        <li class="frag"><span class="q">Only one claimant is the child's parent?</span> <span class="ans go">The parent</span></li>
+        <li class="frag"><span class="q">The parents file a joint return together?</span> <span class="ans go">The parents</span></li>
+        <li class="frag"><span class="q">Both parents claim, not filing jointly?</span> The parent the child lived with <b>longer</b>; if the time was equal, the parent with the <b>higher AGI</b>.</li>
+        <li class="frag"><span class="q">No parent can claim the child?</span> The person with the <b>highest AGI</b>.</li>
+        <li class="frag"><span class="q">A parent could claim, but no parent does?</span> The person with the highest AGI — <b>only if</b> it is higher than the AGI of every parent who could claim the child.</li>
+      </ul>
+      <div>
+        <div class="box emph"><span class="lbl">Remember</span>Parent first. Then time. Then AGI.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — "Qualifying Child of More Than One Person," Tiebreaker Rules (p.&nbsp;C&#8209;4).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — tie-breakers</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 2</span>Grace (AGI &#36;41,000) and her mother Ida (AGI &#36;29,000) live together with Grace's 6-year-old son Leo all year. Both want to claim Leo. Who may?</p>
+      <ul class="choices">
+        <li class="correct"><b>A.</b> Grace — a parent always wins the tie-breaker over a non-parent who wants to claim</li>
+        <li><b>B.</b> Ida — grandparents may claim grandchildren</li>
+        <li><b>C.</b> Whoever has the lower AGI</li>
+        <li><b>D.</b> They may split: Grace takes the CTC, Ida takes the EITC</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>A.</b> Leo is a qualifying child of both. When one claimant is the parent, the parent claims. Ida could claim Leo only if Grace chose not to <em>and</em> Ida's AGI were higher than Grace's — it is not. Splitting benefits is never allowed except between divorced or separated parents.</p>
+        <p class="look">Look it up: Pub 4012, Tab C, Tiebreaker Rules (p.&nbsp;C&#8209;4).</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Divorced or separated parents</p>
+    <h2>Who may claim what when parents live apart</h2>
+    <p class="sub">The one situation where a child's benefits are split — and only in a fixed way</p>
+    <div class="cols w73">
+      <table class="sm">
+        <caption>Benefits of a child whose parents live apart</caption>
+        <thead><tr><th scope="col">Benefit</th><th scope="col">Custodial parent</th><th scope="col">Noncustodial parent</th></tr></thead>
+        <tbody>
+          <tr><td>Dependent; child tax credit or ODC</td><td>Yes — unless released</td><td>Only with a signed <b>Form 8332</b> from the custodial parent, attached to the return</td></tr>
+          <tr><td>Education credits for the child</td><td>Yes — unless released</td><td>With the release, if the other rules are met</td></tr>
+          <tr><td>Head of household</td><td>Yes, if the other tests are met</td><td><span class="no">Never</span></td></tr>
+          <tr><td>Earned income credit</td><td>Yes</td><td><span class="no">Never</span></td></tr>
+          <tr><td>Child and dependent care credit; dependent care benefits exclusion</td><td>Yes</td><td><span class="no">Never</span></td></tr>
+        </tbody>
+      </table>
+      <div>
+        <figure class="illus xs">
+          <img src="images/L03/fig-3-4-child-two-homes.webp" alt="A child with a backpack stands on a path between two small houses, with a calendar-like grid of empty squares floating above.">
+          <figcaption>Count nights. The parent with more nights is the custodial parent.</figcaption>
+        </figure>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab C — Table 3 (p.&nbsp;C&#8209;8) and the tiebreaker footnote (p.&nbsp;C&#8209;4); Tab G, p.&nbsp;G&#8209;7.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — divorced parents</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 3</span>Mateus and Clara divorced in 2021; together they provide all of Eli's support. Their son Eli, 9, spent 240 nights with Clara and the rest with Mateus. Clara signed Form 8332 for 2026, and Mateus attaches it to his return. Mateus pays for Eli's after-school program. Which benefit can Mateus claim for Eli?</p>
+      <ul class="choices">
+        <li><b>A.</b> Head of household filing status</li>
+        <li><b>B.</b> Earned income credit with a qualifying child</li>
+        <li class="correct"><b>C.</b> Child tax credit</li>
+        <li><b>D.</b> Child and dependent care credit for the after-school program</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> With the release, the noncustodial parent claims the dependent and the child tax credit. Head of household and the EIC stay with Clara, the custodial parent. The care credit is Clara's alone too, but only for care that she pays: Mateus pays the program, so his payments count for neither parent.</p>
+        <p class="look">Look it up: Pub 4012, Tab C, Table 3; Tab G, pp.&nbsp;G&#8209;14–G&#8209;15.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 3 — The child tax credit family ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Child tax credit</p>
+    <h2>Child tax credit — $2,200 per qualifying child</h2>
+    <p class="sub">The largest credit most families with young children receive. Seven tests, then a computation</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Qualifying child for the child tax credit — all seven must be true</caption>
+        <thead><tr><th scope="col">Test</th><th scope="col">Requirement</th></tr></thead>
+        <tbody>
+          <tr><td>Age</td><td><b>under age 17</b> at the end of 2026 (a child who turned 17 during the year does not qualify)</td></tr>
+          <tr><td>Relationship</td><td>Same list as the qualifying-child relationship test</td></tr>
+          <tr><td>Support</td><td>Child did not provide more than half of their own support</td></tr>
+          <tr><td>Dependent</td><td>The taxpayer claims the child as a dependent</td></tr>
+          <tr><td>Citizenship</td><td>U.S. citizen, U.S. national, or U.S. resident alien</td></tr>
+          <tr><td>Residency</td><td>Lived with the taxpayer more than half the year (divorced-parents rule can substitute)</td></tr>
+          <tr><td>SSN</td><td>Child has an <b>SSN valid for employment</b> issued before the return's due date</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <figure class="illus xs">
+          <img src="images/L03/fig-3-5-credit-jar.webp" alt="A parent lifts a small child; beside them a glass jar of coins carries a tag with a plain teal star.">
+        </figure>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G — "Child Tax Credit" (p.&nbsp;G&#8209;5) and Table 1 (p.&nbsp;G&#8209;7).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Child tax credit</p>
+    <h2>Child tax credit — the amount, and who needs an SSN</h2>
+    <p class="sub">Nonrefundable, phased out at high incomes, and the taxpayer now needs an SSN too</p>
+    <div class="cols">
+      <div>
+        <div class="box new"><span class="lbl">Changed by the 2025 law</span>Since 2025 the credit is <b>$2,200</b> per child (indexed for inflation in later years), and the <b>taxpayer also needs an SSN</b> valid for employment — on a joint return, at least one spouse; the other spouse needs an SSN or ITIN by the due date. The credit begins to phase out above $200,000 of modified AGI ($400,000 on a joint return).</div>
+        <div class="box term"><span class="lbl">Term</span>The child tax credit is <b>nonrefundable</b>: it can only reduce tax to zero. The part it cannot use may come back as the refundable <b>additional child tax credit</b> — next slide.</div>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Key point</span>
+          <ul>
+            <li><b>Schedule 8812</b> goes with every return that claims the child tax credit, the additional child tax credit, or the credit for other dependents. The software fills it from the dependent entries.</li>
+            <li>When the noncustodial parent claims the child under a release, only that parent may claim the child tax credit for the child.</li>
+            <li>Credit disallowed in an earlier year? Form 8862 may be needed (Tab I).</li>
+          </ul>
+        </div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G, pp.&nbsp;G&#8209;5 and G&#8209;7; Important Changes p. v.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Additional child tax credit — the refundable part</h2>
+    <p class="sub">When tax is too small to absorb the credit, up to $1,700 per child can still be refunded</p>
+    
+    <div class="cols w64">
+      <div>
+        <p>For one or two children, the refundable amount is the <b>smallest</b> of three numbers (with three or more, Schedule 8812 also allows an alternative based on Social Security and Medicare taxes paid):</p>
+        <ol class="steps">
+          <li>The child tax credit and the credit for other dependents <b>not used</b> against tax.</li>
+          <li><b>15% of earned income above $2,500</b>.</li>
+          <li><b>$1,700 × the number of qualifying children</b>.</li>
+        </ol>
+        <p class="note">Refunds that include the ACTC or the EIC cannot be issued before mid-February. A child's SSN issued after the due date cannot be used on an amended return to claim the ACTC.</p>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>Schedule 8812 does this arithmetic in the software. Your job is the inputs: number of qualifying children under age 17 with SSNs, and earned income.</div>
+        <div class="box new"><span class="lbl">New for 2026</span>The Form 1040 line 28 check box for refusing the ACTC is gone. A return claiming the EIC, the ACTC or the refundable AOTC now includes <b>Schedule 3-A</b> (Federal Public Benefit), where a taxpayer can also give up the refunded part of those credits. That part is paid only if the taxpayer (on a joint return, either spouse) is a U.S. citizen, U.S. national or qualified alien.</div>
+      </div>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G, p.&nbsp;G&#8209;6; Important Changes pp. vi–vii; p.&nbsp;B&#8209;5 (which schedules a return needs).</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Credit for other dependents</p>
+    <h2>Credit for other dependents — $500</h2>
+    <p class="sub">For every dependent who is not a child tax credit qualifying child</p>
+    <div class="cols">
+      <div>
+        <h3>Who it covers</h3>
+        <ul class="tight">
+          <li>A child who is <b>17 or older</b> (a 17-year-old, a college student of 20)</li>
+          <li>A dependent <b>parent</b> or other qualifying relative</li>
+          <li>A dependent child who has an <b>ITIN</b> instead of an SSN</li>
+        </ul>
+        <h3>Conditions</h3>
+        <ul class="tight">
+          <li>The person is claimed as the taxpayer's dependent — never the taxpayer or spouse</li>
+          <li>U.S. citizen, national, or resident alien (a resident of Canada or Mexico who is none of these can be a dependent but does <b>not</b> qualify)</li>
+          <li>An SSN, ITIN, or ATIN for the dependent; an SSN or ITIN for the taxpayer (and the spouse on a joint return) — each issued by the due date (applied for by then, issued later: ask the coordinator)</li>
+        </ul>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>Nonrefundable. It reduces tax to zero and stops — a taxpayer with no tax gets nothing from it. It phases out with the child tax credit above $200,000 / $400,000.</div>
+        <div class="box warn"><span class="lbl">Common error</span>Claiming both credits for one child. A child who qualifies for the child tax credit gets the child tax credit; the $500 credit is only for dependents who do <em>not</em>.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G — "Credit for Other Dependents" and Table 2 (p.&nbsp;G&#8209;8).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — the refundable part</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 4</span>Marisol (SSN) files as head of household with one qualifying child (SSN, age 8). Earned income &#36;22,500; tax before credits &#36;400. What is her additional child tax credit?</p>
+      <ul class="choices">
+        <li><b>A.</b> $2,200</li>
+        <li><b>B.</b> $1,800</li>
+        <li class="correct"><b>C.</b> $1,700</li>
+        <li><b>D.</b> $3,000</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Smallest of: unused credit $2,200 − &#36;400 = $1,800; 15% × (&#36;22,500 − $2,500) = $3,000; per-child cap 1 × $1,700. The cap wins: $1,700.</p>
+        <p class="look">Look it up: Pub 4012, Tab G, p.&nbsp;G&#8209;6.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — a student in the family</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 5</span>Henrik and Maja file jointly. Their daughter Freya, 21, was a full-time student all year and lived at home except while at college. They paid all her support; she has an SSN. Which credit does Freya give them?</p>
+      <ul class="choices">
+        <li><b>A.</b> Child tax credit, $2,200</li>
+        <li class="correct"><b>B.</b> Credit for other dependents, $500</li>
+        <li><b>C.</b> Additional child tax credit only</li>
+        <li><b>D.</b> No credit — she is over 19</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Freya is a qualifying child (under 24 and a full-time student; college is a temporary absence), so she is a dependent — but she is not under age 17. A dependent who does not qualify for the child tax credit gives the credit for other dependents.</p>
+        <p class="look">Look it up: Pub 4012, Tab C, Table 1; Tab G, p.&nbsp;G&#8209;8.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 4 — The child and dependent care credit ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Child and dependent care credit</p>
+    <h2>A credit for the cost of care while the parents work</h2>
+    <p class="sub">Form 2441 → Schedule 3, line 2. Not the child tax credit</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">The <span class="term">child and dependent care credit</span> returns part of what a taxpayer pays someone to care for a <b>qualifying person</b> so the taxpayer (and the spouse, on a joint return) can <b>work or look for work</b>.</p>
+        <ul class="tight">
+          <li>Figured on <b>Form 2441</b>, Child and Dependent Care Expenses.</li>
+          <li><b>Nonrefundable</b>: it can bring the tax down to zero, never below. A family with no tax gets nothing from it.</li>
+          <li>Do not confuse it with the child tax credit: that one is for <em>having</em> a child; this one is for <em>paying for care</em>.</li>
+        </ul>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L03/fig-3-7-after-school-pickup.webp" alt="A parent in work clothes picks up a child from an after-school program; a caregiver waves.">
+        <figcaption>Care paid so the parent can work.</figcaption>
+      </figure>
+    </div>
+    <div class="cols">
+      <div class="box new"><span class="lbl">New for 2026</span>The top rate rises from 35% to <b>50%</b> of the expenses, then steps down as AGI rises — to 35%, and at higher incomes to 20%. The expense limits stay $3,000 / $6,000.</div>
+      <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G — Child and Dependent Care Expenses (p.&nbsp;G&#8209;14); Important Changes p. ii.</div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · Qualifying person</p>
+    <h2>Who is a qualifying person?</h2>
+    <p class="sub">Three kinds of person — and each must live with the taxpayer more than half the year</p>
+    <ol class="steps">
+      <li>A <b>qualifying child under 13</b> when the care was provided, whom the taxpayer can claim as a dependent.</li>
+      <li>A <b>spouse</b> who was physically or mentally <b>incapable of self-care</b>.</li>
+      <li>Any other person <b>incapable of self-care</b> whom the taxpayer can claim as a dependent — or could, except that the person failed the gross income test ($5,300), filed a joint return, or the taxpayer could be claimed as someone else's dependent.</li>
+    </ol>
+    <p>Each qualifying person must have <b>lived with the taxpayer more than half the year</b>.</p>
+    <div class="box term"><span class="lbl">Term</span><b>Incapable of self-care</b> — cannot dress, clean, or feed themselves because of a physical or mental problem, or needs constant attention to avoid injuring themselves or others. Not the same as "permanently and totally disabled."</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G, p.&nbsp;G&#8209;14 — "Who is a qualifying person?"</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · Eligibility</p>
+    <h2>The five tests for the credit</h2>
+    <p class="sub">Pass all five, or there is no credit for this year's care</p>
+    <ol class="steps">
+      <li><b>Qualifying person</b> — the care was for one or more qualifying persons.</li>
+      <li><b>Earned income</b> — the taxpayer, and the spouse on a joint return, had earned income during the year.</li>
+      <li><b>Work-related expense</b> — the care was paid so the taxpayer (and the spouse, on a joint return) could work or look for work (a spouse who is a full-time student or cannot care for self counts as working), and it was for the person's care, well-being and protection.</li>
+      <li><b>Joint return</b> — a married couple files jointly, unless the taxpayer is "considered unmarried": legally separated, or lived apart from the spouse for the last six months and paid more than half the cost of a home that was the qualifying person's home for more than half the year.</li>
+      <li><b>Provider identification</b> — the return shows the care provider's name, address, and taxpayer identification number.</li>
+    </ol>
+    <p class="note">A taxpayer whose spouse died during the year generally files jointly to claim the credit, and may count the late spouse's earned income.</p>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G — Screening Sheet (p.&nbsp;G&#8209;15); Pub 4491, Credit for Child and Dependent Care Expenses.</div>
+  </section>
+  <section class="slide">
+    <h2>Work-related expenses — what counts</h2>
+    <p class="sub">The care must let the taxpayer work or look for work, and it must be care, not schooling</p>
+    <table class="sm">
+      <caption>Child and dependent care expenses</caption>
+      <thead><tr><th scope="col">Counts</th><th scope="col">Does not count</th></tr></thead>
+      <tbody>
+        <tr><td>Before-school and after-school care for a child in kindergarten or a higher grade</td><td>Tuition for kindergarten or a higher grade</td></tr>
+        <tr><td>Preschool, nursery school, day care — including meals and activities that come with the care</td><td>Overnight camp</td></tr>
+        <tr><td>Summer day camp</td><td>Transportation not provided by the care provider</td></tr>
+        <tr><td>A housekeeper or cook, if paid partly for the qualifying person's well-being and protection</td><td>Food, clothing, and entertainment — unless a small part of the care that cannot be separated</td></tr>
+        <tr><td>Care for a spouse or dependent who is incapable of self-care</td><td>Care bought only for days the taxpayer volunteers or does not work or look for work</td></tr>
+      </tbody>
+    </table>
+    <p class="note">For part-time work or a short absence such as a sick day, a weekly or monthly fee the provider requires need not be split. Last year's care paid this year may count even when this year's tests fail: ask the coordinator.</p>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G, p.&nbsp;G&#8209;14; Pub 4491, Credit for Child and Dependent Care Expenses (work-related expenses).</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · Limits</p>
+    <h2>Two limits on the expenses</h2>
+    <p class="sub">The credit is a percentage of the expenses — but only up to the smaller of two limits</p>
+    <div class="cols w64">
+      <div>
+        <ol class="steps">
+          <li><b>Dollar limit</b>: $3,000 for one qualifying person, $6,000 for two or more. The $6,000 need not be split evenly — one child can carry all of it.</li>
+          <li><b>Earned income limit</b>: no more than the taxpayer's earned income — on a joint return, the <b>smaller</b> of the two spouses' earned incomes.</li>
+          <li><b>Employer benefits</b>: dependent care benefits excluded from income (W-2 box 10) are subtracted from the dollar limit.</li>
+        </ol>
+        <div class="formula sm">Expenses used = the smallest of: expenses paid (less excluded benefits) · dollar limit (less excluded benefits) · earned income — never below zero</div>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">Example</span>Two children in day care; expenses &#36;7,200. One parent earned &#36;41,000, the other &#36;5,000. Expenses used: the smallest of &#36;7,200, $6,000 and &#36;5,000 = <b>&#36;5,000</b>. The lower earner sets the limit.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G, p.&nbsp;G&#8209;16; Pub 4491, Credit for Child and Dependent Care Expenses (limits).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · The 2026 rate</p>
+    <h2>The 2026 credit rate, step by step</h2>
+    <p class="sub">The rate starts at 50% and drops one point at a time as AGI rises</p>
+    <table class="sm">
+      <caption>Credit rate by adjusted gross income, tax year 2026</caption>
+      <thead><tr><th scope="col">AGI</th><th scope="col">Rate</th><th scope="col">What happens</th></tr></thead>
+      <tbody>
+        <tr class="frag"><td>$15,000 or less</td><td><b>50%</b></td><td>The top rate</td></tr>
+        <tr class="frag"><td>Over $15,000 up to $43,000</td><td>49%, 48%, … 36%</td><td>Down 1 point for each $2,000, or part of $2,000, of AGI over $15,000</td></tr>
+        <tr class="frag"><td>Over $43,000 up to $75,000 ($150,000 joint)</td><td><b>35%</b></td><td>The first step-down stops here: the rate holds at 35%</td></tr>
+        <tr class="frag"><td>Over $75,000 up to $103,000 (over $150,000 up to $206,000 joint)</td><td>34%, 33%, … 21%</td><td>Down 1 point for each $2,000 ($4,000 joint), or part of one, of AGI over that line</td></tr>
+        <tr class="frag"><td>Over $103,000 (over $206,000 joint)</td><td><b>20%</b></td><td>The lowest rate</td></tr>
+      </tbody>
+    </table>
+    <p class="note frag">The most a family can get: 50% × $3,000 = $1,500 with one qualifying person, 50% × $6,000 = $3,000 with two or more — if the tax is that large.</p>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Important Changes p. ii (Child and Dependent Care Credit); Form 2441 instructions, line 8 table.</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · Worked example</p>
+    <h2>Worked example — the credit, line by line</h2>
+    <p class="sub">Keisha is head of household with two children, ages 4 and 7</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Keisha's child and dependent care credit, tax year 2026</caption>
+        <thead><tr><th scope="col">Step</th><th scope="col" class="n">Amount</th></tr></thead>
+        <tbody>
+          <tr class="frag"><td>Care paid: day care &#36;4,800 + after-school program &#36;2,100</td><td class="n">&#36;6,900</td></tr>
+          <tr class="frag"><td>Dollar limit, two qualifying persons</td><td class="n">$6,000</td></tr>
+          <tr class="frag"><td>Earned income (wages)</td><td class="n">&#36;31,000</td></tr>
+          <tr class="sub frag"><td>Expenses used — the smallest of the three</td><td class="n">$6,000</td></tr>
+          <tr class="frag"><td>Rate: AGI &#36;31,000 is &#36;16,000 over $15,000 → 8 steps</td><td class="n">42%</td></tr>
+          <tr class="frag"><td>Credit before the tax limit: 42% × $6,000</td><td class="n">$2,520</td></tr>
+          <tr class="frag"><td>Tax before credits (given)</td><td class="n">&#36;700</td></tr>
+          <tr class="tot frag"><td>Credit allowed — no more than the tax</td><td class="n">&#36;700</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box emph"><span class="lbl">The facts</span>Keisha's AGI is her wages, &#36;31,000. She paid a day-care center &#36;4,800 and an after-school program &#36;2,100 so she could work, and she has both providers' names, addresses and EINs.</div>
+        <p class="note frag">Nonrefundable: the other $1,820 is not paid out. A credit that is larger than the tax helps only up to the tax.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <h2>Practice — both credits</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 6</span>Yolanda is single and works as a nurse. Her daughter Kiara, 10, lived with her all year; both have SSNs. Yolanda paid an after-school program so she could work, and she has the provider's EIN. Which credits can Kiara bring her?</p>
+      <ul class="choices">
+        <li><b>A.</b> Child tax credit only</li>
+        <li><b>B.</b> Child and dependent care credit only</li>
+        <li class="correct"><b>C.</b> Both</li>
+        <li><b>D.</b> Neither — the care was after school, not day care</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Kiara is under age 17 with an SSN (child tax credit) and under 13 (a qualifying person). After-school care paid so Yolanda can work is a work-related expense.</p>
+        <p class="look">Look it up: Pub 4012, Tab G, pp.&nbsp;G&#8209;5 and G&#8209;14.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Wrap-up (written for the class version) ===================== -->
+
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Four things to take away, and where the details are</p>
+    <ol class="steps">
+      <li><b>Qualifying child first, then qualifying relative.</b> The three tests for everyone come first. QC: relationship, age, residency, support (the child's own), joint return. QR: not anyone's QC, related in a listed way or a member of the household all year, gross income under $5,300, and the taxpayer paid more than half of the support.</li>
+      <li><b>One child, one taxpayer.</b> All the child's benefits go to one person. Tie-breakers: parent first, then time, then AGI. Parents who live apart split only in a fixed way: with a signed Form 8332 the noncustodial parent claims the dependent and the child tax credit; head of household, the earned income credit and the care credit stay with the custodial parent.</li>
+      <li><b>A qualifying child under age 17 with an SSN valid for employment → $2,200</b> (the taxpayer needs an SSN too); another dependent who is a U.S. citizen, national or resident alien → $500. Both are nonrefundable. For one or two children, the refundable part is the smallest of the unused credit, 15% of earned income over $2,500, and $1,700 per child.</li>
+      <li><b>Care so the parents can work → the child and dependent care credit.</b> A qualifying person under 13 (or incapable of self-care); expenses up to $3,000 / $6,000 and no more than the lower earner's income; a rate from 50% down to 20% by AGI; nonrefundable; custodial parent only. An amount in W-2 box 10 means Form 2441 even with no credit.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">The details</span>This class version leaves out some slides, such as the support worksheet and Form 2120, the Form 8332 paper rules, the mixed-status SSN table and the screening sheet, and has fewer practice questions. Every topic, with more practice, is in <a href="../textbook/ch03.html">Textbook Chapter 3, Dependents and the Credits They Unlock</a> and in <a href="l03-dependents-and-credits.html">the full version of Lecture 3</a>.</div>
+  </section>
+
+</div>
+<script src="_assets/vita.js"></script>
+</body>
+</html>

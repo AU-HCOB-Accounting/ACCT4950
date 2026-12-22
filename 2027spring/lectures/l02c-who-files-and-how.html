@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VITA Lecture 2 (class version) — Who Files, and How</title>
+<meta name="description" content="ACCT 4950 VITA Lecture 2, class version: who must or should file, identity and identification numbers, the five filing statuses, and the standard deduction.">
+<link rel="stylesheet" href="_assets/vita.css">
+</head>
+<body data-tag="ACCT 4950 · VITA · Lecture 2 · class version">
+<div id="stage">
+
+  <!-- Condensed class deck (75 minutes). Each PICK line copies that slide of src/L02.html at build time:
+       fix a picked slide in L02.html, never here. The title after "|" must match the slide's heading. -->
+
+  <!-- ===================== Opening ===================== -->
+  <section class="slide cover">
+    <div class="c-text">
+      <p class="kicker">ACCT 4950 · Service Learning in Tax (VITA)</p>
+      <h1>Who Files, <span class="soft">and How</span></h1>
+      <p class="c-sub">Lecture 2 — must file or should file, identification numbers, the five filing statuses, and the standard deduction</p>
+    </div>
+    <div class="c-who">
+      <p class="c-name">Sang Hyun (Sam) Park, Ph.D., EA</p>
+      <p class="c-aff">Knox School of Accountancy · Hull College of Business · Augusta University</p>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Lecture 2 · Who files, and how</p>
+    <h2>Today</h2>
+    <p class="sub">Two decisions come before any number on the return: does this person file, and under which status?</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Decide <b>must file</b> from the tax year 2026 thresholds — and <b>should file</b> even when not required.</li>
+        <li>Check identity: SSN, ITIN, and why the name on the card is the name on the return.</li>
+        <li>Pick the <b>most beneficial filing status</b> the taxpayer is allowed: Single, MFJ, MFS, HOH, QSS.</li>
+        <li>Apply the <b>standard deduction</b> for that status, plus the extra amounts for age 65 and blindness.</li>
+        <li>Answer the software's first question: "Can anyone claim you as a dependent?"</li>
+      </ol>
+      <div>
+        <h3>Where we are on the map</h3>
+        <ol class="ladder">
+          <li class="hi">Before the ladder: who files, and as what? <span class="op">today</span></li>
+          <li class="dim">Total income <span class="op">L4–5</span></li>
+          <li class="dim">Adjustments → AGI <span class="op">L5</span></li>
+          <li class="hi">Standard deduction → taxable income <span class="op">today</span></li>
+          <li class="dim">Tax → credits → payments → refund <span class="op">L6</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 1 — Who must file, and who should ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 1 · Who must file</p>
+    <h2>Three facts decide "must file"</h2>
+    <p class="sub">Age, gross income, and filing status — each comes from the intake sheet and the interview</p>
+    <div class="cols w64">
+      <ul class="tight">
+        <li><b>Age</b> at the end of the year: the date of birth on Form 13614-C, confirmed in the interview. Born before <b>January 2, 1962</b> means 65 or older for 2026; a person who died during the year counts only if 65 or older on the date of death.</li>
+        <li><b>Gross income</b>: an estimate is enough. Add Form W-2 box 1, the taxable amounts on any Forms 1099, and any other income the interview turns up. Include income from outside the U.S. and a home-sale gain even if it can be excluded; count gains without subtracting losses; for a business on Schedule C, count its gross income on line 7 (before expenses), not its net profit; a loss on line 7 counts as zero.</li>
+        <li><b>Social Security benefits</b> stay out of this test — unless the taxpayer is married filing separately and lived with the spouse at any time in the year, or half the benefits plus other income and tax-exempt interest is more than $25,000 ($32,000 if married filing jointly); then only the taxable part counts.</li>
+        <li><b>Filing status</b>: start with the most likely one. If another status could change the answer, settle it first (Part 3).</li>
+      </ul>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Gross income</b> — all income the tax law counts, before any deduction: wages, tips, taxable interest, unemployment, the taxable part of pensions and Social Security. Not gifts, not tax-exempt items.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab A, Chart A and its notes (p. A-2); Pub 4491, Filing Basics (pp. 3-1 to 3-2).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Who must file</p>
+    <h2>Must file — Chart A for tax year 2026</h2>
+    <p class="sub">Compare gross income to the threshold for the taxpayer's filing status and age at the end of the year</p>
+    <div class="cols w64">
+      <table class="sm">
+        <caption>Filing thresholds, tax year 2026 — file if gross income is at least</caption>
+        <thead><tr><th scope="col">Filing status</th><th scope="col">Age at end of 2026</th><th scope="col" class="n">Gross income</th></tr></thead>
+        <tbody>
+          <tr><th scope="row" rowspan="2">Single</th><td>under 65</td><td class="n">$16,100</td></tr>
+          <tr><td>65 or older</td><td class="n">$18,150</td></tr>
+          <tr><th scope="row" rowspan="2">Head of household</th><td>under 65</td><td class="n">$24,150</td></tr>
+          <tr><td>65 or older</td><td class="n">$26,200</td></tr>
+          <tr><th scope="row" rowspan="3">Married filing jointly</th><td>both under 65</td><td class="n">$32,200</td></tr>
+          <tr><td>one spouse 65 or older</td><td class="n">$33,850</td></tr>
+          <tr><td>both 65 or older</td><td class="n">$35,500</td></tr>
+          <tr><th scope="row">Married filing separately</th><td>any age</td><td class="n">$5</td></tr>
+          <tr><th scope="row" rowspan="2">Qualifying surviving spouse</th><td>under 65</td><td class="n">$32,200</td></tr>
+          <tr><td>65 or older</td><td class="n">$33,850</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <div class="box emph"><span class="lbl">Notice the pattern</span>Every line above $5 is the standard deduction for that status (Part 4) plus one age-65 addition for each filer 65 or older. Income below the threshold means Chart A alone does not require a return; Chart C can still require one.</div>
+        <div class="box warn"><span class="lbl">Watch out</span>A married person who did not live with the spouse at year-end (or on the date the spouse died) must file with gross income of just $5, at any age (Chart A, note 3), unless filing as head of household.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab A, Chart A (p. A-2). Its &#36;19,800 for single, 65 or older is a misprint; the Form 1040 instructions give $18,150.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Who must file</p>
+    <h2>Other reasons a return is required — Chart C</h2>
+    <p class="sub">These situations force a return even when gross income is below the Chart A line</p>
+    <div class="cols w64">
+      <ul class="tight">
+        <li><b>A special tax is owed</b> — for example the 10% additional tax on an early retirement-plan or IRA distribution (Lecture 4). If that tax is the only reason, Form 5329 can be filed by itself.</li>
+        <li><b>Social Security and Medicare tax</b> on the unreported part of cash and card tips (one job's, $20 or more in a month), or on wages from an employer that did not withhold it. Neither is Basic work.</li>
+        <li><b>Self-employment</b>: net earnings of $400 or more (SE tax is owed; normally a profit of $433). <span class="muted">Self-employment income itself is Advanced scope.</span></li>
+        <li><b>Advance premium tax credit</b> for the taxpayer, the spouse on a joint return, or a dependent (Form 1095-A) — reconciled on Form 8962 by whoever claims the covered person; a person who could be claimed but is not: whoever enrolled the person; a person no one can claim: that person. <span class="muted">Advanced scope.</span></li>
+        <li><b>Health savings account (HSA)</b> distributions. <span class="muted">HSAs are Advanced scope.</span></li>
+        <li>Household employment taxes. <span class="muted">Out of scope.</span></li>
+      </ul>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>Check Chart C every time Chart A says "no." It overrides the income line.</div>
+        <div class="box warn"><span class="lbl">Scope</span>Required to file is not the same as in scope. When the reason is self-employment, the Marketplace credit or an HSA, the return goes to an Advanced-certified volunteer.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab A, Chart C (pp. A-4 to A-5).</div>
+        <p class="note">Chart C also lists, all out of scope: alternative minimum tax, recapture taxes, wages of $108.28 or more from a church employer exempt from Social Security tax, section 965 amounts, and a clean vehicle credit transferred to the dealer.</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Who must file</p>
+    <h2>Chart B — dependents who must file</h2>
+    <p class="sub">A person who <em>can</em> be claimed as someone's dependent uses Chart B, whether or not anyone claims them</p>
+    <div class="cols w64">
+      <div>
+        <p>A <b>single dependent under 65 and not blind</b> must file if any one of these applies:</p>
+        <ol class="steps">
+          <li><b>Unearned income</b> (interest, dividends, unemployment, taxable pensions…) over <b>$1,350</b></li>
+          <li><b>Earned income</b> (wages, tips, taxable scholarships) over <b>$16,100</b></li>
+          <li><b>Gross income</b> more than the larger of $1,350 or earned income (up to $15,650) + $450</li>
+        </ol>
+        <p class="note">A married dependent also must file with gross income of at least $5 if the spouse files separately and itemizes.</p>
+      </div>
+      <div>
+        <div class="box emph"><span class="lbl">Remember</span>Higher amounts apply if the dependent is 65 or older or blind. Read them from Chart B in the Form 1040 instructions: Pub 4012 p. A-3 misprints some of them.</div>
+        <div class="box term"><span class="lbl">Term</span><b>Unearned income</b> is income not paid for work. <b>Earned income</b> is pay for work. A taxable scholarship counts as earned income here.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab A, Chart B (p. A-3).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Who should file</p>
+    <h2>Should file — even when not required</h2>
+    <p class="sub">Chart D. This is the question that puts money in a VITA client's pocket</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">A return is the only way to get back money the taxpayer is owed:</p>
+        <ul>
+          <li><b>Federal income tax withheld</b> from a paycheck (Form W-2, box 2) or from unemployment, a pension, or Social Security — refunded only by filing.</li>
+          <li><b>Refundable credits</b> — the earned income credit, the additional child tax credit, the refundable part of the American opportunity credit (Lecture 6).</li>
+          <li><b>Estimated tax payments</b> made during the year, or last year's overpayment applied to this year.</li>
+          <li>The <b>premium tax credit</b> for Marketplace health coverage, when no advance payments were made. (Advance payments received: Chart C says the return is required.)</li>
+        </ul>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L02/fig-2-5-paycheck-stub.webp" alt="A person holds up a pay stub; a small slice of the pay bar is highlighted, showing the tax withheld from each paycheck.">
+        <figcaption>Withholding is the taxpayer's money on deposit with the IRS. Filing is how it comes back.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Practice</p>
+    <h2>Practice — must file or should file?</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 1</span>Jamal, 22, single, no children, earned &#36;7,800 in wages with &#36;310 of federal tax withheld. No one can claim him as a dependent. Which is correct?</p>
+      <ul class="choices">
+        <li><b>A.</b> He must file because he had wages.</li>
+        <li><b>B.</b> He need not file and gains nothing by filing.</li>
+        <li class="correct"><b>C.</b> He need not file, but should file to get the &#36;310 refunded.</li>
+        <li><b>D.</b> He must file because withholding creates a filing requirement.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> Gross income is below the $16,100 line (Chart A), so no requirement. Chart D: withholding comes back only by filing. (He is under 25 with no children, so no earned income credit — Lecture 6.)</p>
+        <p class="look">Look it up: Pub 4012, Tab A, Charts A and D (pp. A-2, A-5).</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 1 · Practice</p>
+    <h2>Practice — an older single worker</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 2</span>Harold is single and 68. His only income is &#36;11,900 of wages from a part-time job at a garden center. No federal tax was withheld, he has no children, and no one can claim him as a dependent. Which statement is true?</p>
+      <ul class="choices">
+        <li><b>A.</b> He must file because he had wages.</li>
+        <li><b>B.</b> He should file to receive the refundable earned income credit.</li>
+        <li class="correct"><b>C.</b> His gross income is less than the gross income limit that requires a return.</li>
+        <li><b>D.</b> He must file because he is single and over 65.</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>C.</b> A single filer 65 or older must file once gross income reaches $18,150; &#36;11,900 is below it. B fails: without a qualifying child the earned income credit needs age 25 through 64.</p>
+        <p class="look">Look it up: Pub 4012, Tab A, Chart A (p. A-2); Tab I, EIC eligibility (p. I-3).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 2 — Identity and identification numbers ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 2 · Identity</p>
+    <h2>Verify identity first</h2>
+    <p class="sub">The first step of the interview: who is this, and is every number on the return really theirs?</p>
+    <div class="cols w64">
+      <div>
+        <h3>Photo ID for the taxpayer (and spouse)</h3>
+        <div class="chips"><span class="chip">U.S. driver's license</span><span class="chip">State ID</span><span class="chip">Passport</span><span class="chip">Military ID</span><span class="chip">Visa</span><span class="chip">National ID</span><span class="chip">Employer or school ID</span></div>
+        <h3>Proof of every number on the return</h3>
+        <ul class="tight">
+          <li>The Social Security card, an SSA letter, or a Form SSA-1099</li>
+          <li>An ITIN card or ITIN letter from the IRS</li>
+          <li>A driver's license or passport is <b>not</b> proof of an SSN or ITIN</li>
+          <li>Married filing separately: the other spouse's card is not needed, but without the spouse's number the return cannot be e-filed</li>
+        </ul>
+      </div>
+      <div>
+        <figure class="illus xs">
+          <img src="images/L02/fig-2-6-id-check.webp" alt="A volunteer at a table looks at a photo card a taxpayer holds up.">
+          <figcaption>Identity first, then the numbers.</figcaption>
+        </figure>
+        <div class="box key"><span class="lbl">Rule</span>Exceptions are rare and only the site coordinator approves them. No proof of identity: the taxpayer comes back with it.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4491, Filing Basics (pp. 3-4 to 3-6); Pub 4012, Quality Site Requirements (p. xxiv).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Identification numbers</p>
+    <h2>Three kinds of taxpayer identification number</h2>
+    <p class="sub">Almost every person on the return needs one, and the right kind of number decides some credits</p>
+    <table class="sm">
+      <caption>Types of taxpayer identification number (TIN)</caption>
+      <thead><tr><th scope="col">TIN</th><th scope="col">Who has one</th><th scope="col">What to check at intake</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">SSN — Social Security number</th><td>U.S. citizens, permanent residents, people authorized to work</td><td>The card itself. Enter the name exactly as printed. Note any restriction printed on the card.</td></tr>
+        <tr><th scope="row">ITIN — Individual Taxpayer Identification Number</th><td>People who must file or be listed on a return but cannot get an SSN</td><td>The IRS letter or card. Nine digits, starts with 9. An ITIN may have expired — check the renewal rule in Pub 4012 Tab L.</td></tr>
+        <tr><th scope="row">ATIN — Adoption TIN</th><td>A child in a pending U.S. adoption, until the child's SSN arrives</td><td>Rare; ask the coordinator. Also starts with 9.</td></tr>
+      </tbody>
+    </table>
+    <div class="box emph"><span class="lbl">Preview for Lectures 3 and 6</span>The earned income credit requires an <b>SSN valid for employment</b> for the taxpayer, the spouse on a joint return, and each qualifying child; only the children with such an SSN count; with none, the taxpayer may still get the smaller credit for workers without a qualifying child. The child tax credit requires one for the child and for the taxpayer (on a joint return, at least one spouse; the other may have an ITIN). The credit for other dependents accepts an ITIN or ATIN. Rare exception: a child born and died in the same year with no SSN (ask the coordinator).</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4491, Filing Basics (p. 3-5); Pub 4012, Tab L (ITIN), Tab I (p. I-3).</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Identification numbers</p>
+    <h2>Name and number must match</h2>
+    <p class="sub">The IRS checks every name and number against its records before it accepts an e-filed return</p>
+    <div class="cols w64">
+      <div>
+        <p class="lead">The IRS pairs each number with a <span class="term">name control</span>: the first four letters of the last name, as the Social Security Administration has it (for an ITIN, as the IRS has it).</p>
+        <table class="sm">
+          <caption>Name controls (examples from Pub 4012, p. B-19)</caption>
+          <thead><tr><th scope="col">Name on the card</th><th scope="col">Name control</th><th scope="col">Rule shown</th></tr></thead>
+          <tbody>
+            <tr><td>Walter Di Angelo</td><td><code>DIAN</code></td><td>Spaces are dropped</td></tr>
+            <tr><td>Roger O'Neil</td><td><code>ONEI</code></td><td>Punctuation is dropped</td></tr>
+            <tr><td>Thomas Lea-Smith</td><td><code>LEA-</code></td><td>A hyphen is kept</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>Name and number must match Social Security Administration records (IRS records for an ITIN) or the e-file rejects. Nicknames, maiden names, and hyphens are the usual culprits.</div>
+        <div class="box emph"><span class="lbl">Tip</span>A taxpayer can see what SSA has on file through a my Social Security account at ssa.gov/myaccount.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B, Entering Personal Information (pp. B-19 to B-20).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 2 · Practice</p>
+    <h2>Practice — what does the volunteer do next?</h2>
+    <p class="sub">A name that changed during the year</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 3</span>Ky married in June and now uses her husband's last name, Tran. Her Social Security card — and SSA's records — still show her birth name, Le. Which last name goes on her return?</p>
+      <ul class="choices">
+        <li><b>A.</b> Tran, the name she uses now</li>
+        <li class="correct"><b>B.</b> Le, the name SSA has; she also reports the new name to SSA</li>
+        <li><b>C.</b> Either one; the IRS does not check names</li>
+        <li><b>D.</b> Tran-Le, so both names appear</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The e-filed name control must match the SSN in SSA's records, or the return rejects. A name change is best reported to SSA before filing; until SSA's records change, the return uses the name SSA has.</p>
+        <p class="look">Look it up: Pub 4012, Tab B, Entering Personal Information (p. B-19).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 3 — Filing status ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 3 · Filing status</p>
+    <h2>The five filing statuses</h2>
+    <p class="sub">Listed from most beneficial to least — the standard deduction shows why the choice matters</p>
+    <table class="sm">
+      <caption>Filing statuses and their 2026 standard deduction</caption>
+      <thead><tr><th scope="col">Status</th><th scope="col">In one sentence</th><th scope="col" class="n">Standard deduction</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Married filing jointly (MFJ)</th><td>Married on Dec 31; one return for both, both sign, both responsible</td><td class="n">$32,200</td></tr>
+        <tr><th scope="row">Qualifying surviving spouse (QSS)</th><td>Spouse died in 2024 or 2025 (could file jointly then); a child at home all year, a dependent or one of three exceptions; over half the home's cost; not remarried</td><td class="n">$32,200</td></tr>
+        <tr><th scope="row">Head of household (HOH)</th><td>Unmarried (or considered unmarried), paid more than half the cost of a home for a qualifying person</td><td class="n">$24,150</td></tr>
+        <tr><th scope="row">Single</th><td>Unmarried on Dec 31 and nothing better applies</td><td class="n">$16,100</td></tr>
+        <tr><th scope="row">Married filing separately (MFS)</th><td>Married, and files without the spouse (who files separately, or not at all) — many credits are lost</td><td class="n">$16,100</td></tr>
+      </tbody>
+    </table>
+    <div class="cols">
+      <div class="box new"><span class="lbl">Changed for 2026</span>Tax year 2026 figures (filed in 2027). For 2025: $15,750 single, $31,500 joint, $23,625 HOH. Read the year on the chart.</div>
+      <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B (p. B-13), Tab F (p. F-3); Pub 4491, Filing Status (pp. 4-1 to 4-8).</div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Marital status</p>
+    <h2>Step 1 — marital status on December 31</h2>
+    <p class="sub">The law looks at one day. What happened the other 364 days matters only for special rules</p>
+    <div class="cols w64">
+      <ul class="tree">
+        <li><span class="q">Legally married on December 31?</span>
+          <ul>
+            <li><span class="yes">Yes</span> — married for the whole year, even if living apart <span class="ans next">MFJ or MFS (or HOH if "considered unmarried")</span></li>
+            <li><span class="no">No</span> — divorced or legally separated under a court decree by Dec 31 <span class="ans next">Single, HOH, or QSS</span></li>
+          </ul>
+        </li>
+        <li><span class="q">Spouse died during 2026?</span>
+          <ul><li>Still married for 2026 — may file <b>MFJ</b> for the year of death <span class="ans go">MFJ</span></li></ul>
+        </li>
+        <li><span class="q">Married under the law of the state or country where the marriage took place?</span>
+          <ul><li>Then married for federal tax (married abroad: if at least one U.S. state, possession, or territory would recognize it). Living together without a marriage is <b>not</b> married, whatever the couple calls it — unless it is a common-law marriage recognized by the state where they live or where it began (if they are not sure, refer them to a professional preparer).</li></ul>
+        </li>
+      </ul>
+      <figure class="illus sm">
+        <img src="images/L02/fig-2-1-december-calendar.webp" alt="A wall calendar page with empty squares; the last square in the bottom-right corner is circled in red.">
+        <figcaption>December 31 decides marital status for the whole year.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Married taxpayers</p>
+    <h2>Married — jointly or separately?</h2>
+    <p class="sub">Jointly is almost always better. Know what separately gives up</p>
+    <div class="cols">
+      <div>
+        <h3>Married filing jointly</h3>
+        <ul class="tight">
+          <li>All income of both spouses on one return — even if one spouse had no income</li>
+          <li>Largest standard deduction, widest tax brackets</li>
+          <li>Both spouses sign; both are responsible for the whole return, even after a divorce</li>
+          <li>Both must be present at the site (or the coordinator applies the site's exception rules)</li>
+        </ul>
+      </div>
+      <div>
+        <h3>When people choose MFS</h3>
+        <ul class="tight">
+          <li>One spouse will not cooperate or cannot be found</li>
+          <li>One spouse wants no responsibility for the other's tax</li>
+          <li>One spouse owes a past-due debt that could take the joint refund (Form 8379 can protect the other spouse's share)</li>
+          <li>The volunteer explains the tax effect; the choice is the taxpayer's</li>
+        </ul>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B, Filing Status Interview Tips (p. B-14); Pub 4491, Filing Status (pp. 4-2 to 4-4).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Head of household</p>
+    <h2>Head of household — the three tests</h2>
+    <p class="sub">The most valuable status for an unmarried parent, and the one most often claimed wrongly</p>
+    <ol class="flow">
+      <li><b>1. Unmarried on Dec 31</b>— or married but "considered unmarried" (later slides)</li>
+      <li><b>2. Paid more than half</b>the cost of keeping up a home for the year</li>
+      <li class="go"><b>3. A qualifying person</b>lived in that home more than half the year (a parent need not live with you)</li>
+    </ol>
+    <div class="cols">
+      <div class="box key"><span class="lbl">Rule</span>All three, or no HOH. If any test fails, the taxpayer is not head of household: Single (or MFJ/MFS if married), unless qualifying surviving spouse applies.</div>
+      <div class="box term"><span class="lbl">Term</span><b>Qualifying person</b> for HOH is a narrower idea than "dependent." The next two slides list exactly who counts. A boyfriend, girlfriend, or roommate never does — even if they are a dependent.</div>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B — "Who Is a Qualifying Person Qualifying You To File as Head of Household?" (p. B-15) and "Cost of Keeping Up a Home" (p. B-16).</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Head of household</p>
+    <h2>Who is a qualifying person for HOH? <span class="part">1 of 2</span></h2>
+    <p class="sub">Children first. Read down the left column, then check the condition</p>
+    <table class="sm">
+      <caption>Qualifying person for head of household: children (summary of the Pub 4012 Tab B chart)</caption>
+      <thead><tr><th scope="col">The person is your…</th><th scope="col">Qualifying person?</th></tr></thead>
+      <tbody>
+        <tr class="ok"><td><b>Qualifying child</b> (Lecture 3) who is single and lived with you more than half the year</td><td><span class="ok">Yes</span> — even if you cannot claim the child as a dependent</td></tr>
+        <tr class="ok"><td><b>Son or daughter of any age</b> who is <b>permanently and totally disabled</b> and lived with you more than half the year</td><td><span class="ok">Possibly</span> — disability removes only the age limit; the support and joint-return tests still apply</td></tr>
+        <tr class="ok"><td><b>Qualifying child</b> who is married</td><td><span class="ok">Yes</span> — if you can claim the child (or could, but for being a dependent yourself or the divorced-parents rule)</td></tr>
+        <tr class="no"><td>A child you claim only because the custodial parent released the claim to you</td><td><span class="no">No</span> — the child is the custodial parent's qualifying person</td></tr>
+      </tbody>
+    </table>
+    <div class="cols">
+      <div class="box key"><span class="lbl">Key point</span>One person can make only one taxpayer head of household for the year. And one child's benefits go together: the dependency, HOH, the EIC and the care credit go to one taxpayer, except under the special rule for divorced or separated parents (Lecture 3).</div>
+      <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B (p. B-15); Tab C, Table 1, age test (pp. C-4 to C-5).</div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Head of household</p>
+    <h2>Who is a qualifying person for HOH? <span class="part">2 of 2</span></h2>
+    <p class="sub">Parents and other relatives — and the people who never count</p>
+    <table class="sm">
+      <caption>Qualifying person for head of household: parents and relatives (summary of the Pub 4012 Tab B chart)</caption>
+      <thead><tr><th scope="col">The person is your…</th><th scope="col">Qualifying person?</th></tr></thead>
+      <tbody>
+        <tr class="ok"><td><b>Parent</b> (mother or father) whom you can claim as a dependent</td><td><span class="ok">Yes</span> — the parent does <b>not</b> have to live with you; you must pay more than half the cost of the parent's home (a care facility counts)</td></tr>
+        <tr class="ok"><td>Other <b>qualifying relative</b> who is actually related (grandparent, sibling, aunt, niece, in-law…), lived with you more than half the year, and whom you can claim</td><td><span class="ok">Yes</span></td></tr>
+        <tr class="no"><td>Anyone who qualifies as a dependent only because they lived with you all year (unrelated: partner, friend, partner's child)</td><td><span class="no">No</span></td></tr>
+        <tr class="no"><td>A qualifying relative you cannot claim (for example, gross income too high)</td><td><span class="no">No</span></td></tr>
+        <tr class="no"><td>A person you claim only under a multiple support agreement (Form 2120)</td><td><span class="no">No</span></td></tr>
+      </tbody>
+    </table>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B, qualifying person chart and its notes (p. B-15).</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Practice</p>
+    <h2>Practice — head of household</h2>
+    <p class="sub">Decide, then check with Tab B</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 4</span>Dana, 34, is unmarried. Her 16-year-old sister Priya lived with her all year and paid none of her own support. Dana paid 70% of the total cost of keeping up the home; their aunt paid the rest. What is Dana's most beneficial filing status?</p>
+      <ul class="choices">
+        <li><b>A.</b> Single</li>
+        <li class="correct"><b>B.</b> Head of household</li>
+        <li><b>C.</b> Qualifying surviving spouse</li>
+        <li><b>D.</b> Married filing separately</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> Unmarried; paid more than half the home; a sister under 19 who lived with her all year is a qualifying child, so a qualifying person. HOH's $24,150 beats Single's $16,100.</p>
+        <p class="look">Look it up: Pub 4012, Tab B, qualifying person chart (p. B-15).</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Practice</p>
+    <h2>Practice — an adult child at home</h2>
+    <p class="sub">Decide, then check with Tabs B and C</p>
+    <div class="qbox" data-min="2">
+      <p><span class="qn">Practice 5</span>Gail, 57, is unmarried. Her son Theo, 31, is permanently and totally disabled and lived with her all year. Theo's &#36;6,100 of disability benefits go into his savings; Gail paid all the home's costs and most of Theo's support. Gail's most beneficial status?</p>
+      <ul class="choices">
+        <li><b>A.</b> Single — an adult child cannot make her head of household</li>
+        <li class="correct"><b>B.</b> Head of household</li>
+        <li><b>C.</b> Single — Theo's income is over $5,300</li>
+        <li><b>D.</b> Qualifying surviving spouse</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> A disabled child meets the age test at any age, so Theo is her qualifying child and qualifying person. The income limit (C) applies only to qualifying relatives.</p>
+        <p class="look">Look it up: Pub 4012, Tab B (p. B-15); Tab C, Table 1 (pp. C-4 to C-5).</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Considered unmarried</p>
+    <h2>Married but "considered unmarried"</h2>
+    <p class="sub">A married taxpayer living apart from the spouse can file as head of household only if every one of these is true</p>
+    <div class="cols w64">
+      <ol class="steps">
+        <li>Files a <b>separate return</b> from the spouse.</li>
+        <li>Paid <b>more than half</b> the cost of keeping up the home (the period can be shorter than a year: it starts when the taxpayer and the child live there without the spouse; Pub 4012 p. B-16).</li>
+        <li>The spouse did <b>not live in the home</b> at any time during the <b>last six months</b> of the year (temporary absences — work, school, military, hospital, jail — do not count as living apart).</li>
+        <li>The home was the <b>main home of the taxpayer's child</b>, stepchild, or foster child for more than half the year. A grandchild does not meet this test.</li>
+        <li>The taxpayer <b>can claim that child</b> as a dependent (or could, except that the other parent can claim the child under the divorced-parents rule, Lecture 3).</li>
+      </ol>
+      <div>
+        <div class="box emph"><span class="lbl">Interview question</span>"When did your spouse last live in the home?" — get the month, not "a while ago."</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B, decision tree and Interview Tips (pp. B-13 to B-14). A spouse who was a nonresident alien is a separate rule (Tab B).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Qualifying surviving spouse</p>
+    <h2>Qualifying surviving spouse</h2>
+    <p class="sub">Two years of joint-return treatment after a spouse dies, for a taxpayer raising a child</p>
+    <p class="lead">For tax year 2026: the spouse died in <b>2024 or 2025</b>, and all of the following are true —</p>
+    <ul class="tight">
+      <li>The taxpayer was entitled to file jointly for the year of death (whether or not they did)</li>
+      <li>Has <b>not remarried</b> before the end of 2026</li>
+      <li>Has a <b>child or stepchild</b> (not a foster child) they can claim as a dependent — or could, except that the child had too much income or filed jointly, or the taxpayer can be claimed as someone else's dependent — who lived in the home <b>all year</b></li>
+      <li>Paid <b>more than half</b> the cost of keeping up the home</li>
+    </ul>
+    <ol class="flow">
+      <li><b>Year of death</b>MFJ (or MFS)</li>
+      <li class="go"><b>Next two years</b>QSS — joint rate table and, usually, the joint standard deduction</li>
+      <li><b>After that</b>HOH if the tests are met; otherwise Single</li>
+    </ol>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab B, decision tree and Interview Tips, step 5 (pp. B-13 to B-14).</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 3 · Practice</p>
+    <h2>Practice — a widowed parent</h2>
+    <p class="sub">True or false. Tab B</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 6</span>Leon's wife died in 2025; they could have filed a joint return for that year. He has not remarried. His 9-year-old daughter lived with him all of 2026 and he paid all the household costs. True or False: for tax year 2026, head of household is Leon's most beneficial filing status.</p>
+      <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>False.</b> His wife died in 2025, within the two years, and he could have filed jointly that year; his dependent daughter lived with him all year; he paid the home; he has not remarried. QSS gives $32,200, more than HOH's $24,150.</p>
+        <p class="look">Look it up: Pub 4012, Tab B, decision tree (p. B-13).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Part 4 — The standard deduction and the dependency question ===================== -->
+  <section class="slide">
+    <p class="kicker">Part 4 · Standard deduction</p>
+    <h2>The standard deduction, tax year 2026</h2>
+    <p class="sub">Additional amounts for age 65 or older and for blindness</p>
+    <div class="cols">
+      <div>
+        <table class="sm">
+          <caption>Additional standard deduction, per condition, per person</caption>
+          <thead><tr><th scope="col">Filing status</th><th scope="col" class="n">Each</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Single or head of household</th><td class="n">$2,050</td></tr>
+            <tr><th scope="row">MFJ, MFS, or qualifying surviving spouse</th><td class="n">$1,650</td></tr>
+          </tbody>
+        </table>
+        <p>Count one addition for each condition for each spouse on a joint return (on a separate return, the spouse's only if the spouse had no gross income, files no return, and cannot be claimed by anyone; never for HOH). A joint return where both spouses are over 65 and one is blind adds <b>3 × $1,650</b>. Born before January 2, 1962 = 65 or older (a person who died during the year: only if 65 or older on the date of death).</p>
+        <div class="box new"><span class="lbl">Changed for 2026</span>Each addition went up: $2,000 → $2,050 (single, HOH) and $1,600 → $1,650 (married, QSS).</div>
+      </div>
+      <div>
+        <div class="box term"><span class="lbl">Term</span><b>Blind</b>: totally blind on December 31, or an eye doctor's statement — no better than 20/200 in the better eye with glasses or contacts, or a field of vision of 20 degrees or less.</div>
+        <div class="box emph"><span class="lbl">Do not mix up</span>The $6,000 Enhanced Deduction for Seniors is a separate deduction on Schedule 1-A, on top of this one (Lecture 5).</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab F, chart for people born before January 2, 1962 or blind (p. F-4); Tab R, Blind.</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · Standard deduction</p>
+    <h2>Worked example — an older couple</h2>
+    <p class="sub">Numbers, not descriptions: build the standard deduction line by line</p>
+    <div class="cols w46">
+      <div>
+        <p><b>Facts.</b> Married filing jointly. He turned 66 in March; she is 63 and legally blind.</p>
+        <table class="sm">
+          <caption>Standard deduction computation</caption>
+          <thead><tr><th scope="col">Line</th><th scope="col" class="n">Amount</th></tr></thead>
+          <tbody>
+            <tr class="frag"><td>Basic amount, MFJ</td><td class="n">$32,200</td></tr>
+            <tr class="frag"><td>He is 65 or older</td><td class="n">$1,650</td></tr>
+            <tr class="frag"><td>She is blind</td><td class="n">$1,650</td></tr>
+            <tr class="tot frag"><td>Standard deduction</td><td class="n">$35,500</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div>
+        <div class="box key"><span class="lbl">Rule</span>Age is tested at the end of the year (for a person who died during the year, on the date of death); a person born on January 1 is treated as 65 on December 31 of the prior year. A taxpayer who is not totally blind needs an eye doctor's certified statement, kept with the taxpayer's records (not with the site).</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab F — standard deduction for people 65 or older or blind (p. F-4).</div>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · Practice</p>
+    <h2>Practice — standard deduction at 65</h2>
+    <p class="sub">Answer first, then open the answer</p>
+    <div class="qbox" data-min="1.5">
+      <p><span class="qn">Practice 7</span>Rosa is single, 67, and not blind. Her only income is $16,100 of pension. What is her standard deduction for 2026?</p>
+      <ul class="choices">
+        <li><b>A.</b> $16,100</li>
+        <li class="correct"><b>B.</b> $18,150</li>
+        <li><b>C.</b> $17,750</li>
+        <li><b>D.</b> $24,150</li>
+      </ul>
+      <button class="solbtn">Show answer</button>
+      <div class="sol">
+        <span class="lbl">Answer</span>
+        <p><b>B.</b> The single amount plus one unmarried addition for age ($2,050). Her income is below the 65-or-older line ($18,150), so Chart A alone does not require a return. Check Charts C and D before deciding: she should file, for example, to get back tax withheld from the pension or estimated payments.</p>
+        <p class="look">Look it up: Pub 4012, Tab F (p. F-4); Tab A, Chart A (p. A-2).</p>
+      </div>
+    </div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · Dependents</p>
+    <h2>If someone else can claim you</h2>
+    <p class="sub">A dependent's standard deduction is limited — this is where students meet the rule</p>
+    <div class="cols w64">
+      <div>
+        <div class="formula sm">Dependent's standard deduction = the <span class="hl">larger</span> of $1,350 or (earned income + $450) — but never more than the regular amount for the filing status; then add any age-65 or blindness amount</div>
+        <table class="sm">
+          <caption>Examples for a single dependent, tax year 2026</caption>
+          <thead><tr><th scope="col">Situation</th><th scope="col" class="n">Standard deduction</th></tr></thead>
+          <tbody>
+            <tr class="frag"><td>Student with $1,350 of interest and no job</td><td class="n">$1,350</td></tr>
+            <tr class="frag"><td>Student with &#36;3,000 of wages</td><td class="n">$3,450</td></tr>
+            <tr class="frag"><td>Student with &#36;20,000 of wages</td><td class="n">$16,100 (the cap)</td></tr>
+          </tbody>
+        </table>
+        <p class="note">A taxable scholarship counts as earned income for this worksheet.</p>
+      </div>
+      <figure class="illus sm">
+        <img src="images/L02/fig-2-4-student-leaving-home.webp" alt="A young adult with a backpack and suitcase waves to two parents at the front door; a college building is in the distance.">
+        <figcaption>A college student is usually still the parents' dependent — and the student's own return must say so.</figcaption>
+      </figure>
+    </div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab F — "Standard Deduction Worksheet for Dependents" (p. F-4); Tab A, Chart B for whether the dependent must file.</div>
+  </section>
+  <section class="slide">
+    <p class="kicker">Part 4 · The dependency question</p>
+    <h2>"Can anyone claim you as a dependent?"</h2>
+    <p class="sub">The first question TaxSlayer asks. It is a fact-finding question, not a preference</p>
+    <div class="cols">
+      <div>
+        <h3>Why it matters</h3>
+        <ul class="tight">
+          <li>Standard deduction is limited (previous slides)</li>
+          <li>A person who can be claimed <b>cannot claim any dependents</b> on their own return</li>
+          <li>No earned income credit if you are someone's qualifying child</li>
+          <li>Education credits go to whoever claims the student (if no one claims the student, the student may claim; the 2026 SSN rules: Lecture 6)</li>
+          <li>Chart B, not Chart A, decides whether they must file</li>
+        </ul>
+        <div class="box key"><span class="lbl">Rule</span>The test is whether someone <em>can</em> claim you — not whether they will. A student whose parents "decided not to claim me this year" is still a dependent if the tests are met.</div>
+      </div>
+      <div>
+        <div class="box new"><span class="lbl">New for 2026</span>The end of the personal exemption is now permanent: the exemption amount is zero. The dependency question still matters for every reason on the left.</div>
+        <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Important Changes (p. iii); Tab C, Table 1, step 1 (p. C-4); Pub 4491, lesson 5 (p. 5-1).</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Wrap-up (written for the class version) ===================== -->
+
+  <section class="slide">
+    <h2>Wrap-up</h2>
+    <p class="sub">Four things to take away, and where the details are</p>
+    <ol class="steps">
+      <li><b>Must file is a chart; should file is a habit.</b> Chart A by filing status and age (Chart B for anyone who can be claimed as a dependent). Below the line, still ask: a Chart C reason? Tax withheld? A refundable credit?</li>
+      <li><b>Identity first:</b> photo ID for the taxpayer (and the spouse on a joint return), proof of every number on the return, and every name exactly as the Social Security Administration (for an ITIN, the IRS) has it.</li>
+      <li><b>December 31 decides marital status.</b> Then walk the Tab B decision tree in order: married on December 31 (joint or separate; head of household only if "considered unmarried"); spouse died this year (joint or separate); spouse died in 2024 or 2025 and a child lives at home (qualifying surviving spouse, only if all four of its conditions are met); all three head-of-household tests; otherwise single.</li>
+      <li><b>The standard deduction follows the status,</b> plus $2,050 (unmarried) or $1,650 (married, qualifying surviving spouse) for each condition, age 65 or blindness, and a limited amount for a dependent. "Can anyone claim you?" is answered from the facts, not the family's plans.</li>
+    </ol>
+    <div class="box ref"><span class="lbl">The details</span>This class version leaves out some slides, such as the cost of keeping up a home, the drawbacks of married filing separately and the decision tree, and has fewer practice questions. Every topic, with more practice, is in <a href="../textbook/ch02.html">Textbook Chapter 2, Who Files, and How</a> and in <a href="l02-who-files-and-how.html">the full version of Lecture 2</a>.</div>
+  </section>
+
+</div>
+<script src="_assets/vita.js"></script>
+</body>
+</html>
