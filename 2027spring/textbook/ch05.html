@@ -888,7 +888,7 @@
 <div class="tscroll" tabindex="0" role="region" aria-labelledby="cap-5-15"><table class="data"><caption id="cap-5-15">Who gets the Enhanced Deduction for Seniors (Schedule 1-A, Part V, and its instructions; Pub 4012, Temporary Tax Provisions and Tab B)</caption>
 <thead><tr><th scope="col">Test</th><th scope="col">What it means</th></tr></thead><tbody>
 <tr><td>Age</td><td>Born before January 2, 1962: 65 or older at the end of 2026. A person who died in 2026 before reaching 65 does not qualify, even if born before that date</td></tr>
-<tr><td>Valid SSN</td><td>A Social Security number valid for employment and issued by the Social Security Administration before the due date of the 2026 return (extensions included). An ITIN, or an SSN card marked "Not valid for employment," does not qualify; one marked "Valid for work only with DHS authorization" counts only while that authorization is valid. On a joint return, each spouse who claims it needs one (the draft Schedule 1-A and its instructions; Pub 4012 reads as if both spouses need one, so when only one has a valid SSN, ask the site coordinator)</td></tr>
+<tr><td>Valid SSN</td><td>A Social Security number valid for employment and issued by the Social Security Administration before the due date of the 2026 return (extensions included). An ITIN, or an SSN card marked "Not valid for employment," does not qualify; one marked "Valid for work only with DHS authorization" counts only while that authorization is valid. On a joint return, each spouse who claims it needs one (the 2026 Schedule 1-A and the draft instructions for it; Pub 4012 reads as if both spouses need one, so when only one has a valid SSN, ask the site coordinator)</td></tr>
 <tr><td>Filing status</td><td>Any status but married filing separately. A married couple must file jointly to claim it</td></tr>
 <tr><td>Amount</td><td>$6,000 for each qualifying person: up to $12,000 on a joint return when both spouses qualify</td></tr>
 <tr><td>Income</td><td>Reduced by 6% of modified AGI above $75,000 ($150,000 on a joint return). Modified AGI (Schedule 1-A, line 3) is AGI plus a few exclusions of income earned abroad or in a U.S. territory, so on most VITA returns it is simply AGI</td></tr>
@@ -911,7 +911,7 @@
 </div><figcaption class="figure-caption">Figure 5-6. Does this person get the senior deduction? Ask it for the taxpayer, and again for the spouse on a joint return</figcaption></figure>
 <h4 class="topic-title">Figuring the Amount<span class="vlinks"><a class="slink" href="../lectures/l05-income-to-taxable-income.html#49" target="_blank" rel="noopener" title="Lecture 5, slide 49: The senior deduction — worked example">Slides: Lecture 5</a></span></h4>
 <p>Schedule 1-A figures the reduction <strong>once</strong>, from the return’s modified AGI, and then gives the reduced amount to each qualifying person:</p>
-<div class="tscroll" tabindex="0" role="region" aria-labelledby="cap-5-16"><table class="data"><caption id="cap-5-16">Schedule 1-A, Part V (draft 2026)</caption>
+<div class="tscroll" tabindex="0" role="region" aria-labelledby="cap-5-16"><table class="data"><caption id="cap-5-16">Schedule 1-A, Part V (2026)</caption>
 <thead><tr><th scope="col">Line</th><th scope="col">What it does</th></tr></thead><tbody>
 <tr><td>37</td><td>Modified AGI</td></tr>
 <tr><td>38</td><td>$75,000 ($150,000 if married filing jointly)</td></tr>
@@ -1385,7 +1385,7 @@
     say('sli-s', head, why + (notes.length ? ' ' + notes.join(' ') : '') + ' Schedule 1, line 21.');
   });
 
-  /* 4. from AGI to taxable income and the tax: lines 12e to 16 (draft 2026 Form 1040 and Schedule 1-A) */
+  /* 4. from AGI to taxable income and the tax: lines 12e to 16 (2026 Form 1040 and Schedule 1-A) */
   var t = $('try-ti'), D = t.dataset;
   var BASIC = { s: money(D.ss), m: money(D.sm), j: money(D.sj), q: money(D.sq), h: money(D.sh) };
   var AM = money(D.am), AU = money(D.au), SD = money(D.sd), PO = money(D.po), PJ = money(D.pj), SR = pnum(D.sr), CO = money(D.co), CJ = money(D.cj);
@@ -1421,7 +1421,7 @@
     if (cash > cap) parts.push('Line 12f is capped at ' + d0(cap) + '.');
     if (f === 'm') parts.push('Married filing separately: no Enhanced Deduction for Seniors.');
     else if (a && !n || j && sa && !sn) parts.push('A person 65 or older without an SSN valid for employment gets the age box but not the senior deduction.');
-    if (j && count === 1 && n !== sn) parts.push('This follows the draft Schedule 1-A, which tests each spouse; Pub 4012 reads as if both spouses need a valid SSN, so ask the site coordinator when only one spouse has one.');
+    if (j && count === 1 && n !== sn) parts.push('This follows Schedule 1-A, which tests each spouse; Pub 4012 reads as if both spouses need a valid SSN, so ask the site coordinator when only one spouse has one.');
     if (count && over > 0) parts.push('The senior deduction is reduced by ' + SR + ' percent of the ' + d0(over) + ' above ' + d0(thr) + (count > 1 ? ', for each spouse.' : '.'));
     if (agi <= l14) {
       put('ti-16', d0(0)); put('ti-ex', d0(0)); put('ti-mr', RT[0] + ' percent, once there is taxable income');
