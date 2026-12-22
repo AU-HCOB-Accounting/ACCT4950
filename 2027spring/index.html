@@ -82,7 +82,9 @@ main>section{padding:52px 0 8px}
 .wk.now{background:#fdf6e4;box-shadow:inset 6px 0 0 var(--gold)}
 
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:22px}
-.tile{display:flex;flex-direction:column;height:100%;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--text);text-decoration:none;transition:box-shadow .16s,border-color .16s}
+.tiles>li{display:flex;flex-direction:column;gap:8px}
+.chap{font:600 .95rem/1.4 var(--ui);padding:0 4px}
+.tile{display:flex;flex-direction:column;flex:1;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;color:var(--text);text-decoration:none;transition:box-shadow .16s,border-color .16s}
 .tile:hover{border-color:var(--blue);box-shadow:0 8px 22px rgba(16,35,59,.13)}
 .tile img{width:100%;aspect-ratio:16/9;object-fit:cover;border-bottom:1px solid var(--line);background:#fff}
 .txt{display:block;padding:15px 18px 18px}
@@ -155,6 +157,7 @@ footer a{color:#fff;text-underline-offset:3px}
       <nav class="left" aria-label="Course pages">
         <ul class="entries">
           <li><a href="#lectures"><b>Lecture Notes</b><span>Six lectures and three extra sessions</span></a></li>
+          <li><a href="textbook/ch01.html"><b>Textbook</b><span>Ten chapters to read, with questions to try</span></a></li>
           <li><a href="#weeks"><b>Week by Week</b><span>What we do, and what is due</span></a></li>
           <li><a href="https://augusta.simplesyllabus.com/en-US/doc/enu9qsdpv"><b>Syllabus</b><span>Grading, policies, and the schedule</span></a></li>
           <li><a href="https://lms.augusta.edu/d2l/home/562500"><b>D2L</b><span>Exams, grades, and announcements</span></a></li>
@@ -174,20 +177,21 @@ footer a{color:#fff;text-underline-offset:3px}
   <section id="lectures"><div class="in">
     <h2>Lecture notes</h2>
     <p>Each one opens as slides in your browser. Press <b>Document view</b> (or the D key) to read it as one page. D2L has all of them in one ZIP file.</p>
+    <p>Under each one is its chapter of the <a href="textbook/ch01.html">textbook</a>: the same topics explained step by step, with questions and small tools to try. Chapter 7 walks through a whole return in TaxSlayer.</p>
     <ul class="tiles">
-<li><a class="tile" href="lectures/l01-how-vita-works.html"><img src="lectures/images/L01/fig-1-1-volunteer-helps-family.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 1</small><b>How VITA Works</b><span>What VITA is, how a tax return works, the six Volunteer Standards of Conduct, and the way from intake to quality review.</span></span></a></li>
-<li><a class="tile" href="lectures/l02-who-files-and-how.html"><img src="lectures/images/L02/fig-2-6-id-check.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 2</small><b>Who Files, and How</b><span>Who must file and who should file, identification numbers, the five filing statuses, and the standard deduction.</span></span></a></li>
-<li><a class="tile" href="lectures/l03-dependents-and-credits.html"><img src="lectures/images/L03/fig-3-3-three-generations.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 3</small><b>Dependents and the Credits They Unlock</b><span>Qualifying child and qualifying relative, tie-breakers, divorced parents, and the credits that follow a dependent.</span></span></a></li>
-<li><a class="tile" href="lectures/l04-income-documents.html"><img src="lectures/images/L04/fig-4-1-document-pile.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 4</small><b>Reading Income Documents</b><span>Form W-2 box by box, interest, dividends, unemployment, and retirement income on Form 1099-R.</span></span></a></li>
-<li><a class="tile" href="lectures/l05-income-to-taxable-income.html"><img src="lectures/images/L05/fig-5-1-retired-couple-letter.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 5</small><b>From Income to Taxable Income</b><span>Social Security, other income, adjustments, the deductions of 2026, and how the tax is figured.</span></span></a></li>
-<li><a class="tile" href="lectures/l06-credits-and-refund.html"><img src="lectures/images/L06/fig-6-4-direct-deposit-phone.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 6</small><b>Credits, Payments, and the Refund</b><span>Education credits, the earned income credit, payments, the refund, and one return from start to end.</span></span></a></li>
+<li><a class="tile" href="lectures/l01-how-vita-works.html"><img src="lectures/images/L01/fig-1-1-volunteer-helps-family.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 1</small><b>How VITA Works</b><span>What VITA is, how a tax return works, the six Volunteer Standards of Conduct, and the way from intake to quality review.</span></span></a><a class="chap" href="textbook/ch01.html">Textbook, Chapter 1</a></li>
+<li><a class="tile" href="lectures/l02-who-files-and-how.html"><img src="lectures/images/L02/fig-2-6-id-check.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 2</small><b>Who Files, and How</b><span>Who must file and who should file, identification numbers, the five filing statuses, and the standard deduction.</span></span></a><a class="chap" href="textbook/ch02.html">Textbook, Chapter 2</a></li>
+<li><a class="tile" href="lectures/l03-dependents-and-credits.html"><img src="lectures/images/L03/fig-3-3-three-generations.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 3</small><b>Dependents and the Credits They Unlock</b><span>Qualifying child and qualifying relative, tie-breakers, divorced parents, and the credits that follow a dependent.</span></span></a><a class="chap" href="textbook/ch03.html">Textbook, Chapter 3</a></li>
+<li><a class="tile" href="lectures/l04-income-documents.html"><img src="lectures/images/L04/fig-4-1-document-pile.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 4</small><b>Reading Income Documents</b><span>Form W-2 box by box, interest, dividends, unemployment, and retirement income on Form 1099-R.</span></span></a><a class="chap" href="textbook/ch04.html">Textbook, Chapter 4</a></li>
+<li><a class="tile" href="lectures/l05-income-to-taxable-income.html"><img src="lectures/images/L05/fig-5-1-retired-couple-letter.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 5</small><b>From Income to Taxable Income</b><span>Social Security, other income, adjustments, the deductions of 2026, and how the tax is figured.</span></span></a><a class="chap" href="textbook/ch05.html">Textbook, Chapter 5</a></li>
+<li><a class="tile" href="lectures/l06-credits-and-refund.html"><img src="lectures/images/L06/fig-6-4-direct-deposit-phone.webp" alt="" loading="lazy"><span class="txt"><small>Lecture 6</small><b>Credits, Payments, and the Refund</b><span>Education credits, the earned income credit, payments, the refund, and one return from start to end.</span></span></a><a class="chap" href="textbook/ch06.html">Textbook, Chapter 6</a></li>
     </ul>
     <h3 class="sub">Extra sessions</h3>
     <p>Advanced topics. We cover them in class only if time permits, and they are not on the exams.</p>
     <ul class="tiles">
-<li><a class="tile" href="lectures/l07-working-for-yourself.html"><img src="lectures/images/L07/fig-7-1-gig-workers.webp" alt="" loading="lazy"><span class="txt"><small>Extra 1</small><b>Working for Yourself: Gig Work, Schedule C, Tips, and Overtime</b><span>Gig work, Schedule C, self-employment tax, tips, and overtime.</span></span></a></li>
-<li><a class="tile" href="lectures/l08-health-coverage-and-family-costs.html"><img src="lectures/images/L08/fig-8-1-family-kitchen-table.webp" alt="" loading="lazy"><span class="txt"><small>Extra 2</small><b>Health Coverage and Family Costs: Marketplace Insurance, HSAs, and Child Care</b><span>Marketplace insurance, health savings accounts, and child care.</span></span></a></li>
-<li><a class="tile" href="lectures/l09-retirement-investments-itemizing.html"><img src="lectures/images/L09/fig-9-2-phone-investing.webp" alt="" loading="lazy"><span class="txt"><small>Extra 3</small><b>Retirement Payouts, Investments, Car Loans, and Itemizing</b><span>Early retirement payouts, sales of investments, car loan interest, and itemized deductions.</span></span></a></li>
+<li><a class="tile" href="lectures/l07-working-for-yourself.html"><img src="lectures/images/L07/fig-7-1-gig-workers.webp" alt="" loading="lazy"><span class="txt"><small>Extra 1</small><b>Working for Yourself: Gig Work, Schedule C, Tips, and Overtime</b><span>Gig work, Schedule C, self-employment tax, tips, and overtime.</span></span></a><a class="chap" href="textbook/ch08.html">Textbook, Chapter 8</a></li>
+<li><a class="tile" href="lectures/l08-health-coverage-and-family-costs.html"><img src="lectures/images/L08/fig-8-1-family-kitchen-table.webp" alt="" loading="lazy"><span class="txt"><small>Extra 2</small><b>Health Coverage and Family Costs: Marketplace Insurance, HSAs, and Child Care</b><span>Marketplace insurance, health savings accounts, and child care.</span></span></a><a class="chap" href="textbook/ch09.html">Textbook, Chapter 9</a></li>
+<li><a class="tile" href="lectures/l09-retirement-investments-itemizing.html"><img src="lectures/images/L09/fig-9-2-phone-investing.webp" alt="" loading="lazy"><span class="txt"><small>Extra 3</small><b>Retirement Payouts, Investments, Car Loans, and Itemizing</b><span>Early retirement payouts, sales of investments, car loan interest, and itemized deductions.</span></span></a><a class="chap" href="textbook/ch10.html">Textbook, Chapter 10</a></li>
     </ul>
   </div></section>
 
