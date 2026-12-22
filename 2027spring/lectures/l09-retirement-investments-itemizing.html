@@ -78,7 +78,7 @@
         <ul class="tight">
           <li><b>Box 1</b>: everything paid out this year.</li>
           <li><b>Box 2a</b>: the taxable part. When the payer fills it in and nothing needs adjusting, a Basic volunteer can enter it, if the box 7a code is in scope.</li>
-          <li><b>Box 2b checked and 2a blank</b>: the payer did not figure the taxable part. That is today's Advanced case.</li>
+          <li><b>Box 2a blank, "taxable amount not determined" (2b) checked</b>: the payer did not figure the taxable part. That is today's Advanced case.</li>
           <li><b>Box 7a</b>: a code for the kind of payment (7 = normal; 1 = early, before age 59½).</li>
           <li><b>Box 9b</b>: money the worker paid into the plan after it had already been taxed.</li>
         </ul>
@@ -98,7 +98,7 @@
         <p>While working, some people paid into their pension with money that had <b>already been taxed</b>. That money is their <span class="term">cost</span>. It comes back tax-free, a small piece in each payment.</p>
         <ul>
           <li>The <span class="term">Simplified Method</span> spreads the cost evenly over a set number of payments from a table.</li>
-          <li>Use it for an employer's pension or annuity when box 2a is blank, box 2b is checked and box 9b shows the cost.</li>
+          <li>Signs: box 2a is blank and "taxable amount not determined" (box 2b) is checked. It fits an employer's qualified plan whose payments started after November 18, 1996 (at 75 or older, only if fewer than 5 years of payments are guaranteed); a start from July 2, 1986 to November 18, 1996 keeps it only if it was used before.</li>
         </ul>
         <div class="box warn"><span class="lbl">Refer</span>The General Rule was used in earlier years. Code D (a private annuity) only when no taxable amount is given or AGI is over the D-69 limit.</div>
       </div>
@@ -116,9 +116,9 @@
     <h2>What you need before you start</h2>
     <p class="sub">Four facts from the client's papers; the software does the arithmetic</p>
     <dl class="kv">
-      <dt>1. Cost</dt><dd>Box 9b of the 1099-R, or the plan's statement: the after-tax money the worker paid in.</dd>
+      <dt>1. Cost</dt><dd>The after-tax money the worker paid in, as of the start date: box 9b or the plan's statement in the first year (box 9b may be blank); after that, last year's worksheet.</dd>
       <dt>2. Start date</dt><dd>The date the pension payments began. It stays the same every year.</dd>
-      <dt>3. Age at the start</dt><dd>The retiree's age on the start date, not today's age. For a <span class="term">joint-and-survivor annuity</span> (it keeps paying the spouse after a death), the two ages are added together.</dd>
+      <dt>3. Age at the start</dt><dd>The retiree's age on the start date, not today's age. For a <span class="term">joint-and-survivor annuity</span> (it keeps paying the spouse after a death) that started after 1997, the two ages are added together.</dd>
       <dt>4. Already recovered</dt><dd>How much of the cost could have come back tax-free in earlier years, even if it wasn't claimed. Find it on last year's worksheet.</dd>
     </dl>
     <div class="box key"><span class="lbl">Leave a note</span>TaxSlayer lets you save a note with the start date, the age at the start, and the amount recovered so far. Next year's volunteer will need all three.</div>
@@ -132,7 +132,7 @@
     <p class="sub">The number depends on the retiree's age when the payments start</p>
     <div class="cols w64">
       <table class="sm">
-        <caption>Simplified Method: number of expected monthly payments</caption>
+        <caption>Simplified Method: number of expected monthly payments (one life: payments that started after November 18, 1996; joint: after 1997)</caption>
         <thead><tr><th scope="col">Age at start (one life)</th><th scope="col" class="n">Payments</th><th scope="col">Combined ages (joint)</th><th scope="col" class="n">Payments</th></tr></thead>
         <tbody>
           <tr><td>55 or under</td><td class="n">360</td><td>110 or under</td><td class="n">410</td></tr>
@@ -154,7 +154,7 @@
   <section class="slide">
     <p class="kicker">Part 1 · Pensions</p>
     <h2>Worked example: Hal's pension</h2>
-    <p class="sub">Hal retired at 63 on a single-life pension. One step at a time.</p>
+    <p class="sub">Hal retired at 63 on a single-life pension that began in January 2026. One step at a time.</p>
     <table class="sm">
       <caption>Hal: single-life pension, 12 payments of &#36;1,500 in 2026</caption>
       <thead><tr><th scope="col">Step</th><th scope="col">How</th><th scope="col" class="n">Amount</th></tr></thead>
@@ -176,7 +176,7 @@
     <h2>Practice — the Simplified Method</h2>
     <p class="sub">Fill in the amount</p>
     <div class="qbox" data-min="2">
-      <p><span class="qn">Practice 1</span>Wilma, 67, began a single-life pension in January 2026. Her cost (box 9b) is &#36;27,300, and she receives &#36;1,100 a month. Box 2a is blank and box 2b is checked. What is her taxable amount for 2026?</p>
+      <p><span class="qn">Practice 1</span>Wilma, 67, began a single-life pension in January 2026. Her cost (box 9b) is &#36;27,300, and she receives &#36;1,100 a month. Box 2a is blank and "taxable amount not determined" (box 2b) is checked. What is her taxable amount for 2026?</p>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
@@ -192,7 +192,7 @@
     <h2>Practice — a joint annuity</h2>
     <p class="sub">Answer first, then open the answer</p>
     <div class="qbox" data-min="1">
-      <p><span class="qn">Practice 2</span>Gus and Lottie receive a joint-and-survivor annuity. When the payments started, Gus was 64 and Lottie was 60. How many payments does the Simplified Method spread the cost over?</p>
+      <p><span class="qn">Practice 2</span>Gus and Lottie receive a joint-and-survivor annuity. When the payments started in 2019, Gus was 64 and Lottie was 60. How many payments does the Simplified Method spread the cost over?</p>
       <ul class="choices">
         <li><b>A.</b> 260</li>
         <li class="correct"><b>B.</b> 310</li>
@@ -202,7 +202,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>B.</b> For a joint annuity, add the ages: 64 + 60 = 124, which is in the 121–130 row.</p>
+        <p><b>B.</b> For a joint annuity that started after 1997, add the ages: 64 + 60 = 124, which is in the 121–130 row.</p>
         <p class="look">Look it up: Pub 4012, Tab D (D-65), the joint-and-survivor check box.</p>
       </div>
     </div>
@@ -211,7 +211,7 @@
   <!-- 11. Practice 3 and 4 (two short true/false) -->
   <section class="slide">
     <p class="kicker">Part 1 · Practice</p>
-    <h2>Practice — two quick ones</h2>
+    <h2>Practice — two quick ones on pensions</h2>
     <p class="sub">True or false; open each answer on its own</p>
     <div class="cols">
       <div class="qbox">
@@ -221,7 +221,7 @@
         <div class="sol"><span class="lbl">Answer</span><p><b>True.</b> After the cost is fully back, every payment is taxable.</p><p class="look">Pub 4012, Tab D (D-66).</p></div>
       </div>
       <div class="qbox">
-        <p><span class="qn">Practice 4</span>If box 2a is blank and box 2b is checked, a Basic volunteer can finish the 1099-R.</p>
+        <p><span class="qn">Practice 4</span>If box 2a is blank and "taxable amount not determined" (box 2b) is checked, a Basic volunteer can finish the 1099-R.</p>
         <ul class="choices two"><li><b>A.</b> True</li><li class="correct"><b>B.</b> False</li></ul>
         <button class="solbtn">Show answer</button>
         <div class="sol"><span class="lbl">Answer</span><p><b>False.</b> Figuring the taxable part is Advanced.</p><p class="look">Pub 4012, Scope of Service p. vi.</p></div>
@@ -264,7 +264,7 @@
       <li class="go"><b>More than one exception?</b>Use exception number 99</li>
     </ol>
     <div class="box warn"><span class="lbl">Common error</span>An exception removes only the extra 10%. The withdrawal is still income on the return.</div>
-    <div class="box new"><span class="lbl">New for 2026</span>Qualified long-term care distributions from a workplace savings plan, such as a 401(k), are taxable but are not hit with the extra 10%.</div>
+    <div class="box new"><span class="lbl">New for 2026</span>Qualified long-term care distributions from a workplace savings plan, such as a 401(k), are taxable but are not hit with the extra 10% (exception 24; ask the site coordinator).</div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab H (H-6–H-7): Form 5329 is in scope for Part I only; Important Changes p. ii.</div>
   </section>
 
@@ -282,19 +282,19 @@
         <tr><td>05</td><td>Medical bills above 7.5% of AGI</td><td><span class="ok">Yes</span></td><td><span class="ok">Yes</span></td></tr>
         <tr><td>08</td><td>College or other higher-education costs</td><td><span class="no">No</span></td><td><span class="ok">Yes</span></td></tr>
         <tr><td>09</td><td>Buying a first home, up to $10,000</td><td><span class="no">No</span></td><td><span class="ok">Yes</span></td></tr>
-        <tr><td>19</td><td>A birth or adoption, up to $5,000 for each child</td><td><span class="ok">Yes</span></td><td><span class="ok">Yes</span></td></tr>
-        <tr><td>23</td><td>A personal or family emergency, up to $1,000, once a year</td><td><span class="ok">Yes</span></td><td><span class="ok">Yes</span></td></tr>
+        <tr><td>19</td><td>A birth or adoption, up to $5,000 for each child, within a year (not from a defined benefit pension)</td><td><span class="ok">Yes</span></td><td><span class="ok">Yes</span></td></tr>
+        <tr><td>23</td><td>A personal or family emergency, up to $1,000, once a year per person; then none from that plan or IRA for three years unless repaid or made up by new contributions</td><td><span class="ok">Yes</span></td><td><span class="ok">Yes</span></td></tr>
         <tr><td>99</td><td>More than one exception applies</td><td>—</td><td>—</td></tr>
       </tbody>
     </table>
-    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab H (H-7) has the full list, 01–23, with the fine print; footnotes on H-8.</div>
+    <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab H (H-7) lists 01–23 with the fine print (footnotes on H-8); the 2026 Form 5329 instructions add 24.</div>
   </section>
 
   <!-- 15. Worked example (build) -->
   <section class="slide">
     <p class="kicker">Part 1 · Early withdrawals</p>
     <h2>Worked example: two exceptions at once</h2>
-    <p class="sub">Farah, 34, took &#36;5,000 from her traditional IRA; box 7a shows code 1</p>
+    <p class="sub">Farah, 34, took &#36;5,000 from her traditional IRA (box 7a code 1). Assume a large balance and no earlier emergency withdrawal.</p>
     <table class="sm">
       <caption>Farah's IRA withdrawal, step by step</caption>
       <thead><tr><th scope="col">Item</th><th scope="col">Why</th><th scope="col" class="n">Amount</th></tr></thead>
@@ -355,11 +355,11 @@
     <ul>
       <li>A <span class="term">traditional IRA</span> is a retirement account a person opens on their own. Contributions may be deducted now; the money is taxed when it comes out.</li>
       <li>Limit: $7,500, or $8,600 at age 50 or older, and never more than pay for work (wages or self-employment profit); on a joint return, the spouse's pay can count.</li>
-      <li>Contributions for 2026 count if they are made by the filing deadline.</li>
+      <li>Contributions for 2026 count if they are made by April 15, 2027; an extension does not add time.</li>
       <li>Covered by a plan at work (W-2 box 13 "Retirement plan" checked)? The deduction shrinks as income rises: single $81,000 to $91,000; joint $129,000 to $149,000; only the spouse covered $242,000 to $252,000.</li>
       <li>A Roth IRA is never deducted. Enter it in the credits section, for the saver's credit.</li>
     </ul>
-    <div class="box warn"><span class="lbl">Out of scope</span>Nondeductible contributions (Form 8606), or an excess contribution not taken out by the filing deadline → refer.</div>
+    <div class="box warn"><span class="lbl">Out of scope</span>Nondeductible contributions (Form 8606), or an excess contribution not taken out, with its earnings, by the due date including extensions → refer.</div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab E, IRA Deduction (E-21–E-22); Scope of Service p. ix.</div>
   </section>
 
@@ -375,7 +375,7 @@
           <li>Made a voluntary contribution to an IRA or a workplace plan for 2026.</li>
           <li>AGI no more than $40,250 single, $60,375 head of household, $80,500 joint.</li>
           <li>Age 18 or older by the end of the year.</li>
-          <li>Not someone's dependent, and not a full-time student.</li>
+          <li>Not someone's dependent, and not a full-time student during five months of the year.</li>
         </ol>
       </div>
       <div>
@@ -383,7 +383,7 @@
         <ul class="tight">
           <li>The credit is 50%, 20% or 10% of up to $2,000 of contributions per person; the rate drops as AGI rises.</li>
           <li>Find contributions in W-2 box 12 (codes D, E, F, G, H, S, AA, BB, EE), IRA receipts, and by asking.</li>
-          <li>Withdrawals in the two years before, or before the filing deadline, reduce the contribution that counts.</li>
+          <li>Most retirement withdrawals in the tax year, the two years before, or the next year up to the due date (extensions included) reduce the contribution that counts.</li>
           <li>It is nonrefundable: it can only lower the tax owed.</li>
         </ul>
         <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab G, Retirement Savings Contributions Credit (G-19–G-21).</div>
@@ -401,7 +401,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>$8,600</b>, the limit plus the age-50 catch-up. The extra $400 must be taken out, with its earnings, by the filing deadline; if not, the return is out of scope.</p>
+        <p><b>$8,600</b>, the limit plus the age-50 catch-up. The extra $400 must be taken out, with its earnings, by the due date of the return including extensions; if not, the return is out of scope.</p>
         <p class="look">Look it up: Pub 4012, Tab E, IRA Deduction (E-21).</p>
       </div>
     </div>
@@ -416,14 +416,14 @@
       <p><span class="qn">Practice 8</span>Each person below put &#36;1,000 into a 401(k) at work and has AGI under the limit. Who can claim the saver's credit?</p>
       <ul class="choices">
         <li><b>A.</b> Ana, 17, who works part time after school</li>
-        <li><b>B.</b> Bram, 20, a full-time college student</li>
+        <li><b>B.</b> Bram, 20, a full-time college student from January through May</li>
         <li class="correct"><b>C.</b> Cleo, 30, single, works full time, was not a student during the year, and is no one's dependent</li>
         <li><b>D.</b> Dev, 24, whom his parents claim as a dependent</li>
       </ul>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>C.</b> Cleo passes every step. Ana is under 18, Bram is a full-time student, and Dev is a dependent.</p>
+        <p><b>C.</b> Cleo passes every step. Ana is under 18, Bram was a full-time student for five months, and Dev is a dependent.</p>
         <p class="look">Look it up: Pub 4012, Tab G, screening sheet (G-19).</p>
       </div>
     </div>
@@ -478,7 +478,7 @@
     </ol>
     <ul>
       <li>Count from the day after the purchase through the day of the sale. Bought on March 10 and sold on March 10 of the next year is exactly one year, so it is still <b>short-term</b>.</li>
-      <li>Inherited investments are always <b>long-term</b>, however briefly they were held.</li>
+      <li>Inherited investments valued at the date of death are always <b>long-term</b>, however briefly they were held.</li>
       <li>The 1099-B usually says which it is: box 2 marks short-term or long-term.</li>
     </ul>
     <div class="box key"><span class="lbl">Why it matters</span>A long-term gain is taxed at a lower rate than wages. A short-term gain is taxed like wages.</div>
@@ -512,7 +512,7 @@
           <li><b>Box 2</b>: short-term or long-term, as the broker sees it.</li>
           <li><b>Box 12</b>: checked when the broker also sent the basis to the IRS.</li>
         </ul>
-        <div class="box warn"><span class="lbl">Refer</span>Entries for collectibles, bartering, contracts or a FATCA filing requirement, or box 2 marked "Ordinary".</div>
+        <div class="box warn"><span class="lbl">Refer</span>Box 2 marked "Ordinary"; any entry in box 1f, 3 (collectibles or a qualified opportunity fund), 7, 8–11 (contracts) or 13 (bartering); a FATCA filing requirement.</div>
         <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D (D-48–D-49); Scope of Service p. xv.</div>
       </div>
     </div>
@@ -537,7 +537,7 @@
       <div>
         <ul>
           <li><b>Basis sent and nothing to adjust</b>: enter one short-term total and one long-term total. No Form 8949 is needed.</li>
-          <li><b>Basis not sent</b>: enter each group's totals with adjustment code M and the date of the latest sale, and attach the broker's statement to the e-file as a PDF.</li>
+          <li><b>Basis not sent, or something to adjust</b>: in TaxSlayer, each broker's totals for each group, with code M (plus any other code needed) and the latest sale date, since it needs a date; attach the detail of each sale to the e-file as a PDF.</li>
           <li><b>Married filing jointly</b>: separate entries for the taxpayer, the spouse and any joint account.</li>
         </ul>
       </div>
@@ -555,10 +555,10 @@
       <caption>Four special cases</caption>
       <thead><tr><th scope="col">Case</th><th scope="col">Holding period</th><th scope="col">Basis</th><th scope="col">Volunteer's step</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Inherited</th><td>Always long-term</td><td>Value on the date of death, generally</td><td>In scope when the client provides it</td></tr>
-        <tr><th scope="row">Received as a gift</th><td>Client's records</td><td>Client's records</td><td>In scope only if the client provides both; else refer</td></tr>
+        <tr><th scope="row">Inherited</th><td>Long-term (usual case)</td><td>Value on the date of death, generally</td><td>In scope when the client provides the basis (and the holding period, if valued another way)</td></tr>
+        <tr><th scope="row">Received as a gift</th><td>Client's records (usually includes the giver's)</td><td>Client's records (generally the giver's)</td><td>In scope only if the client provides both; else refer</td></tr>
         <tr><th scope="row">No basis on the 1099-B</th><td>From the dates</td><td>Purchase records or broker history</td><td>Ask for them before entering</td></tr>
-        <tr><th scope="row">Wash sale: sold at a loss, bought back within 30 days</th><td>As the broker reports it</td><td>Loss not allowed now (box 1g); it is added to the new shares' basis</td><td>Enter only what the broker reports</td></tr>
+        <tr><th scope="row">Wash sale: sold at a loss, same or substantially identical shares bought within 30 days before or after, any account</th><td>As the broker reports it</td><td>Loss not allowed now (box 1g); usually added to the new shares' basis (not in an IRA)</td><td>Enter only what the broker reports; one it missed: site coordinator</td></tr>
       </tbody>
     </table>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D (D-48–D-51).</div>
@@ -597,7 +597,7 @@
       </div>
       <div>
         <h3>Basic: no Schedule D</h3>
-        <p>Capital gain distributions alone (box 2a of Form 1099-DIV, with no sales) go straight on Form 1040. Any volunteer may enter them.</p>
+        <p>Capital gain distributions alone (box 2a of Form 1099-DIV, nothing in boxes 2b–2d, no sales and no loss carryover) go straight on Form 1040. Any volunteer may enter them.</p>
       </div>
     </div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D (D-45); Scope of Service pp. vi, xi, xiii; Pub 4491, Capital Gain or Loss lesson.</div>
@@ -641,7 +641,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>D.</b> Inherited property is always long-term, and its basis is generally the value on the date of death. It is in scope because Imani provides it.</p>
+        <p><b>D.</b> Inherited property valued at the date of death is long-term, and that value is its basis. It is in scope because Imani provides it.</p>
         <p class="look">Look it up: Pub 4012, Tab D (D-48–D-49).</p>
       </div>
     </div>
@@ -715,7 +715,7 @@
     <div class="cols w64">
       <div>
         <p><span class="term">Cancelled debt</span> is money a person owed that the lender agreed they no longer have to pay. They kept money they never paid back, so it is generally other income (Schedule 1, line 8c).</p>
-        <p>In scope (Advanced) for <b>two</b> cases only: a personal credit-card debt, interest in box 3 included, when the client was not in bankruptcy and was <b>solvent</b> just before the cancellation (next slide); and a student loan forgiven under one of the exclusions below (D-90).</p>
+        <p>In scope (Advanced) for <b>two</b> cases only: a personal (nonbusiness) credit-card debt, interest in box 3 included, when the client was not in bankruptcy, was <b>solvent</b> just before the cancellation and was not insolvent at any time in the year (next slide); and a student loan forgiven under one of the exclusions below (D-90).</p>
         <div class="box new"><span class="lbl">New for 2026</span>Student loans discharged because of death or total and permanent disability are now tax-free permanently. Other forgiveness is taxable unless an exclusion applies, such as Public Service Loan Forgiveness.</div>
       </div>
       <figure class="illus sm">
@@ -735,13 +735,13 @@
     <div class="cols w64">
       <ul class="tree">
         <li class="frag"><span class="q">The form</span> — Does the client have a 1099-C (or a letter, for a small amount), and is it correct? <span class="ans next">yes → next</span></li>
-        <li class="frag"><span class="q">Personal</span> — Was it a personal credit card, not a business one? <span class="ans next">yes → next</span></li>
+        <li class="frag"><span class="q">Personal</span> — Was the card used for personal spending, not for a business? <span class="ans next">yes → next</span></li>
         <li class="frag"><span class="q">No bankruptcy</span> — Box 6 is not code A, and the client has not filed for bankruptcy? <span class="ans next">yes → next</span></li>
         <li class="frag"><span class="q">Solvent</span> — Right before the cancellation, was everything the client owned worth at least as much as all they owed? <span class="ans go">yes → other income on Schedule 1</span></li>
       </ul>
       <div>
         <div class="box term"><span class="lbl">Term</span><b>Insolvent</b>: total debts were more than the value of everything owned, just before the debt was cancelled.</div>
-        <p class="note frag">Any "no" → stop and refer. Working out insolvency is out of scope; a client who is not in bankruptcy and can't say is treated as fully taxable.</p>
+        <p class="note frag">Any "no" → stop and refer, and so does insolvency at any time in the year. Working out insolvency is out of scope; a client who is not in bankruptcy and can't say is treated as fully taxable.</p>
         <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, Tab D, Screening Sheet for Nonbusiness Credit Card Debt Cancellation (D-91); worksheet (D-92).</div>
       </div>
     </div>
@@ -753,7 +753,7 @@
     <h2>Practice — cancelled credit-card debt</h2>
     <p class="sub">Answer first, then open the answer</p>
     <div class="qbox" data-min="1.5">
-      <p><span class="qn">Practice 13</span>A card company cancelled &#36;2,600 of Luis's personal credit-card debt. Just before, everything he owned was worth &#36;14,000 and he owed &#36;6,000 in total. He has never filed for bankruptcy. What happens?</p>
+      <p><span class="qn">Practice 13</span>A card company cancelled &#36;2,600 of Luis's credit-card debt, all from personal spending, and sent a correct Form 1099-C. Just before, everything he owned was worth &#36;14,000 and he owed &#36;6,000 in total; he was not insolvent at any time in the year. He has never filed for bankruptcy. What happens?</p>
       <ul class="choices">
         <li><b>A.</b> Nothing to report: forgiven debt is a gift</li>
         <li class="correct"><b>B.</b> &#36;2,600 is other income on Schedule 1; the return is in scope</li>
@@ -763,7 +763,7 @@
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>B.</b> He was solvent (&#36;14,000 owned is more than &#36;6,000 owed), and it was personal credit-card debt, so the screening sheet ends at "report it".</p>
+        <p><b>B.</b> He was solvent (&#36;14,000 owned is more than &#36;6,000 owed) and never insolvent in the year, and the debt was personal, so the screening sheet ends at "report it".</p>
         <p class="look">Look it up: Pub 4012, Tab D (D-90–D-91).</p>
       </div>
     </div>
@@ -772,7 +772,7 @@
   <!-- 38. Practice 14 and 15 -->
   <section class="slide">
     <p class="kicker">Part 2 · Practice</p>
-    <h2>Practice — two quick ones</h2>
+    <h2>Practice — two quick ones on other income</h2>
     <p class="sub">True or false; open each answer on its own</p>
     <div class="cols">
       <div class="qbox">
@@ -938,7 +938,7 @@
       <li><b>Taxes paid</b>State and local, capped at $40,400</li>
       <li><b>Interest</b>Home mortgage interest and mortgage insurance</li>
       <li><b>Gifts to charity</b>Only the part above 0.5% of AGI</li>
-      <li><b>Other</b>Gambling losses, limited to winnings</li>
+      <li><b>Other</b>Gambling losses: 90% of losses, limited to winnings</li>
     </ol>
     <ul>
       <li>The interview tips in Pub 4012 walk through each kind, one question at a time: "Did you pay any of these? Were they reimbursed? Were they paid this year?"</li>
@@ -991,7 +991,7 @@
     <div class="formula">Medical expenses − (7.5% × AGI) = <span class="hl">deduction</span>, if above zero</div>
     <ul>
       <li><b>Whose bills</b>: the taxpayer, the spouse, dependents, and a few people who could have been dependents. Pub 4012 lists them.</li>
-      <li><b>Marketplace insurance</b>: the software adjusts the premiums after the premium tax credit is figured; premiums the credit paid don't count.</li>
+      <li><b>Marketplace insurance</b>: complete Form 8962 first. Count premiums paid, plus excess credit repaid, minus the net credit; check that the software made the adjustment.</li>
       <li><b>No double dipping</b>: premiums already used for the self-employed health insurance deduction don't count again.</li>
       <li><b>Example</b>: AGI &#36;36,000, so the floor is $2,700. Bills of &#36;7,900 give a deduction of $5,200.</li>
     </ul>
@@ -1078,11 +1078,11 @@
       <div>
         <ul class="tight">
           <li>Cash needs a bank record or the charity's receipt. One gift of $250 or more also needs the charity's written acknowledgment, in hand by filing and by the due date (including any extension).</li>
-          <li>Donated goods count at <span class="term">fair market value</span>: what a thrift store would charge.</li>
+          <li>Donated goods count at <span class="term">fair market value</span> (the thrift-store price) and must be in good used condition or better.</li>
           <li>Driving for a charity: $0.14 a mile, plus parking and tolls.</li>
           <li>Not deductible: gifts to a person or a crowdfunding page for one, political gifts, raffle tickets, tuition, your time.</li>
         </ul>
-        <div class="box new"><span class="lbl">New for 2026</span>Only gifts above 0.5% of AGI count. AGI &#36;62,000 → the first $310 doesn't count.</div>
+        <div class="box new"><span class="lbl">New for 2026</span>AGI &#36;62,000 → the first $310 of gifts doesn't count.</div>
         <div class="box warn"><span class="lbl">Refer</span>Donated goods over $500 in total need Form 8283.</div>
       </div>
       <figure class="illus sm">
@@ -1119,13 +1119,13 @@
       <ul class="choices">
         <li><b>A.</b> &#36;200 to a crowdfunding page for a neighbor's surgery</li>
         <li><b>B.</b> &#36;150 of raffle tickets at his child's school</li>
-        <li class="correct"><b>C.</b> Two bags of clothes given to a charity's thrift store, worth &#36;300 there</li>
+        <li class="correct"><b>C.</b> Two bags of clothes in good used condition given to a charity's thrift store, worth &#36;300 there, with the store's written acknowledgment</li>
         <li><b>D.</b> 10 hours of volunteering at a food bank</li>
       </ul>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>C.</b> Goods count at fair market value. Gifts to a person, raffle tickets and the value of time do not count.</p>
+        <p><b>C.</b> Goods in good used condition count at fair market value; a gift of $250 or more also needs the written acknowledgment. Gifts to a person, raffle tickets and the value of time do not count.</p>
         <p class="look">Look it up: Pub 4012, Tab F (F-16–F-17).</p>
       </div>
     </div>
@@ -1158,7 +1158,7 @@
   <!-- 57. Practice 22 and 23 -->
   <section class="slide">
     <p class="kicker">Part 3 · Practice</p>
-    <h2>Practice — two quick ones</h2>
+    <h2>Practice — two quick ones on itemizing</h2>
     <p class="sub">True or false; open each answer on its own</p>
     <div class="cols">
       <div class="qbox">
@@ -1259,17 +1259,17 @@
     <h2>Review — in scope or not?</h2>
     <p class="sub">Answer first, then open the answer</p>
     <div class="qbox" data-min="1.5">
-      <p><span class="qn">Practice 26</span>Which one of these makes the return <b>out of scope</b>?</p>
+      <p><span class="qn">Practice 26</span>For an Advanced volunteer without Military certification, which one of these makes the return <b>out of scope</b>?</p>
       <ul class="choices">
-        <li><b>A.</b> Shares inherited from a parent, with the basis provided</li>
-        <li><b>B.</b> A cancelled credit-card debt; the client was solvent</li>
-        <li class="correct"><b>C.</b> Bags of donated household goods worth &#36;800 in total</li>
+        <li><b>A.</b> Shares inherited from a parent, with the date-of-death basis provided</li>
+        <li><b>B.</b> A cancelled personal credit-card debt; the client was solvent all year and not in bankruptcy</li>
+        <li class="correct"><b>C.</b> Bags of donated household goods worth &#36;800 in total, deducted on Schedule A</li>
         <li><b>D.</b> A new US-assembled car bought with a loan in 2026</li>
       </ul>
       <button class="solbtn">Show answer</button>
       <div class="sol">
         <span class="lbl">Answer</span>
-        <p><b>C.</b> Noncash gifts over $500 need Form 8283, which is out of scope except with Military certification.</p>
+        <p><b>C.</b> Noncash gifts over $500 need Form 8283, which is out of scope for a volunteer without Military certification.</p>
         <p class="look">Look it up: Pub 4012, Tab F (F-16); Scope of Service p. xix.</p>
       </div>
     </div>
