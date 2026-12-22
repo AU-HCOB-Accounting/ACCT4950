@@ -245,6 +245,7 @@ body.doc figure.shot .pin{display:none}
 /* ---------- tables ---------- */
 table{border-collapse:collapse; width:100%; margin:6px 0 12px; font-size:20px}
 table.sm{font-size:18.5px} table.xs{font-size:16.5px}
+th.w15{width:15%} th.w31{width:31%}  /* column widths of a table whose text cells would wrap (L04 slide 42) */
 caption{caption-side:top; text-align:left; font-weight:700; color:var(--navy-3); font-size:.92em; padding:0 0 6px}
 th{background:var(--navy); color:#FFFFFF; text-align:left; padding:8px 12px; font-weight:700; font-size:.92em}
 th.n{text-align:right}

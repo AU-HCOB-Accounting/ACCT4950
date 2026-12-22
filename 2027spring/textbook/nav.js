@@ -58,16 +58,13 @@
       '<span class="sidebar-book-title">ACCT 4950</span>' +
       '<button id="sidebar-close" aria-label="Close navigation">&times;</button>' +
       '</div>' +
-      '<ul id="sidebar-chapters"></ul>';
+      '<ul id="sidebar-chapters"></ul>' +
+      // The course home page: always in sight at the bottom left, however long the list above it is.
+      '<a id="sidebar-home" href="../index.html">' +
+      '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/></svg>' +
+      'ACCT 4950 Home</a>';
 
     var ul = sidebar.querySelector('#sidebar-chapters');
-
-    // The way back to the course site (2027spring/index.html), above the chapters.
-    var home = document.createElement('li');
-    home.className = 'sidebar-chapter';
-    home.innerHTML = '<a class="sidebar-chapter-link" href="../index.html"><span class="sidebar-ch-num">Home</span>' +
-      '<span class="sidebar-ch-title">Course home: lectures, weeks, syllabus</span></a>';
-    ul.appendChild(home);
 
     chapters.forEach(function (ch) {
       var isCurrent = currentFile === ch.file;
