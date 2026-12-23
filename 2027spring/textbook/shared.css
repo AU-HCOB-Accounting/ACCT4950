@@ -922,5 +922,6 @@ h2.section-title:focus { outline: none; }  /* the menu puts the focus on the hea
 .chapter-container .video-list li { margin: .25rem 0; }
 .chapter-container .video-list a.vstart { font-weight: 500; overflow-wrap: anywhere; }
 .chapter-container .video-list a.vstart[aria-expanded="true"] { font-weight: 700; }
+.chapter-container .video-list .vlen { color: var(--text-secondary); white-space: nowrap; }
 @media (max-width: 700px) { .chapter-container .video-list { padding: .9rem 1rem; } .chapter-container .video-list li { margin: .45rem 0; } }
 @media print { .vplayer, .vlink, .chapter-container caption a.vlink, .signin-note, .vproblem, .practice-link, .video-list { display: none; } }
