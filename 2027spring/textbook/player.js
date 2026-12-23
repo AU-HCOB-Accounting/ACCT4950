@@ -1,6 +1,9 @@
-/* Plays a lecture video inside the page, below the heading of its link. Made from the player of the ACCT 2101 textbook.
+/* Plays a lecture video inside the page, below the heading of its link, or below the chapter's list of videos for a link of that list.
+   Made from the player of the ACCT 2101 textbook, through ACCT 3312's (videos.py says how this copy differs).
    The link stays an ordinary link: without JavaScript, or with Ctrl-click, it opens the video in a new tab.
-   ?video=V12-C1&at=23 in the page address opens the video that starts at that second; the address follows the open video. */
+   ?video=V12-C1&at=23 in the page address opens the video that starts at that second; the address follows the open video, with
+   &vfrom=list when it was opened from the list (a heading's link can start at 0 too, sol r0 P2; not `from`, which another page's
+   link may use, sol r1 P3). */
 (function () {
   'use strict';
 
@@ -8,10 +11,11 @@
 
   function address(link) {
     var u = new URL(location.href), q = u.searchParams;
-    ['video', 'at'].forEach(function (k) { q.delete(k); });
+    ['video', 'at', 'vfrom'].forEach(function (k) { q.delete(k); });
     if (link) {
       q.set('video', link.getAttribute('data-video'));
       q.set('at', link.getAttribute('data-start'));
+      if (link.closest('.video-list')) q.set('vfrom', 'list');
     }
     history.replaceState(history.state, '', u);
   }
@@ -70,7 +74,7 @@
     box.appendChild(head);
     box.appendChild(frame);
     box.appendChild(foot);
-    link.closest('h2, h3').insertAdjacentElement('afterend', box);
+    link.closest('h2, h3, .video-list').insertAdjacentElement('afterend', box);
     link.setAttribute('aria-expanded', 'true');
     address(link);
     box.focus({ preventScroll: true });
@@ -88,9 +92,10 @@
 
   var ask = new URLSearchParams(location.search);
   if (ask.get('video')) {
-    var want = Array.prototype.filter.call(document.querySelectorAll('a[data-video]'), function (a) {
+    var all = Array.prototype.filter.call(document.querySelectorAll('a[data-video]'), function (a) {
       return a.getAttribute('data-video') === ask.get('video') && (!ask.get('at') || a.getAttribute('data-start') === ask.get('at'));
-    })[0];
+    });
+    var want = all.filter(function (a) { return !!a.closest('.video-list') === (ask.get('vfrom') === 'list'); })[0] || all[0];
     if (want) {
       open(want);
       box.scrollIntoView({ block: box.offsetHeight > innerHeight ? 'start' : 'center', behavior: 'instant' });
