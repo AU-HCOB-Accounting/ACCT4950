@@ -22,6 +22,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4
 h2{font:700 1.75rem/1.2 var(--book);color:var(--navy);text-wrap:balance}
 p{text-wrap:pretty}
 section>.in>p{color:var(--soft);margin-top:6px;max-width:46rem}
+section>.in>p+p{margin-top:14px}  /* a paragraph break must read wider than the 25px line pitch (it was 31px vs 25px: one block) */
 
 .school{background:#fff}
 .school .in{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding-top:14px;padding-bottom:14px}
@@ -156,7 +157,6 @@ footer a{color:#fff;text-underline-offset:3px}
     <div class="t">
       <nav class="left" aria-label="Course pages">
         <ul class="entries">
-          <li><a href="#lectures"><b>Lecture Notes</b><span>Six lectures and three extra sessions</span></a></li>
           <li><a href="textbook/ch01.html"><b>Textbook</b><span>Ten chapters to read, with questions to try</span></a></li>
           <li><a href="#weeks"><b>Week by Week</b><span>What we do, and what is due</span></a></li>
           <li><a href="https://augusta.simplesyllabus.com/en-US/doc/enu9qsdpv"><b>Syllabus</b><span>Grading, policies, and the schedule</span></a></li>
