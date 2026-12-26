@@ -118,7 +118,7 @@
     <ul>
       <li>The intake sheet asks: "(A) Purchase health insurance through the Marketplace (Exchange)". A "yes" means: ask for <b>Form 1095-A</b>.</li>
       <li>Forms 1095-B and 1095-C come from an insurer or an employer and report other coverage. Only Form 1095-A leads to Form 8962.</li>
-      <li>In the software, the <b>Health Insurance</b> section asks whether anyone on the return got a 1095-A. Applied on the Marketplace but was put in Medicaid instead → answer <b>No</b>.</li>
+      <li>In the software, the <b>Health Insurance</b> section asks whether anyone on the return had Marketplace insurance. Applied on the Marketplace but was put in Medicaid instead, and nobody on the return had a Marketplace plan → answer <b>No</b> (unless APTC was paid for someone the client told the Marketplace would be in the tax family but who is in no one's tax family).</li>
       <li>Claimed as someone else's dependent → answer <b>No</b>. The person who claims you files Form 8962 for your coverage.</li>
     </ul>
     <div class="box warn"><span class="lbl">Common error</span>Changing the family size the software figures. Never override the tax family size it calculates.</div>
@@ -175,7 +175,7 @@
         <div class="box key"><span class="lbl">Key point</span>A minus C is the client's share of that premium: here &#36;115 a month.</div>
       </div>
     </div>
-    <p class="note">Same A (after any unpaid part is taken out) and B in all 12 months → the software can use the annual totals. Otherwise, enter month by month.</p>
+    <p class="note">Each plan all 12 months, with the same A (after any unpaid part is taken out) and the same, correct B every month → the software can use the annual totals. Otherwise, enter month by month.</p>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. H-12–H-13.</div>
   </section>
 
@@ -333,7 +333,7 @@
     <div class="formula frag">Monthly PTC = the <span class="hl">smaller</span> of (a) and (d)</div>
     <ul>
       <li><span class="term">Contribution amount</span>: the share of the benchmark plan's price the law expects the family to pay. It is household income × a percentage from the Form 8962 instructions (the percentage rises with the FPL %), divided by 12.</li>
-      <li>The year's PTC = the 12 months added up. A full year with the same premium for the credit (column A less any unpaid part) and the same, correct column B every month: one yearly line does it.</li>
+      <li>The year's PTC = the 12 months added up. Each plan a full year with the same premium for the credit (column A less any unpaid part) and the same, correct column B every month: one yearly line does it.</li>
     </ul>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, p. H-16; Pub 4491, pp. 26-3–26-4.</div>
   </section>
@@ -428,7 +428,7 @@
       <li><b>Medicaid, CHIP, Medicare, TRICARE</b>: eligible → no PTC, even without enrolling (a few, such as Part A that needs a premium, count only if enrolled). But if the Marketplace found the person not eligible for Medicaid and eligible for APTC at sign-up (with accurate information), that finding generally stands for the coverage period. For a person with APTC, a retroactive Medicaid finding counts only from the month after it.</li>
       <li><b>Medicare at 65</b>: for premium-free Part A not signed up for in time, the PTC stops on the first day of the <b>fourth full month</b> after the person becomes eligible, even if they never sign up.</li>
       <li><b>Mid-month change</b>: other coverage counts only if it was available every day of the month. Eligible from the 5th → that month still counts.</li>
-      <li><b>Premium not paid</b> by the return's due date → no PTC for that month; its APTC still counts on line 25. (A few exceptions, such as the first month of a grace period.)</li>
+      <li><b>Premium not paid</b> by the return's due date → no PTC that month for anyone on that policy; its APTC still counts on line 25. (A few exceptions, such as the first month of a grace period.)</li>
     </ul>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, pp. H-18–H-20; Pub 4491, pp. 26-1–26-2.</div>
   </section>
@@ -438,12 +438,12 @@
     <h2>Practice — turning 65</h2>
     <p class="sub">Answer first, then open the answer</p>
     <div class="qbox" data-min="2">
-      <p><span class="qn">Practice 6</span>Tomás became eligible for premium-free Medicare Part A on his 65th birthday, March 10. He did not sign up for it and kept his Marketplace plan, with APTC, all year. For which months can he get the PTC?</p>
+      <p><span class="qn">Practice 6</span>Tomás became eligible for premium-free Medicare Part A on March 10. He did not sign up for it and kept his Marketplace plan, with APTC, all year. For which months can he get the PTC?</p>
       <ul class="choices">
         <li><b>A.</b> All 12 months</li>
         <li><b>B.</b> January through March</li>
         <li class="correct"><b>C.</b> January through June</li>
-        <li><b>D.</b> None: he was 65</li>
+        <li><b>D.</b> None: he became eligible for Medicare</li>
       </ul>
       <button class="solbtn">Show answer</button>
       <div class="sol">
@@ -507,11 +507,11 @@
         <ul class="tight">
           <li>A deductible <b>traditional IRA</b> contribution, until the return's due date.</li>
           <li>An <b>HSA</b> contribution up to the limit, until the due date.</li>
-          <li>Self-employed: claim every business expense. A SEP-IRA → refer.</li>
+          <li>Self-employed and in scope: check that every 2026 business expense is claimed. A SEP-IRA → refer.</li>
         </ul>
       </div>
     </div>
-    <div class="box key"><span class="lbl">Tell the client</span>Report income and family changes to the Marketplace when they happen, so the advance payments fit. Still enrolled? Call now to adjust next year's.</div>
+    <div class="box key"><span class="lbl">Tell the client</span>Report income and family changes to the Marketplace when they happen, so the advance payments fit. Still enrolled? Call now to adjust the advance payments for 2027.</div>
     <div class="box ref"><span class="lbl">Look it up</span>Pub 4012, p. H-21; Pub 4491, p. 26-4.</div>
   </section>
 
@@ -1046,13 +1046,13 @@
     <div class="cols w64">
       <table class="sm">
         <caption>Credit rate at sample AGIs, tax year 2026</caption>
-        <thead><tr><th scope="col">AGI</th><th scope="col">Steps of $2,000 above $15,000</th><th scope="col" class="n">Rate</th></tr></thead>
+        <thead><tr><th scope="col">AGI</th><th scope="col">Steps</th><th scope="col" class="n">Rate</th></tr></thead>
         <tbody>
           <tr class="frag"><td>$15,000 or less</td><td>none</td><td class="n">50%</td></tr>
           <tr class="frag"><td>$25,000</td><td>5</td><td class="n">45%</td></tr>
           <tr class="frag"><td>$35,000</td><td>10</td><td class="n">40%</td></tr>
-          <tr class="frag"><td>Over $43,000 up to $75,000</td><td>more than 14</td><td class="n">35%, the floor</td></tr>
-          <tr class="frag"><td>Above $75,000 ($150,000 joint)</td><td>a second step-down</td><td class="n">down to 20%</td></tr>
+          <tr class="frag"><td>Over $43,000 up to $75,000 ($150,000 joint)</td><td>more than 14</td><td class="n">35% in this range</td></tr>
+          <tr class="frag"><td>Above $75,000 ($150,000 joint)</td><td>one more point for each $2,000 ($4,000 joint), or part of it</td><td class="n">down to 20%</td></tr>
         </tbody>
       </table>
       <div>
@@ -1105,7 +1105,7 @@
   <section class="slide">
     <p class="kicker">Part 3 · Putting the rules in order</p>
     <h2>The screening sheet: eleven questions in order</h2>
-    <p class="sub">Pub 4012 p. G-15 walks every care-credit case; one wrong answer stops the current-year credit</p>
+    <p class="sub">Pub 4012 p. G-15 walks every care-credit case; a stopping answer ends the current-year credit, and a yes to any of 7–9 is enough</p>
     <table class="xs">
       <caption>Form 2441 screening sheet, in short</caption>
       <thead><tr><th scope="col" class="n">Step</th><th scope="col">Ask</th><th scope="col">Stops the current-year credit when</th></tr></thead>
